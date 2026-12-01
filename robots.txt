@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://l4rp7.github.io/sitemap.xml
