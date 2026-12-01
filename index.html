@@ -1,137 +1,406 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shlok Bendkule (l4rp7) — Formal Mathematics &amp; AI Systems Research</title>
-  <meta name="description" content="Shlok Bendkule (@l4rp7) — Independent AI Engineer &amp; Formal Mathematics Contributor. 65 kernel-verified Lean 4.33.1 theorems, merged Google DeepMind Formal Conjectures contributor, OEIS open conjecture resolutions, and 1.58-bit ternary Rust neural engines.">
+  <meta name="description" content="Shlok Bendkule (l4rp7): Lean 4.33.1 kernel-verified formalizations for google-deepmind/formal-conjectures, original OEIS open conjecture resolutions, and 1.58-bit ternary Rust inference systems.">
   <meta name="author" content="Shlok Bendkule">
   <link rel="canonical" href="https://l4rp7.github.io/">
-  <meta property="og:title" content="Shlok Bendkule (l4rp7) — Formal Mathematics &amp; AI Systems Research">
-  <meta property="og:description" content="65 kernel-verified Lean 4.33.1 proofs, merged google-deepmind/formal-conjectures PR #8692 + 15 approved PRs, OEIS open conjecture resolutions, and ternary Rust engines.">
-  <meta property="og:type" content="profile">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://l4rp7.github.io/">
+  <meta property="og:title" content="Shlok Bendkule (l4rp7) — Formal Mathematics &amp; AI Systems Research">
+  <meta property="og:description" content="65 kernel-verified Lean 4.33.1 theorems, original OEIS open conjecture resolutions, and pure-Rust 1.58-bit ternary neural inference systems.">
+  <meta property="og:image" content="https://l4rp7.github.io/assets/hero-geometry.png">
+  <meta property="og:site_name" content="Shlok Bendkule · Archive">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shlok Bendkule (l4rp7) — Formal Mathematics &amp; AI Systems Research">
+  <meta name="twitter:description" content="Kernel-verified Lean 4.33.1 formalizations, OEIS open conjecture resolutions, and 1.58-bit ternary Rust inference systems.">
+  <meta name="twitter:image" content="https://l4rp7.github.io/assets/hero-geometry.png">
+
+  <!-- Typography: Newsreader, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data: Person + ScholarlyArticle + WebSite -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://l4rp7.github.io/#website",
+        "url": "https://l4rp7.github.io/",
+        "name": "Shlok Bendkule (l4rp7) — Formal Mathematics & AI Systems Research",
+        "description": "Research archive of Shlok Bendkule covering Lean 4.33.1 formal verification, OEIS conjecture resolutions, and 1.58-bit ternary Rust neural systems.",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://l4rp7.github.io/#person" }
+      },
+      {
         "@type": "Person",
+        "@id": "https://l4rp7.github.io/#person",
         "name": "Shlok Bendkule",
         "alternateName": "l4rp7",
         "url": "https://l4rp7.github.io/",
-        "sameAs": [
-          "https://github.com/l4rp7",
-          "https://orcid.org/0009-0004-8376-4387",
-          "https://github.com/l4rp7/formal-conjectures-proofs",
-          "https://github.com/l4rp7/ternary-rust-lab"
+        "identifier": [
+          {
+            "@type": "PropertyValue",
+            "propertyID": "ORCID",
+            "value": "0009-0004-8376-4387"
+          }
         ],
-        "jobTitle": "Independent AI Engineer & Formal Mathematics Researcher",
-        "knowsAbout": ["Lean 4", "Formal Verification", "Number Theory", "OEIS", "Erdos Problems", "1.58-bit Ternary Neural Networks", "Rust"]
+        "sameAs": [
+          "https://orcid.org/0009-0004-8376-4387",
+          "https://github.com/l4rp7",
+          "https://doi.org/10.5281/zenodo.24713498"
+        ],
+        "jobTitle": "Independent Researcher in Formal Mathematics & AI Systems",
+        "knowsAbout": [
+          "Lean 4",
+          "Formal Verification",
+          "Number Theory",
+          "OEIS",
+          "Erdős Problems",
+          "1.58-bit Ternary Neural Networks",
+          "Rust SIMD Kernels"
+        ]
       },
       {
         "@type": "ScholarlyArticle",
-        "headline": "Kernel-Verified Lean 4.33.1 Proofs and Open Conjecture Resolutions (Formal Conjectures & OEIS)",
-        "author": { "@type": "Person", "name": "Shlok Bendkule" },
+        "@id": "https://doi.org/10.5281/zenodo.24713498",
+        "name": "Kernel-Verified Lean 4 Proofs and Open Conjecture Resolutions (Formal Conjectures & OEIS)",
+        "headline": "Kernel-Verified Lean 4.33.1 Proofs and Open Conjecture Resolutions",
+        "author": { "@id": "https://l4rp7.github.io/#person" },
         "datePublished": "2026-12-01",
+        "version": "1.0.1",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
         "identifier": "https://doi.org/10.5281/zenodo.24713498",
         "sameAs": "https://doi.org/10.5281/zenodo.24713498",
-        "url": "https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.0.0",
-        "codeRepository": "https://github.com/l4rp7/formal-conjectures-proofs"
+        "url": "https://github.com/l4rp7/formal-conjectures-proofs",
+        "isPartOf": { "@id": "https://l4rp7.github.io/#website" },
+        "keywords": [
+          "Lean 4.33.1",
+          "Mathlib",
+          "google-deepmind/formal-conjectures",
+          "OEIS",
+          "Erdős Problems"
+        ]
       }
     ]
   }
   </script>
-  <style>
-    :root { --bg:#07090f; --card:#101624; --border:#1f2b42; --fg:#f1f5f9; --muted:#94a3b8; --cyan:#38bdf8; --emerald:#10b981; --gold:#f5b731; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
-    main { max-width:920px; margin:0 auto; padding:48px 20px 80px; }
-    .badge { display:inline-block; font-family:ui-monospace,SFMono-Regular,monospace; font-size:12px; padding:4px 10px; border-radius:999px; border:1px solid var(--border); color:var(--cyan); background:#0c1a2a; margin-right:6px; }
-    .badge.merged { color:var(--emerald); border-color:#155e49; background:#09261e; }
-    .badge.gold { color:var(--gold); border-color:#664d14; background:#231b08; }
-    h1 { font-size:clamp(2rem,5vw,3rem); margin:12px 0 8px; letter-spacing:-0.02em; }
-    h2 { font-size:1.35rem; margin:40px 0 14px; border-bottom:1px solid var(--border); padding-bottom:8px; }
-    p.lead { color:var(--muted); font-size:1.1rem; max-width:740px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:24px 0; }
-    .stat { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; }
-    .stat .num { font-size:2rem; font-weight:800; color:var(--cyan); line-height:1.1; }
-    .stat .lbl { font-size:0.88rem; color:var(--muted); margin-top:4px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin-bottom:14px; }
-    a { color:var(--cyan); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    ul { padding-left:20px; margin:8px 0; }
-    li { margin:6px 0; }
-    .pr-grid { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
-    .pr-pill { font-family:ui-monospace,monospace; font-size:13px; padding:5px 10px; border-radius:8px; background:#0d1422; border:1px solid var(--border); color:var(--fg); }
-    .pr-pill.m { border-color:var(--emerald); color:var(--emerald); }
-    footer { margin-top:56px; color:var(--muted); font-size:0.9rem; border-top:1px solid var(--border); padding-top:20px; }
-  </style>
 </head>
 <body>
-<main>
-  <div>
-    <span class="badge">Lean 4.33.1</span>
-    <span class="badge merged">DeepMind Formal Conjectures Contributor</span>
-    <span class="badge gold">1.58-bit Ternary Rust</span>
-    <a href="https://doi.org/10.5281/zenodo.24713498" class="badge merged">DOI: 10.5281/zenodo.24713498</a>
-    <a href="https://orcid.org/0009-0004-8376-4387" class="badge">ORCID: 0009-0004-8376-4387</a>
-  </div>
-  <h1>Shlok Bendkule <span style="color:var(--muted);font-weight:400;">(@l4rp7)</span></h1>
-  <p class="lead">Independent AI Engineer &amp; Formal Mathematics Contributor focused on machine-checked Lean 4 theorem proving, open OEIS conjecture resolutions, recursive self-improvement (RSI), and custom 1.58-bit ternary Rust neural engines.</p>
-
-  <div class="grid">
-    <div class="stat"><div class="num">65</div><div class="lbl">Lean 4.33.1 Kernel-Verified Theorems (43 files, 0 sorry)</div></div>
-    <div class="stat"><div class="num" style="color:var(--emerald);">1 Merged + 15</div><div class="lbl">Approved PRs on google-deepmind/formal-conjectures</div></div>
-    <div class="stat"><div class="num" style="color:var(--gold);">36</div><div class="lbl">OEIS Conjectures &amp; Write-Ups Formalized</div></div>
-    <div class="stat"><div class="num">0</div><div class="lbl">Custom Axioms, sorry, admit, or native_decide</div></div>
-  </div>
-
-  <h2>1. Google DeepMind Formal Conjectures — Merged &amp; Approved PRs</h2>
-  <div class="card">
-    <p><span class="badge merged">MERGED</span> <strong><a href="https://github.com/google-deepmind/formal-conjectures/pull/8692">PR #8692</a></strong> — <code>Arxiv/2607.27197/MaxwellConjecture</code>: formal proof of <code>maxwell_conjecture.variants.two_charges</code> (merged Dec 1, 2026).</p>
-    <p style="color:var(--muted);margin-bottom:6px;">15 Additional Approved PRs (awaiting merge queue):</p>
-    <div class="pr-grid">
-      <a class="pr-pill m" href="https://github.com/google-deepmind/formal-conjectures/pull/8692">#8692 MERGED</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8598">#8598 OEIS/189409</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8617">#8617 Arxiv/2607.05739</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8618">#8618 Erdos #780</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8620">#8620 Erdos #704</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8621">#8621 Erdos #1069</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8622">#8622 Erdos #1070</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8636">#8636 SquarePacking</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8637">#8637 OEIS/105751</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8639">#8639 Erdos #942</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8641">#8641 BusyBeaver BB(1)</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8642">#8642 Erdos #633</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8644">#8644 Erdos #340</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8645">#8645 Pollock 241</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8655">#8655 Erdos #1088</a>
-      <a class="pr-pill" href="https://github.com/google-deepmind/formal-conjectures/pull/8656">#8656 SimpleGraph.lemma3</a>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="brand" href="#top">SHLOK BENDKULE <span class="brand-sep" aria-hidden="true">&middot;</span> ARCHIVE</a>
+      <nav class="nav-primary" aria-label="Primary navigation">
+        <a href="#proofs">Proofs</a>
+        <a href="#systems">Systems</a>
+        <a href="#citation">Citation</a>
+      </nav>
+      <div class="masthead-ids" aria-label="Researcher identifiers">
+        <a href="https://github.com/l4rp7" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="id-sep" aria-hidden="true">/</span>
+        <a href="https://orcid.org/0009-0004-8376-4387" target="_blank" rel="noopener noreferrer" title="ORCID iD">ORCID 0009-0004-8376-4387</a>
+        <span class="id-sep" aria-hidden="true">/</span>
+        <a href="https://doi.org/10.5281/zenodo.24713498" target="_blank" rel="noopener noreferrer" title="Zenodo Permanent DOI">DOI 10.5281/zenodo.24713498</a>
+      </div>
     </div>
-  </div>
+  </header>
 
-  <h2>2. Kernel-Verified Proof Archive &amp; Open OEIS Conjectures</h2>
-  <div class="card">
-    <p>Every theorem in <a href="https://github.com/l4rp7/formal-conjectures-proofs"><strong>l4rp7/formal-conjectures-proofs</strong></a> (<a href="https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.0.0">Release v1.0.0</a>) is independently kernel-checked under <code>leanprover/lean4:v4.33.1</code> with <code>-DwarningAsError=true</code> and only standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>).</p>
-    <ul>
-      <li><strong>Open OEIS Conjecture Resolutions &amp; Write-Ups</strong>: <a href="https://github.com/l4rp7/formal-conjectures-proofs/tree/main/oeis-conjectures">oeis-conjectures/</a> &amp; <a href="https://github.com/l4rp7/formal-conjectures-proofs/tree/main/proofs/oeis">proofs/oeis/</a> (36 OEIS files including A189409 counterexample, A105751, A206911, A211417, A211420, A256012, A282779, A289411)</li>
-      <li><strong>Erdős Problems Formalizations</strong>: <a href="https://github.com/l4rp7/formal-conjectures-proofs/tree/main/proofs/erdos">proofs/erdos/</a> (#340, #633, #704, #780, #942, #1069, #1070, #1088)</li>
-      <li><strong>Wikipedia &amp; arXiv Formalizations</strong>: <a href="https://github.com/l4rp7/formal-conjectures-proofs/tree/main/proofs/wikipedia">proofs/wikipedia/</a> &amp; <a href="https://github.com/l4rp7/formal-conjectures-proofs/tree/main/proofs/arxiv">proofs/arxiv/</a> (Pollock's 241 exceptions, Busy Beaver BB(1), Square Packing, Maxwell Conjecture)</li>
-    </ul>
-  </div>
+  <main id="top">
+    <!-- Asymmetric 2-Column Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">FORMAL MATHEMATICS &amp; AI SYSTEMS</p>
+          <h1>Shlok <em>Bendkule</em></h1>
+          <p class="hero-lead">
+            Independent researcher (<span class="mono-inline">l4rp7</span>) working at the intersection of
+            machine-checked theorem proving and low-bitwidth neural inference systems.
+          </p>
 
-  <h2>3. AI Systems Engineering</h2>
-  <div class="card">
-    <ul>
-      <li><a href="https://github.com/l4rp7/ternary-rust-lab"><strong>ternary-rust-lab</strong></a> — Custom 1.58-bit ternary (<code>{-1, 0, +1}</code>) CPU inference &amp; continual-learning neural engine in zero-bloat Rust with AVX2 SIMD kernels.</li>
-      <li><a href="https://github.com/l4rp7"><strong>GitHub Profile (@l4rp7)</strong></a> — All public repositories, releases, and formalization metadata.</li>
-    </ul>
-  </div>
+          <div class="bio-tracks">
+            <div class="bio-track">
+              <h2>Original Open Conjecture Resolutions (OEIS)</h2>
+              <p>
+                Complete mathematical resolutions and counterexample constructions for live
+                <a href="https://github.com/l4rp7/formal-conjectures-proofs/tree/main/oeis-conjectures" target="_blank" rel="noopener noreferrer">OEIS conjectures</a>
+                (<span class="mono-inline">A000045</span>, <span class="mono-inline">A000918</span>,
+                <span class="mono-inline">A008366</span>, <span class="mono-inline">A080674</span>),
+                written with explicit analytic and number-theoretic proofs independent of heuristic verification.
+              </p>
+            </div>
+            <div class="bio-track">
+              <h2>Machine-Checked Lean 4.33.1 Formalizations</h2>
+              <p>
+                65 kernel-verified main theorems across 43 Lean&nbsp;4 modules compiled under
+                <span class="mono-inline">-DwarningAsError=true</span> with zero <span class="mono-inline">sorry</span>,
+                zero <span class="mono-inline">native_decide</span>, and standard axioms only
+                (<span class="mono-inline">propext</span>, <span class="mono-inline">Classical.choice</span>, <span class="mono-inline">Quot.sound</span>),
+                contributed upstream to
+                <a href="https://github.com/google-deepmind/formal-conjectures" target="_blank" rel="noopener noreferrer">google-deepmind/formal-conjectures</a>.
+              </p>
+            </div>
+          </div>
 
-  <footer>
-    Shlok Bendkule (@l4rp7) &middot; Cite via <a href="https://github.com/l4rp7/formal-conjectures-proofs/blob/main/CITATION.cff">CITATION.cff</a> &middot; <a href="https://github.com/l4rp7/formal-conjectures-proofs/blob/main/formalization.yaml">formalization.yaml</a>
+          <div class="hero-actions">
+            <a class="action-primary" href="https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer">
+              Read Archive v1.0.1 <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="action-secondary" href="https://doi.org/10.5281/zenodo.24713498" target="_blank" rel="noopener noreferrer">
+              Cite via Zenodo DOI <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="plate-frame hero-plate">
+          <img
+            src="assets/hero-geometry.png"
+            alt="Monograph Plate I: Unit-distance graph geometry and barycentric triangle subdivisions rendered in Prussian Cobalt, Burnt Terracotta, and Warm Plum ink."
+            width="880"
+            height="1092"
+            fetchpriority="high"
+          >
+          <figcaption>FIG. 01 &mdash; UNIT-DISTANCE &amp; BARYCENTRIC CONSTRUCTIONS</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Hairline Typographic Ledger -->
+    <section class="ledger" aria-label="Verification ledger">
+      <div class="container">
+        <dl class="ledger-grid">
+          <div class="ledger-cell">
+            <dt>Kernel-Verified Theorems</dt>
+            <dd class="ledger-num">65</dd>
+            <dd class="ledger-note">Across 43 Lean 4.33.1 files</dd>
+          </div>
+          <div class="ledger-cell">
+            <dt>Approved DeepMind PRs</dt>
+            <dd class="ledger-num"><span class="accent-terracotta">1</span> Merged + 15</dd>
+            <dd class="ledger-note">google-deepmind/formal-conjectures</dd>
+          </div>
+          <div class="ledger-cell">
+            <dt>OEIS Formalizations</dt>
+            <dd class="ledger-num">36</dd>
+            <dd class="ledger-note">Plus 4 open conjecture write-ups</dd>
+          </div>
+          <div class="ledger-cell">
+            <dt>Sorry / Custom Axioms</dt>
+            <dd class="ledger-num">0</dd>
+            <dd class="ledger-note">lake --wfail build clean</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Interactive Filterable Theorem & PR Index -->
+    <section id="proofs" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="kicker">SECTION I &middot; FORMAL VERIFICATION INDEX</p>
+            <h2>Upstream DeepMind Pull Requests &amp; Proof Registry</h2>
+          </div>
+          <p class="section-intro">
+            All 16 reviewed contributions to
+            <a href="https://github.com/google-deepmind/formal-conjectures" target="_blank" rel="noopener noreferrer">google-deepmind/formal-conjectures</a>,
+            cross-indexed to their archived Lean&nbsp;4.33.1 source modules in
+            <a href="https://github.com/l4rp7/formal-conjectures-proofs" target="_blank" rel="noopener noreferrer">l4rp7/formal-conjectures-proofs</a>.
+          </p>
+        </div>
+
+        <div class="index-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Filter pull requests by category">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All (16)</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="merged">Merged</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="erdos">Erd&#337;s</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="oeis">OEIS</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="arxiv-wiki">Wikipedia &amp; arXiv</button>
+          </div>
+          <div class="search-wrap">
+            <label for="pr-search" class="sr-only">Filter proofs by PR number, theorem, or topic</label>
+            <input
+              id="pr-search"
+              type="search"
+              placeholder="Filter by PR #, theorem, or topic..."
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <span id="pr-count" class="result-count" aria-live="polite">16 of 16</span>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="proof-table">
+            <thead>
+              <tr>
+                <th scope="col" class="col-pr">PR</th>
+                <th scope="col" class="col-status">Status</th>
+                <th scope="col" class="col-domain">Corpus</th>
+                <th scope="col" class="col-theorem">Declaration &amp; Subject</th>
+                <th scope="col" class="col-links">Links</th>
+              </tr>
+            </thead>
+            <tbody id="pr-tbody">
+              <!-- Populated by app.js; graceful noscript fallback below -->
+            </tbody>
+          </table>
+          <p id="pr-empty" class="empty-state" hidden>No formalizations match the current filter.</p>
+          <noscript>
+            <p class="noscript-note">
+              Enable JavaScript for interactive filtering, or browse the complete 16-PR catalog directly in
+              <a href="https://github.com/l4rp7/formal-conjectures-proofs">l4rp7/formal-conjectures-proofs</a>.
+            </p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Systems & Neural Architecture Feature -->
+    <section id="systems" class="section section-ruled">
+      <div class="container systems-grid">
+        <figure class="plate-frame systems-plate">
+          <img
+            src="assets/systems-emblem.png"
+            alt="Monograph Plate II: 1.58-bit ternary lattice grid transitioning into a formal deductive proof tree."
+            width="880"
+            height="1092"
+            loading="lazy"
+          >
+          <figcaption>FIG. 02 &mdash; TERNARY LATTICE &amp; PROOF TREE</figcaption>
+        </figure>
+
+        <div class="systems-copy">
+          <p class="kicker">SECTION II &middot; SYSTEMS &amp; NEURAL ARCHITECTURE</p>
+          <h2>1.58-Bit Ternary Inference &amp; Continual Learning in Pure Rust</h2>
+          <p class="systems-lead">
+            <a href="https://github.com/l4rp7/ternary-rust-lab" target="_blank" rel="noopener noreferrer" class="mono-link">l4rp7/ternary-rust-lab</a>
+            is a CPU-scale systems and kernel testbed implementing end-to-end 1.58-bit
+            (<span class="mono-inline">{-1, 0, +1}</span>) ternary neural training, zero-multiply AVX2/FMA SIMD inference,
+            and gated closed-loop continual updates with zero Python in the hot loop (only <span class="mono-inline">rayon</span> in <span class="mono-inline">Cargo.toml</span>).
+          </p>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>AVX2 / FMA Kernels</dt>
+              <dd>
+                4-trit-per-byte packed <span class="mono-inline">.t158</span> inference eliminates floating-point weight multiplies in
+                <span class="mono-inline">BitLinear</span> passes, reaching <strong>11,098 tok/s</strong> peak (9,477 tok/s live)
+                and a <strong>6.05&times;</strong> pure-Rust STE training speedup on a 2-core Xeon VM.
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt>Numerical Verification</dt>
+              <dd>
+                <strong>0.00e0</strong> bit-for-bit forward logit parity between latent <span class="mono-inline">.fp32</span> and packed
+                <span class="mono-inline">.t158</span> checkpoints, verified across <strong>25/25</strong> release tests and
+                finite-difference gradient checks (<span class="mono-inline">&lt; 1e-4</span>) with exact scalar tail loops.
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt>Continual Learning</dt>
+              <dd>
+                Evaluates weight-space probe surgery and gated closed-loop updates against deterministic FNV-1a locked
+                heldout (<span class="mono-inline">n = 128</span>) and retention (<span class="mono-inline">n = 300</span>) splits,
+                explicitly separating memorization from general reasoning.
+              </dd>
+            </div>
+          </dl>
+
+          <div class="hero-actions">
+            <a class="action-primary" href="https://github.com/l4rp7/ternary-rust-lab" target="_blank" rel="noopener noreferrer">
+              Inspect Repository <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="action-secondary" href="https://github.com/l4rp7/ternary-rust-lab/blob/main/experiments.tsv" target="_blank" rel="noopener noreferrer">
+              Experiment Ledger (.tsv) <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Citation & Provenance Block -->
+    <section id="citation" class="section section-ruled">
+      <div class="container citation-grid">
+        <div class="citation-meta">
+          <p class="kicker">SECTION III &middot; CITATION &amp; PROVENANCE</p>
+          <h2>Archival Record &amp; BibTeX</h2>
+          <p>
+            The formal proof archive is permanently archived via Zenodo under Apache&nbsp;2.0 with
+            machine-readable provenance metadata for automated verification pipelines and bibliographic indexing.
+          </p>
+          <dl class="provenance-list">
+            <div>
+              <dt>Permanent DOI</dt>
+              <dd><a href="https://doi.org/10.5281/zenodo.24713498" target="_blank" rel="noopener noreferrer">10.5281/zenodo.24713498</a></dd>
+            </div>
+            <div>
+              <dt>ORCID iD</dt>
+              <dd><a href="https://orcid.org/0009-0004-8376-4387" target="_blank" rel="noopener noreferrer">0009-0004-8376-4387</a></dd>
+            </div>
+            <div>
+              <dt>Release Tag</dt>
+              <dd><a href="https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer">v1.0.1 (2026-12-01)</a></dd>
+            </div>
+            <div>
+              <dt>Metadata Files</dt>
+              <dd class="meta-links">
+                <a href="https://github.com/l4rp7/formal-conjectures-proofs/blob/main/CITATION.cff" target="_blank" rel="noopener noreferrer">CITATION.cff</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="https://github.com/l4rp7/formal-conjectures-proofs/blob/main/formalization.yaml" target="_blank" rel="noopener noreferrer">formalization.yaml</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="bibtex-panel">
+          <div class="bibtex-bar">
+            <span class="bibtex-label">BIBTEX &middot; @SOFTWARE</span>
+            <button type="button" id="copy-bibtex" class="btn-copy">Copy BibTeX</button>
+          </div>
+          <pre id="bibtex-code"><code>@software{bendkule2026formalconjectures,
+  author       = {Bendkule, Shlok},
+  title        = {{Kernel-Verified Lean 4 Proofs and Open Conjecture Resolutions (Formal Conjectures \&amp; OEIS)}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.1},
+  doi          = {10.5281/zenodo.24713498},
+  url          = {https://doi.org/10.5281/zenodo.24713498},
+  orcid        = {0009-0004-8376-4387}
+}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="container colophon-inner">
+      <p>Shlok Bendkule (<span class="mono-inline">l4rp7</span>) &middot; Archival Journal &amp; Systems Portfolio</p>
+      <p class="colophon-links">
+        <a href="https://github.com/l4rp7" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://orcid.org/0009-0004-8376-4387" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://doi.org/10.5281/zenodo.24713498" target="_blank" rel="noopener noreferrer">Zenodo</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://github.com/l4rp7/formal-conjectures-proofs" target="_blank" rel="noopener noreferrer">Lean 4 Archive</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://github.com/l4rp7/ternary-rust-lab" target="_blank" rel="noopener noreferrer">Ternary Rust Lab</a>
+      </p>
+    </div>
   </footer>
-</main>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
