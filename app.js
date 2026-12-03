@@ -3,6 +3,7 @@
 
   const ARCHIVE_BASE = "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/";
   const PR_BASE = "https://github.com/google-deepmind/formal-conjectures/pull/";
+  const DEFAULT_VISIBLE = 6;
 
   const PULL_REQUESTS = [
     {
@@ -151,14 +152,34 @@
     }
   ];
 
+  // Theme toggle
+  const themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const next = isDark ? "light" : "dark";
+      if (next === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      } else {
+        document.documentElement.removeAttribute("data-theme");
+      }
+      try {
+        localStorage.setItem("theme", next);
+      } catch (_e) {}
+    });
+  }
+
+  // Proof registry filtering & expand/collapse
   const tbody = document.getElementById("pr-tbody");
   const countEl = document.getElementById("pr-count");
   const emptyEl = document.getElementById("pr-empty");
   const searchInput = document.getElementById("pr-search");
-  const filterButtons = Array.from(document.querySelectorAll(".filter-tab"));
+  const toggleBtn = document.getElementById("pr-toggle");
+  const filterButtons = Array.from(document.querySelectorAll(".tab"));
 
   let activeFilter = "all";
   let searchQuery = "";
+  let expanded = false;
 
   function escapeHtml(text) {
     return String(text)
@@ -181,12 +202,26 @@
   function render() {
     if (!tbody) return;
     const filtered = PULL_REQUESTS.filter(matches);
+    const isFiltering = activeFilter !== "all" || searchQuery.length > 0;
+    const visible = isFiltering || expanded ? filtered : filtered.slice(0, DEFAULT_VISIBLE);
 
     if (countEl) {
-      countEl.textContent = `${filtered.length} of ${PULL_REQUESTS.length}`;
+      countEl.textContent = isFiltering
+        ? `${filtered.length} of ${PULL_REQUESTS.length}`
+        : `${visible.length} of ${PULL_REQUESTS.length}`;
     }
 
-    if (filtered.length === 0) {
+    if (toggleBtn) {
+      if (isFiltering || filtered.length <= DEFAULT_VISIBLE) {
+        toggleBtn.hidden = true;
+      } else {
+        toggleBtn.hidden = false;
+        toggleBtn.textContent = expanded ? "Show top 6 proofs" : `Show all ${filtered.length} proofs`;
+        toggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+      }
+    }
+
+    if (visible.length === 0) {
       tbody.innerHTML = "";
       if (emptyEl) emptyEl.hidden = false;
       return;
@@ -194,21 +229,21 @@
 
     if (emptyEl) emptyEl.hidden = true;
 
-    tbody.innerHTML = filtered
+    tbody.innerHTML = visible
       .map((item) => {
         const isMerged = item.status === "merged";
         const prUrl = `${PR_BASE}${item.pr}`;
         const archiveUrl = item.archivePath.endsWith(".lean")
           ? `${ARCHIVE_BASE}${item.archivePath}`
           : `https://github.com/l4rp7/formal-conjectures-proofs/tree/main/${item.archivePath}`;
-        const statusLabel = isMerged ? "MERGED" : "APPROVED";
-        const statusClass = isMerged ? "status-mark status-merged" : "status-mark status-approved";
+        const statusLabel = isMerged ? "Merged" : "Approved";
+        const statusClass = isMerged ? "status-pill is-merged" : "status-pill";
 
-        return `<tr class="${isMerged ? "is-merged" : ""}">
-          <td class="col-pr"><a class="pr-num" href="${prUrl}" target="_blank" rel="noopener noreferrer">#${item.pr}</a></td>
-          <td class="col-status"><span class="${statusClass}">${statusLabel}</span></td>
-          <td class="col-domain">${escapeHtml(item.corpus)}</td>
-          <td class="col-theorem">
+        return `<tr>
+          <td class="col-pr"><a href="${prUrl}" target="_blank" rel="noopener noreferrer">#${item.pr}</a></td>
+          <td class="col-status"><span class="${statusClass}"><span class="status-dot" aria-hidden="true"></span>${statusLabel}</span></td>
+          <td class="col-corpus">${escapeHtml(item.corpus)}</td>
+          <td class="col-decl">
             <span class="decl-name">${escapeHtml(item.declaration)}</span>
             <span class="decl-summary">${escapeHtml(item.summary)}</span>
           </td>
@@ -243,6 +278,14 @@
     });
   }
 
+  if (toggleBtn) {
+    toggleBtn.addEventListener("click", () => {
+      expanded = !expanded;
+      render();
+    });
+  }
+
+  // BibTeX copy
   const copyBtn = document.getElementById("copy-bibtex");
   const bibtexEl = document.getElementById("bibtex-code");
 
@@ -251,8 +294,6 @@
       const text = bibtexEl.textContent || "";
       try {
         await navigator.clipboard.writeText(text);
-        copyBtn.textContent = "Copied";
-        copyBtn.classList.add("is-copied");
       } catch (_err) {
         const area = document.createElement("textarea");
         area.value = text;
@@ -263,13 +304,13 @@
         area.select();
         document.execCommand("copy");
         document.body.removeChild(area);
-        copyBtn.textContent = "Copied";
-        copyBtn.classList.add("is-copied");
       }
+      copyBtn.textContent = "Copied";
+      copyBtn.classList.add("is-copied");
       window.setTimeout(() => {
-        copyBtn.textContent = "Copy BibTeX";
+        copyBtn.textContent = "Copy";
         copyBtn.classList.remove("is-copied");
-      }, 2200);
+      }, 2000);
     });
   }
 
