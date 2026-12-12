@@ -4,6 +4,45 @@
       const MATH_RECORDS = [
         {
           idx: "01",
+          title: "Erdős #169 & #153",
+          sub: "k-AP-free harmonic sums & Sidon gaps",
+          metric: "f(4) > 4.441 · liminf > 28",
+          status: "ok",
+          statusLabel: "Listed · aiXiv:2612.03871 (v2)",
+          summary: "Simultaneous 13-cone surgery on Walker's S₅₅ beats his 5,603-core-hour f(4) record, a Zero-Free Base-p Kempner theorem gives new f(6), f(8), f(9) bounds, and exact rational deg-120 Legendre–Hankel duality proves liminf f(n) ≥ 78553515076/2804263935 > 28 for Erdős #153.",
+          facts: [
+            ["Erdős #169 f(4)", "≥ 4.441002127480 (> +0.001248 over Walker)"],
+            ["Erdős #169 f(6,8,9)", "f(6) ≥ 8.25828 · f(8) ≥ 13.76295 · f(9) ≥ 13.79152"],
+            ["Erdős #153 Bound", "liminf f(n) ≥ 28.0121689316 (+75.08% over 16)"],
+            ["Near-Extremal", "F(A) ≥ 8 ln(1/(max(ε,0)+6n⁻½)) − 45 (n ≥ 100)"]
+          ],
+          links: [
+            { label: "aiXiv:2612.03871", url: "https://aixiv.online/abs/2612.03871" },
+            { label: "Zenodo v1.8.0", url: "https://zenodo.org/records/25102078" }
+          ]
+        },
+        {
+          idx: "02",
+          title: "Erdős #1011 (r = 4)",
+          sub: "Triangle-free 4-chromatic threshold",
+          metric: "63 / 75 orders closed",
+          status: "ok",
+          statusLabel: "Listed · aiXiv:2612.03871 (v2)",
+          summary: "Repaired a multi-edge contraction gap in Ren–Wang–Wang–Yang eq. (3.9), tightened f₄(n) = ⌊(n−3)²/4⌋ + 6 from n ≥ 90 down to n ≥ 29 (closing 29–32), and dual-verified f₄(15) = 42 and f₄(16) = 48 (gap narrowed to [17, 28]).",
+          facts: [
+            ["Analytic Reduction", "n ≥ 90 → n ≥ 29 (61 orders closed)"],
+            ["Exact Finite Orders", "f₄(15) = 42, f₄(16) = 48 (open gap [17, 28])"],
+            ["Uniqueness & Thm 1.5", "Uniqueness n ≥ 31 · RWWY Thm 1.5 n ≥ 34"],
+            ["Lean 4 PR", "google-deepmind/formal-conjectures #10233"]
+          ],
+          links: [
+            { label: "aiXiv:2612.03871", url: "https://aixiv.online/abs/2612.03871" },
+            { label: "PR #10233", url: "https://github.com/google-deepmind/formal-conjectures/pull/10233" },
+            { label: "Problem #1011", url: "https://erdosproblemaday.com/problem/1011" }
+          ]
+        },
+        {
+          idx: "03",
           title: "Erdős #301",
           sub: "Unit-fraction sum-free upper bound",
           metric: "f(N) ≤ (192041/244608)N",
@@ -13,54 +52,72 @@
           facts: [
             ["Bound", "f(N) ≤ (192041/244608 + o(1))N"],
             ["Verification", "Live · submission bt5932"],
-            ["Archive", "formal-conjectures-proofs v1.7.0"]
+            ["Archive", "formal-conjectures-proofs v1.8.0"]
           ],
           links: [
             { label: "Live Verification", url: "https://erdosproblemaday.com/submission/bt5932" },
-            { label: "Zenodo v1.7.0", url: "https://zenodo.org/records/25091391" }
-          ]
-        },
-        {
-          idx: "02",
-          title: "Erdős #1011 (r = 4)",
-          sub: "Triangle-free 4-chromatic threshold",
-          metric: "59 / 75 orders closed",
-          status: "pending",
-          statusLabel: "Submitted · erdosproblemaday.com",
-          summary: "Closed 59 of the 75 open orders (15 ≤ n ≤ 89) for f₄(n) = ⌊(n−3)²/4⌋ + 6 by tightening the analytic threshold of Ren–Wang–Wang–Yang from n ≥ 90 down to n ≥ 33 and completing dual-solver exact enumeration at n = 15 and n = 16.",
-          facts: [
-            ["Analytic Reduction", "n ≥ 90 → n ≥ 33 (57 orders)"],
-            ["Exact Finite Orders", "f₄(15) = 42, f₄(16) = 48 (gap [17, 32])"],
-            ["Enumeration", "1,555,126 classes at n = 16, dual C++ verified"],
-            ["Uniqueness", "G ∈ G(n) for n ≥ 34; stability n ≥ 38"]
-          ],
-          links: [
-            { label: "Problem #1011", url: "https://erdosproblemaday.com/problem/1011" },
-            { label: "Zenodo v1.7.0", url: "https://zenodo.org/records/25091391" }
-          ]
-        },
-        {
-          idx: "03",
-          title: "Ramsey & Van der Waerden",
-          sub: "7 combinatorial lower-bound records",
-          metric: "W(3,8) ≥ 494,286",
-          status: "ok",
-          statusLabel: "leaps-in-bounds PR #241 & #242",
-          summary: "Explicit verified colorings establishing 7 new lower bounds in Ramsey and Van der Waerden theory, including a +107.3% jump on W(3,8) over the 2007 benchmark.",
-          facts: [
-            ["W(3, 8)", "≥ 494,286 (+107.3% vs. 2007)"],
-            ["W(3, 7)", "≥ 70,361 (+44.1% vs. 2011)"],
-            ["Ramsey", "R(6,14) ≥ 339 · R(7,15) ≥ 589"],
-            ["4-term APs", "W(8..10, 4) + Zenodo preprint"]
-          ],
-          links: [
-            { label: "Witnesses", url: "https://github.com/l4rp7/formal-conjectures-proofs/tree/main/ramsey_vdw_dec2026" },
-            { label: "PR #241", url: "https://github.com/daniel-munro/leaps-in-bounds/pull/241" },
-            { label: "Preprint DOI", url: "https://doi.org/10.5281/zenodo.25018754" }
+            { label: "Zenodo v1.8.0", url: "https://zenodo.org/records/25102078" }
           ]
         },
         {
           idx: "04",
+          title: "Ramsey & Van der Waerden",
+          sub: "15 strict records + 2 recurrence certificates",
+          metric: "PR #478 MERGED · W(5,10)",
+          status: "ok",
+          statusLabel: "leaps-in-bounds PR #478 MERGED (Dec 12, 2026)",
+          summary: "Seven Wave 1 Van der Waerden certificates merged in leaps-in-bounds PR #478 (W(3,9), W(4,8), W(5,8), W(3,11), W(6,8), W(4,10), W(5,9)), alongside W(4,11), W(5,10) ≥ 13,086,046,371 (+1 over BCT/Kim/Xu–Monroe closure), explicit W(6,10) recurrence certificate, and prior R(7,15), W(3,8) records.",
+          facts: [
+            ["PR #478 Merged", "7 VdW bounds live on leaps-in-bounds (Dec 12, 2026)"],
+            ["W(5, 10)", "≥ 13,086,046,371 (+1 over BCT/Kim/Xu–Monroe closure)"],
+            ["Recurrence Certs", "Explicit W(4,10) ≥ 1,189,640,580 & W(6,10) ≥ 132,050,104,270"],
+            ["Prior Records", "W(3,8) ≥ 494,286 · W(3,7) ≥ 70,361 · R(7,15) ≥ 589"]
+          ],
+          links: [
+            { label: "PR #478 (Merged)", url: "https://github.com/daniel-munro/leaps-in-bounds/pull/478" },
+            { label: "aiXiv:2612.03872", url: "https://aixiv.online/abs/2612.03872" },
+            { label: "Zenodo v1.8.0", url: "https://zenodo.org/records/25102078" }
+          ]
+        },
+        {
+          idx: "05",
+          title: "Sorting Networks",
+          sub: "27 exact-verified comparator networks",
+          metric: "14 new (PR #26) · 13 (#25)",
+          status: "pending",
+          statusLabel: "bertdobbelaere/SorterHunter PR #26 & #25",
+          summary: "27 improved Low-Avg-Swaps sorting networks across N = 13..61 (14 Wave 1 networks in PR #26 disjoint from 13 in Issue #25), certified via exact ternary {0,1,2} cluster-merging DP (reproducing 14/14 master baselines to 8 decimals) and CaDiCaL Tseitin UNSAT proofs.",
+          facts: [
+            ["Wave 1 (PR #26)", "14 networks (N = 17..51; N=31 Δ=−0.95374462)"],
+            ["Prior (Issue #25)", "13 networks (N = 13..61)"],
+            ["Exact Verifier", "Ternary {0,1,2} DP + CaDiCaL UNSAT sorting proof"]
+          ],
+          links: [
+            { label: "SorterHunter PR #26", url: "https://github.com/bertdobbelaere/SorterHunter/pull/26" },
+            { label: "aiXiv:2612.03872", url: "https://aixiv.online/abs/2612.03872" },
+            { label: "Issue #25", url: "https://github.com/bertdobbelaere/SorterHunter/issues/25" }
+          ]
+        },
+        {
+          idx: "06",
+          title: "Erdős #7 & #796 (OEIS)",
+          sub: "Four-prime covering deficits & A401834",
+          metric: "u(3qrs) · +151 OEIS terms",
+          status: "ok",
+          statusLabel: "Listed · aiXiv:2612.03873 (v4)",
+          summary: "Proved the exact infinite covering-deficit formula u(3qrs) = Bell(3qrs) + (q − 1) for all distinct primes 5 ≤ q < r < s (checked on all 35 triples ≤ 23) with 141 new A399152 terms, plus 10 exact SCIP/CaDiCaL terms g₃(66..75) for Erdős #796 (A401834).",
+          facts: [
+            ["Erdős #7 (A399152)", "u(3qrs) = Bell(3qrs) + (q−1) + 141 terms (n=65..205)"],
+            ["Erdős #796 (A401834)", "10 consecutive exact terms g₃(66..75) = 50..57"],
+            ["Live OEIS & WOW-II", "A212334, A189202, A086766 live + WOW-II #241/#290/#432b"]
+          ],
+          links: [
+            { label: "aiXiv:2612.03873", url: "https://aixiv.online/abs/2612.03873" },
+            { label: "OEIS Entries", url: "https://oeis.org/search?q=Shlok+Bendkule" }
+          ]
+        },
+        {
+          idx: "07",
           title: "Fast Matrix Multiplication",
           sub: "19 exact bilinear rank records",
           metric: "⟨18,20,20⟩ : 3892",
@@ -75,79 +132,26 @@
           ],
           links: [
             { label: "fmm_dec2026/", url: "https://github.com/l4rp7/formal-conjectures-proofs/tree/main/fmm_dec2026" },
-            { label: "CRT Verifier", url: "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/fmm_dec2026/verify_fmm_records_l4rp7.py" }
-          ]
-        },
-        {
-          idx: "05",
-          title: "Sorting Networks",
-          sub: "13 exact-verified comparator networks",
-          metric: "N = 13..61",
-          status: "pending",
-          statusLabel: "bertdobbelaere/SorterHunter #25",
-          summary: "13 improved sorting networks across channel widths N = 13 through 61 verified exhaustively by the zero-one principle and submitted upstream to SorterHunter.",
-          facts: [
-            ["Scope", "13 exact-verified networks (N = 13..61)"],
-            ["Upstream Issue", "SorterHunter #25"],
-            ["Archive", "formal-conjectures-proofs v1.7.0"]
-          ],
-          links: [
-            { label: "SorterHunter #25", url: "https://github.com/bertdobbelaere/SorterHunter/issues/25" },
-            { label: "Zenodo v1.7.0", url: "https://zenodo.org/records/25091391" }
-          ]
-        },
-        {
-          idx: "06",
-          title: "Cubes in Cubes & Packomania",
-          sub: "Discrete geometry & 6D sphere packing",
-          metric: "n = 35–820 · hsp6",
-          status: "ok",
-          statusLabel: "Live on Erich Friedman's table",
-          summary: "Quadratic-field Q(√2) cube packings live-credited on Erich Friedman's Cubes in Cubes alongside 4 Packomania records verified to 65 decimal digits.",
-          facts: [
-            ["Cubes in Cubes", "n = 748–751 at 4+4√2; n = 820 at 9+2√2/3"],
-            ["Packomania 6D", "hsp6 N = 151 (r = 0.296553738962…, Δr = +2.47e−5)"],
-            ["Packomania 2D", "crc_700 N = 50, 63, 67 (65-digit mpmath)"]
-          ],
-          links: [
-            { label: "Erich Friedman Live", url: "https://erich-friedman.github.io/packing/cubincub/" },
-            { label: "Preprint DOI", url: "https://doi.org/10.5281/zenodo.25019136" }
-          ]
-        },
-        {
-          idx: "07",
-          title: "CodeTables F₅ & LJCR",
-          sub: "Linear codes & covering designs",
-          metric: "[80,9,52]₅ · C(28,13,4)",
-          status: "ok",
-          statusLabel: "Exhaustively verified",
-          summary: "Quasi-cyclic F₅ linear codes breaking an 18.5-year-old minimum-distance bound—exhaustively checked over all 5⁹ codewords—paired with two La Jolla Covering Repository records.",
-          facts: [
-            ["CodeTables.de F₅", "[80,9,52]₅ (A₅₂=520), [84,9,55]₅, [83,9,54]₅"],
-            ["LJCR Covering", "C(28,13,4) ≤ 53 (0 / 20,475 uncovered 4-tuples)"],
-            ["LJCR Covering", "C(45,14,3) ≤ 58 (0 / 14,190 uncovered triples)"]
-          ],
-          links: [
-            { label: "[80,9,52]₅ Verifier", url: "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/verify_80_9_52_F5.py" },
-            { label: "C(28,13,4) Blocks", url: "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/C_28_13_4_B53_blocks.txt" }
+            { label: "aiXiv:2612.02722", url: "https://aixiv.online/abs/2612.02722" }
           ]
         },
         {
           idx: "08",
-          title: "OEIS & Written on the Wall II",
-          sub: "Number theory & Graffiti.pc proofs",
-          metric: "3 live · 3 proved",
+          title: "Codes, Coverings & Geometry",
+          sub: "F₄/F₅ codes, (v,11,3) coverings, Packomania",
+          metric: "9 codes · 7 cov · 12 pack",
           status: "ok",
-          statusLabel: "OEIS live + WOW-II #241, #290, #432b",
-          summary: "Proofs accepted and published live on OEIS (A212334, A189202, A086766) with Batch 2 in review and Batch 3 staged, alongside three Graffiti.pc Written on the Wall II graph conjectures proved.",
+          statusLabel: "Listed · aiXiv:2612.03872 & Friedman Live",
+          summary: "6 new F₄ linear codes ([206..211,10,137..140]₄) + 3 F₅ codes, 6 new (v,11,3) covering designs + C(45,14,3) ≤ 58, 8 new 82-digit Packomania packings + 4 prior records, and Q(√2) Cubes in Cubes live on Erich Friedman's table.",
           facts: [
-            ["OEIS Live", "A212334, A189202, A086766"],
-            ["OEIS Queue", "Batch 2 in review; Batch 3 (A239455, A179929, A006531) staged"],
-            ["WOW-II Proved", "Conjectures #241 (2007), #290 (2007), #432b (2010)"]
+            ["CodeTables.de", "6 F₄ codes [206..211,10,137..140]₄ + 3 F₅ codes"],
+            ["Covering Designs", "C(38/47/48/49/51/52,11,3) + C(45,14,3) ≤ 58"],
+            ["Packomania", "8 new 82-digit crc_400/600/700/800 + hsp6 N=151"],
+            ["Cubes in Cubes", "Live-credited on Erich Friedman's table (n = 35–820)"]
           ],
           links: [
-            { label: "OEIS Entries", url: "https://oeis.org/search?q=Shlok+Bendkule" },
-            { label: "#241 Proof", url: "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/WOWII_Conjecture_241_Proof_Shlok_l4rp7.md" }
+            { label: "aiXiv:2612.03872", url: "https://aixiv.online/abs/2612.03872" },
+            { label: "Erich Friedman Live", url: "https://erich-friedman.github.io/packing/cubincub/" }
           ]
         }
       ];
@@ -261,11 +265,14 @@
       ];
 
       const ARCHIVES = [
-        { idx: "A·01", title: "VeriBound Preprint", sub: "Formal verification & combinatorial bound synthesis", meta: "aiXiv:2612.02722", url: "https://aixiv.online/abs/2612.02722" },
-        { idx: "A·02", title: "formal-conjectures-proofs v1.7.0", sub: "Permanent Zenodo release archive", meta: "10.5281/zenodo.25091391", url: "https://zenodo.org/records/25091391" },
-        { idx: "A·03", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
-        { idx: "A·04", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" },
-        { idx: "A·05", title: "frontier-math-harness", sub: "Autonomous proof & verification harness", meta: "v1.0.1", url: "https://github.com/l4rp7/frontier-math-harness" }
+        { idx: "A·01", title: "Erdős #169, #153 & #1011 Preprint", sub: "Sharpened analytic & structural bounds (Listed v2)", meta: "aiXiv:2612.03871", url: "https://aixiv.online/abs/2612.03871" },
+        { idx: "A·02", title: "42 Extremal Records + 2 Recurrence Certs", sub: "VdW, Sorting Networks, F₄ codes, coverings, Packomania (Listed v2)", meta: "aiXiv:2612.03872", url: "https://aixiv.online/abs/2612.03872" },
+        { idx: "A·03", title: "Erdős #7, #796 & Lean 4 Preprint", sub: "Four-prime odd moduli, A401834, 6 Lean 4 modules (Listed v4)", meta: "aiXiv:2612.03873", url: "https://aixiv.online/abs/2612.03873" },
+        { idx: "A·04", title: "VeriBound Preprint", sub: "Autonomous discovery via exact verification gates (Listed v5)", meta: "aiXiv:2612.02722", url: "https://aixiv.online/abs/2612.02722" },
+        { idx: "A·05", title: "formal-conjectures-proofs v1.8.0", sub: "Permanent Zenodo release archive (56 Wave 1 artifacts)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
+        { idx: "A·06", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
+        { idx: "A·07", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" },
+        { idx: "A·08", title: "frontier-math-harness", sub: "Autonomous proof & verification harness", meta: "v1.0.1", url: "https://github.com/l4rp7/frontier-math-harness" }
       ];
 
       const ARCHIVE_BASE = "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/";
@@ -274,6 +281,9 @@
 
       const PULL_REQUESTS = [
         { pr: 8692, status: "merged", category: "arxiv-wiki", corpus: "arXiv 2607.27197", declaration: "maxwell_conjecture.variants.two_charges", summary: "Maxwell's electrostatic equilibrium conjecture for two point charges (merged Dec 1, 2026).", archivePath: "proofs/arxiv/2607.27197_MaxwellConjecture.lean" },
+        { pr: 10233, status: "open", category: "erdos", corpus: "Erdős #1011", declaration: "four_lower, four_lower_11", summary: "Grötzsch blow-up lower bounds for triangle-free 4-chromatic graphs (n ≥ 12 and n = 11).", archivePath: "lean4-wave3/pr1-erdos1011-fourlower/PR1_Erdos1011_FourLower.lean" },
+        { pr: 10234, status: "open", category: "oeis", corpus: "OEIS A215926", declaration: "even, two_pow, odd_prime, bertrand", summary: "Four structural and Bertrand-postulate variants for OEIS A215926.", archivePath: "lean4-wave3/pr2-oeis-215926-variants/PR2_OEIS_215926_Variants.lean" },
+        { pr: 10235, status: "open", category: "oeis", corpus: "OEIS A102847", declaration: "mono, periodic_families, mod30", summary: "Monotonicity, four periodic prime-divisor families, and mod-30 filter for OEIS A102847.", archivePath: "lean4-wave3/pr3-oeis-102847-modularobstructions/PR3_OEIS_102847_ModularObstructions.lean" },
         { pr: 8598, status: "approved", category: "oeis", corpus: "OEIS A189409", declaration: "conjecture_1 (disproof)", summary: "Disproof of primorial-square-plus-one conjecture via explicit counterexample n = 9.", archivePath: "proofs/oeis/A189409.lean" },
         { pr: 8617, status: "approved", category: "arxiv-wiki", corpus: "arXiv 2607.05739", declaration: "x_eq_tan_sum_arctan", summary: "Trigonometric identity relating tangent of finite arctangent sums.", archivePath: "proofs/arxiv/2607.05739_TanArctanSum.lean" },
         { pr: 8618, status: "approved", category: "erdos", corpus: "Erdős #780", declaration: "erdos_780.variants.sharp", summary: "Sharpness bound for chromatic number of Kneser hypergraph colorings.", archivePath: "proofs/erdos/Erdos_780.lean" },
@@ -495,7 +505,7 @@
             const leanUrl = it.archivePath.endsWith(".lean")
               ? `${ARCHIVE_BASE}${it.archivePath}`
               : `https://github.com/l4rp7/formal-conjectures-proofs/tree/main/${it.archivePath}`;
-            const statusText = it.status === "merged" ? "Merged" : "Approved";
+            const statusText = it.status === "merged" ? "Merged" : it.status === "open" ? "Open" : "Approved";
             const dotCls = it.status === "merged" ? "ok" : "pending";
             return `
               <div class="pr-row">
@@ -580,7 +590,7 @@
       copyEmailModal.addEventListener("click", () => copyText("babajibendkule91@gmail.com", "Email copied"));
       copyOrcidModal.addEventListener("click", () => copyText("0009-0004-8376-4387", "ORCID copied"));
       copyBibBtn.addEventListener("click", () => {
-        copyText(bibCode.textContent || "", "BibTeX v1.7.0 copied");
+        copyText(bibCode.textContent || "", "BibTeX v1.8.0 copied");
         copyBibBtn.textContent = "Copied";
         window.setTimeout(() => { copyBibBtn.textContent = "Copy"; }, 1800);
       });
@@ -592,7 +602,7 @@
       const openCmdkBtn = document.getElementById("open-cmdk");
 
       const CMD_ITEMS = [
-        { g: "Actions", l: "Copy BibTeX (v1.7.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
+        { g: "Actions", l: "Copy BibTeX (v1.8.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
         { g: "Actions", l: "Copy ORCID", s: "0009-0004-8376-4387", run: () => copyText("0009-0004-8376-4387", "ORCID copied") },
         { g: "Actions", l: "Copy Email", s: "babajibendkule91@gmail.com", run: () => copyText("babajibendkule91@gmail.com", "Email copied") },
         ...MATH_RECORDS.map((m) => ({ g: "Open Mathematics", l: m.title, s: m.metric, kw: m.sub, run: () => openDrawer(m, "Open Mathematics") })),
