@@ -169,11 +169,11 @@
           summary: "Engineered from scratch for deterministic AI synthesis, effect-checked concurrency, and machine-verifiable codegen—fully published across crates.io (cargo install vexil_cli), Zenodo, and Figshare with zero sanitizer leaks.",
           facts: [
             ["Crates.io", "All 13/13 workspace crates v1.0.0 live (cargo install vexil_cli)"],
-            ["Rust & E2E", "126/126 Rust (-D warnings) · 36/36 E2E · 0 ASan/UBSan/LSan leaks"],
-            ["Oracle & Fuzz", "95.2% Pass@1 (60 cases @ 1.01 ms) · 11,500 fuzz inputs (0 bugs)"],
+            ["Rust & E2E", "159/159 Rust (-D warnings) · 36/36 E2E · 0 ASan/UBSan/LSan leaks"],
+            ["Speed & Fuzz", "0.968 ms p50 (33.7× vs rustc) · 17,000 fuzz inputs (0 bugs)"],
             ["Permanent DOIs", "Zenodo 10.5281/zenodo.25121139 · Figshare 10.6084/m9.figshare.35306329"]
           ],
-          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  13/13 crates live · 126/126 rust · 0 leaks · 1.01 ms`,
+          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  13/13 crates live · 159/159 rust · 0 leaks · 0.968 ms p50`,
           links: [
             { label: "Crates.io", url: "https://crates.io/crates/vexil_cli" },
             { label: "Language Showcase", url: "https://l4rp7.github.io/vexil/" },
@@ -205,17 +205,23 @@
           idx: "S·03",
           title: "ns-rsi",
           ver: "v0.5.2",
-          sub: "Neuro-symbolic recursive self-improvement lab exploring verified continual weight-rewriting loops, listed live on rsi.watch.",
-          foot: "Live on rsi.watch · Zenodo DOI",
+          sub: "Null-Space Recursive Self-Improvement for continual weight-rewriting in dense & sparse MoE LLMs with post-AdamW projection, <5 ms shadow hot-swap, and GGUF v3 LoRA export.",
+          foot: "Figshare Preprint · Live on rsi.watch",
           status: "ok",
-          statusLabel: "Concept DOI 10.5281/zenodo.25083205",
-          summary: "Continual weight-rewriting recursive self-improvement testbed with permanent Zenodo archival and external tracking on rsi.watch.",
+          statusLabel: "Figshare Preprint DOI 10.6084/m9.figshare.35308015 · Zenodo Concept DOI",
+          summary: "Unified zero-human-label continual weight-rewriting framework combining post-AdamW Frequent-Directions null-space projection, Gen-0 Forward-KL trust regions, unfrozen sparse MoE QLoRA, and atomic GGUF v3 LoRA export for llama.cpp and ollama.",
           facts: [
-            ["Release", "v0.5.2"],
-            ["Concept DOI", "10.5281/zenodo.25083205"],
-            ["Listing", "Live on rsi.watch"]
+            ["5-Seed Ablation", "100.00% retention (ΔNLL +0.0001) · 4.1M× leakage cut · 82.05–85.75% skill (p ≤ 0.0011)"],
+            ["T4 GPU & MoE", "12.50% Qwen2.5-1.5B Pass@4 (2× baselines) · +37.50 pp unfrozen MoE gain"],
+            ["Local Runtime", "<5 ms shadow hot-swap · SHA-256 immutable kernel · GGUF v3 LoRA export"],
+            ["Permanent DOIs", "Figshare 10.6084/m9.figshare.35308015 · Zenodo 10.5281/zenodo.25083205"]
           ],
-          links: [{ label: "Repository", url: "https://github.com/l4rp7/ns-rsi" }]
+          code: `$ ns-rsi-serve --model qwen2.5-1.5b --gguf-out ./live.gguf\nPASS  100.00% retention · 9.58e-14 max orth residual · <5 ms hot-swap`,
+          links: [
+            { label: "Figshare Preprint", url: "https://doi.org/10.6084/m9.figshare.35308015" },
+            { label: "Repository", url: "https://github.com/l4rp7/ns-rsi" },
+            { label: "Zenodo DOI", url: "https://doi.org/10.5281/zenodo.25083205" }
+          ]
         },
         {
           idx: "S·04",
@@ -287,9 +293,10 @@
         { idx: "A·06", title: "Math Proofs v1.8.0 Preprint & Bundle", sub: "Consolidated preprint PDF + 119-file certificates archive on Figshare", meta: "10.6084/m9.figshare.35306311", url: "https://doi.org/10.6084/m9.figshare.35306311" },
         { idx: "A·07", title: "Vexil v1.0.0 Systems Paper", sub: "Compiler paper PDF + LaTeX bundle on Figshare (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
         { idx: "A·08", title: "PQ-Lattice-RS & Eidolyn v0.2.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
-        { idx: "A·09", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
-        { idx: "A·10", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" },
-        { idx: "A·11", title: "frontier-math-harness", sub: "Autonomous proof & verification harness", meta: "v1.0.1", url: "https://github.com/l4rp7/frontier-math-harness" }
+        { idx: "A·09", title: "NS-RSI v0.5.2 Standalone Preprint", sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs on Figshare", meta: "10.6084/m9.figshare.35308015", url: "https://doi.org/10.6084/m9.figshare.35308015" },
+        { idx: "A·10", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
+        { idx: "A·11", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" },
+        { idx: "A·12", title: "frontier-math-harness", sub: "Autonomous proof & verification harness", meta: "v1.0.1", url: "https://github.com/l4rp7/frontier-math-harness" }
       ];
 
       const ARCHIVE_BASE = "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/";
