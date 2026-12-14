@@ -1,0 +1,42 @@
+# Shlok Bendkule
+
+> Independent researcher in formal mathematics, extremal combinatorics, continual learning for LLMs, and zero-dependency Rust systems (handles: `l4rp7`, `shlok71`).
+> ORCID: https://orcid.org/0009-0004-8376-4387 | Portfolio: https://l4rp7.github.io/
+
+## Preprints
+
+- [NS-RSI v0.5.2 Preprint (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35308015): Null-Space Recursive Self-Improvement for continual weight-rewriting in dense and sparse MoE language models with 100% held-out retention.
+- [pq-lattice-rs v0.2.0 & Eidolyn Preprint (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35306332): Zero-dependency pure-Rust AVX2 post-quantum cryptography verified on 195/195 official NIST FIPS 203/204 ACVP KAT vectors and microbenchmarks.
+- [Vexil v1.0.0 Systems Paper (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35306329): Zero-dependency systems programming language with sub-millisecond causal JSON diagnostics and speculative auto-patching for LLM coding agents.
+- [Formal Math & Extremal Combinatorics Archive v1.8.0 (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35306311): Certified analytic bounds, extremal combinatorial constructions, and kernel-checked Lean 4 formalizations across open mathematical problems.
+- [aiXiv:2612.03871 — Erdős #169, #153 & #1011](https://aixiv.online/abs/2612.03871): Sharpened analytic and structural bounds closing 63 of 75 triangle-free 4-chromatic orders and raising 4-AP/6-AP harmonic lower bounds.
+- [aiXiv:2612.03872 — 42 Certified Extremal Records](https://aixiv.online/abs/2612.03872): Forty-two certified combinatorial, coding-theory, sorting-network, and geometric records plus two explicit recurrence certificates.
+- [aiXiv:2612.03873 — Erdős #7, #796 & Lean 4 Modules](https://aixiv.online/abs/2612.03873): Exact covering deficits for four-prime odd moduli, finite frontier values for Erdős #796, and sorry-free Lean 4 formalizations.
+
+## Verified Datasets
+
+- [Kernel-Verified Lean 4 Formal Conjectures Proofs (Hugging Face)](https://huggingface.co/datasets/L4rp7/lean4-formal-conjectures-proofs): Complete `.lean` proof sources, verification scripts, and manifest for 65+ kernel-verified Lean 4 proofs across open conjectures.
+- [Erdős, Ramsey & Van der Waerden Combinatorial Certificates (Hugging Face)](https://huggingface.co/datasets/L4rp7/erdos-ramsey-vdw-combinatorial-certificates): 119 machine-checkable certificate files, C++/Python verifiers, covering designs, cube packings, and SHA-256 manifest from Archive v1.8.0.
+- [Erdős, Ramsey & Van der Waerden Certificates Mirror (Kaggle)](https://www.kaggle.com/datasets/shlok71/erdos-ramsey-vdw-combinatorial-certificates): Kaggle mirror of the Archive v1.8.0 combinatorial certificates, verifiers, and summary tables.
+- [NS-RSI v0.5.2 Continual Learning Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/ns-rsi-continual-learning-benchmarks): Benchmark harnesses, dry-run telemetry CSV, 5-seed nonlinear ablation scripts, verification suites, and preprint artifacts for NS-RSI v0.5.2.
+- [NS-RSI v0.5.2 Benchmarks Mirror (Kaggle)](https://www.kaggle.com/datasets/shlok71/ns-rsi-continual-learning-benchmarks): Kaggle mirror of the NS-RSI v0.5.2 continual learning and null-space projection benchmark archive.
+- [pq-lattice-rs & Eidolyn NIST ACVP Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/pq-lattice-rs-eidolyn-nist-acvp-benchmarks): Verbatim 195/195 NIST ACVP-Server KAT verification logs, AVX2 NTT throughput JSON benchmarks, and Eidolyn spatial memory logs.
+- [pq-lattice-rs & Eidolyn Benchmarks Mirror (Kaggle)](https://www.kaggle.com/datasets/shlok71/pq-lattice-rs-eidolyn-nist-acvp-benchmarks): Kaggle mirror of the NIST FIPS 203/204 ACVP verification logs and AVX2/spatial-memory benchmark suite.
+
+## Systems & Rust Crates
+
+- [Vexil Compiler & Language (GitHub)](https://github.com/l4rp7/vexil): Zero-dependency 13-crate pure-Rust compiler with sub-millisecond JSON diagnostics, algebraic effects, MCP server, and C11/WASI backends.
+- [vexil_cli v1.0.0 (crates.io)](https://crates.io/crates/vexil_cli): Published CLI package for the Vexil compiler, LSP, REPL, and built-in zero-dependency MCP server.
+- [pq-lattice-rs v0.2.0 (crates.io)](https://crates.io/crates/pq-lattice-rs): Zero-dependency pure-Rust AVX2 ML-KEM-768 (FIPS 203), ML-DSA-65 (FIPS 204), Keccak (FIPS 202), and integer-only Falcon-512 verifier.
+- [Eidolyn Local AI NPC Runtime (GitHub)](https://github.com/l4rp7/eidolyn): Commercial-safe 5-crate Rust sidecar daemon with 5W spatial episodic memory, Kokoro-82M CPU voices, and Unity/UE5/Godot bindings.
+- [sidecar-daemon v0.2.0 (crates.io)](https://crates.io/crates/sidecar-daemon): Published Rust binary crate for the Eidolyn local AI NPC runtime sidecar.
+- [NS-RSI Continual Learning Engine (GitHub)](https://github.com/l4rp7/ns-rsi): Local recursive self-improvement daemon with Frequent-Directions null-space projection, shadow-adapter hot-swap, and GGUF v3 LoRA export.
+
+## Formal Verification & Math Records
+
+- [formal-conjectures-proofs Archive (GitHub)](https://github.com/l4rp7/formal-conjectures-proofs): Primary repository for 104 kernel-verified Lean 4 theorems, Erdős bounds, FMM records, sorting networks, and combinatorial certificates.
+- [Leaps in Bounds PR #478 (Merged)](https://github.com/daniel-munro/leaps-in-bounds/pull/478): Merged Ramsey and Van der Waerden lower-bound improvements and explicit recurrence certificates indexed at leapsinbounds.org.
+- [SorterHunter PR #26 (27 Accepted Networks)](https://github.com/bertdobbelaere/SorterHunter/pull/26): Twenty-seven exact-verified low-average-swaps sorting network world records accepted into the SorterHunter table.
+- [OEIS A189202 Live Attribution](https://oeis.org/A189202): Published OEIS record for settled sequence conjecture proof by Shlok Bendkule.
+- [Erdős Problem a Day — Submission bt5932](https://erdosproblemaday.com/submission/bt5932): Live verified upper-bound submission for Erdős Problem #301.
+- [RSI Watch Index](https://rsi.watch/): Independent recursive self-improvement research tracker indexing NS-RSI.
