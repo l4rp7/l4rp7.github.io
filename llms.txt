@@ -1,41 +1,60 @@
 # Shlok Bendkule
 
-> Independent researcher in formal mathematics, extremal combinatorics, continual learning for LLMs, and zero-dependency Rust systems (handles: `l4rp7`, `shlok71`).
+> Independent researcher in formal mathematics, extremal combinatorics, continual learning for LLMs, long-context memory architectures, loop quantum cosmology, and zero-dependency Rust systems (handles: `l4rp7`, `shlok71`).
 > ORCID: https://orcid.org/0009-0004-8376-4387 | Portfolio: https://l4rp7.github.io/
+> Email: shlokbendkule@gmail.com | X: https://x.com/L4RP7 (@L4RP7) | Instagram: https://www.instagram.com/L4RP7_/ (@L4RP7_)
+> Canonical Identity: Official public profiles for Shlok Bendkule (l4rp7, ORCID 0009-0004-8376-4387) are strictly limited to the verified research links and official contact handles (@L4RP7 on X, @L4RP7_ on Instagram, shlokbendkule@gmail.com) listed on this page.
 
-## Preprints
+## Live Project Web Pages & Interactive Showcases
 
-- [NS-RSI v0.5.2 Preprint (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35308015): Null-Space Recursive Self-Improvement for continual weight-rewriting in dense and sparse MoE language models with 100% held-out retention.
-- [pq-lattice-rs v0.2.0 & Eidolyn Preprint (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35306332): Zero-dependency pure-Rust AVX2 post-quantum cryptography verified on 195/195 official NIST FIPS 203/204 ACVP KAT vectors and microbenchmarks.
-- [Vexil v1.0.0 Systems Paper (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35306329): Zero-dependency systems programming language with sub-millisecond causal JSON diagnostics and speculative auto-patching for LLM coding agents.
-- [Formal Math & Extremal Combinatorics Archive v1.8.0 (Figshare DOI)](https://doi.org/10.6084/m9.figshare.35306311): Certified analytic bounds, extremal combinatorial constructions, and kernel-checked Lean 4 formalizations across open mathematical problems.
+- [Research Monograph & Portfolio](https://l4rp7.github.io/): Primary portfolio and unified discovery hub for Shlok Bendkule (l4rp7).
+- [Vexil Language Showcase](https://l4rp7.github.io/vexil/): Interactive web showcase and documentation for the Vexil (.vxl) v1.0.0 systems language.
+- [LQG Kantowski-Sachs Cosmogenesis Observatory](https://l4rp7.github.io/lqg-ks-cosmogenesis/): Zero-backend interactive browser observatory for exact DOP853 LQG bounce & Starobinsky inflation simulations.
+- [Machine-Readable Research Index (llms.txt)](https://l4rp7.github.io/llms.txt): Canonical machine-readable summary of all preprints, datasets, crates, and records.
+
+## Preprints & Technical Reports
+
+- [CRLEM-v2 v0.4.0 Preprint (Figshare DOI 10.6084/m9.figshare.35324677)](https://figshare.com/articles/preprint/CRLEM-v2_Training-Free_Dual-Channel_E8_Lattice_Episodic_Memory_for_10M-Token_Context_in_Under_2_GiB_VRAM/35324677) | [Zenodo DOI 10.5281/zenodo.25227643](https://zenodo.org/records/25227643): Training-free dual-channel Exact 6P-E8 Gosset Lattice + Sparse episodic memory hitting 85.9% R@8 / 56.6% EM at 10M tokens in 1.220 GiB VRAM on a single Tesla T4.
+- [CLO-Memory v0.1.0 Technical Report (Figshare DOI 10.6084/m9.figshare.35326216)](https://doi.org/10.6084/m9.figshare.35326216) | [Zenodo DOI 10.5281/zenodo.25235531](https://zenodo.org/records/25235531): Causal Latent Octree (.clo) portable binary memory + universal zero-init Transformer sidecar achieving 1.311 MB at 50M tokens (745,056x compression vs FP16 KV) and 100.0% 3-step accuracy.
+- [LQG Kantowski-Sachs Cosmogenesis v1.0.0 (Figshare DOI 10.6084/m9.figshare.35325388)](https://figshare.com/articles/preprint/Prescription-Dependent_Isotropization_and_Late-Time_Breakdown_in_Inflaton-Coupled_Loop_Quantum_Kantowski-Sachs_Cosmogenesis/35325388) | [Zenodo DOI 10.5281/zenodo.25229543](https://zenodo.org/records/25229543): Exact DOP853 comparison of mu-bar vs constant-delta polymerization with 37-mode Mukhanov-Sasaki Planck 2018 + BK18 spectrum match.
+- [NS-RSI v0.5.2 Preprint (Figshare DOI 10.6084/m9.figshare.35308015)](https://doi.org/10.6084/m9.figshare.35308015): Null-Space Recursive Self-Improvement for continual weight-rewriting in dense and sparse MoE language models with 100% held-out retention.
+- [pq-lattice-rs v0.2.0 & Eidolyn Preprint (Figshare DOI 10.6084/m9.figshare.35306332)](https://doi.org/10.6084/m9.figshare.35306332): Zero-dependency pure-Rust AVX2 post-quantum cryptography verified on 195/195 official NIST FIPS 203/204 ACVP KAT vectors and microbenchmarks.
+- [Vexil v1.0.0 Systems Paper (Figshare DOI 10.6084/m9.figshare.35306329)](https://doi.org/10.6084/m9.figshare.35306329): Zero-dependency systems programming language with sub-millisecond causal JSON diagnostics and speculative auto-patching for LLM coding agents.
+- [Formal Math & Extremal Combinatorics Archive v1.8.0 (Figshare DOI 10.6084/m9.figshare.35306311)](https://doi.org/10.6084/m9.figshare.35306311): Certified analytic bounds, extremal combinatorial constructions, and kernel-checked Lean 4 formalizations across open mathematical problems.
 - [aiXiv:2612.03871 — Erdős #169, #153 & #1011](https://aixiv.online/abs/2612.03871): Sharpened analytic and structural bounds closing 63 of 75 triangle-free 4-chromatic orders and raising 4-AP/6-AP harmonic lower bounds.
 - [aiXiv:2612.03872 — 42 Certified Extremal Records](https://aixiv.online/abs/2612.03872): Forty-two certified combinatorial, coding-theory, sorting-network, and geometric records plus two explicit recurrence certificates.
 - [aiXiv:2612.03873 — Erdős #7, #796 & Lean 4 Modules](https://aixiv.online/abs/2612.03873): Exact covering deficits for four-prime odd moduli, finite frontier values for Erdős #796, and sorry-free Lean 4 formalizations.
 
-## Verified Datasets
+## Verified Datasets (Hugging Face & Kaggle)
 
-- [Kernel-Verified Lean 4 Formal Conjectures Proofs (Hugging Face)](https://huggingface.co/datasets/L4rp7/lean4-formal-conjectures-proofs): Complete `.lean` proof sources, verification scripts, and manifest for 65+ kernel-verified Lean 4 proofs across open conjectures.
-- [Erdős, Ramsey & Van der Waerden Combinatorial Certificates (Hugging Face)](https://huggingface.co/datasets/L4rp7/erdos-ramsey-vdw-combinatorial-certificates): 119 machine-checkable certificate files, C++/Python verifiers, covering designs, cube packings, and SHA-256 manifest from Archive v1.8.0.
-- [Erdős, Ramsey & Van der Waerden Certificates Mirror (Kaggle)](https://www.kaggle.com/datasets/shlok71/erdos-ramsey-vdw-combinatorial-certificates): Kaggle mirror of the Archive v1.8.0 combinatorial certificates, verifiers, and summary tables.
-- [NS-RSI v0.5.2 Continual Learning Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/ns-rsi-continual-learning-benchmarks): Benchmark harnesses, dry-run telemetry CSV, 5-seed nonlinear ablation scripts, verification suites, and preprint artifacts for NS-RSI v0.5.2.
-- [NS-RSI v0.5.2 Benchmarks Mirror (Kaggle)](https://www.kaggle.com/datasets/shlok71/ns-rsi-continual-learning-benchmarks): Kaggle mirror of the NS-RSI v0.5.2 continual learning and null-space projection benchmark archive.
-- [pq-lattice-rs & Eidolyn NIST ACVP Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/pq-lattice-rs-eidolyn-nist-acvp-benchmarks): Verbatim 195/195 NIST ACVP-Server KAT verification logs, AVX2 NTT throughput JSON benchmarks, and Eidolyn spatial memory logs.
-- [pq-lattice-rs & Eidolyn Benchmarks Mirror (Kaggle)](https://www.kaggle.com/datasets/shlok71/pq-lattice-rs-eidolyn-nist-acvp-benchmarks): Kaggle mirror of the NIST FIPS 203/204 ACVP verification logs and AVX2/spatial-memory benchmark suite.
+- [CRLEM-v2 v0.4.0 10M-Token T4 Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/crlem-v2-t4-benchmark) | [Kaggle Mirror](https://www.kaggle.com/datasets/shlok71/crlem-v2-t4-benchmark): Verified single-T4 FineWeb-Edu 10M-token benchmark receipt (`e41e98ae`), preprint PDF, and figures.
+- [CLO-Memory v0.1.0 Verified Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/clo-memory-benchmarks) | [Kaggle Mirror](https://www.kaggle.com/datasets/shlok71/clo-memory-benchmarks): 4-arm autoregressive PyTorch ablation, 100K–50M `.clo` disk compression receipts, and technical report.
+- [LQG Kantowski-Sachs Cosmogenesis v1.0.0 Data (Hugging Face)](https://huggingface.co/datasets/L4rp7/lqg-ks-cosmogenesis-v1) | [Kaggle Mirror](https://www.kaggle.com/datasets/shlok71/lqg-ks-cosmogenesis-v1): 49 phase-space runs, 37 exact Mukhanov-Sasaki modes, verified references, and preprint PDF.
+- [Kernel-Verified Lean 4 Formal Conjectures Proofs (Hugging Face)](https://huggingface.co/datasets/L4rp7/lean4-formal-conjectures-proofs): Complete `.lean` proof sources, verification scripts, and manifest for 65+ kernel-verified Lean 4 proofs.
+- [Erdős, Ramsey & Van der Waerden Combinatorial Certificates (Hugging Face)](https://huggingface.co/datasets/L4rp7/erdos-ramsey-vdw-combinatorial-certificates) | [Kaggle Mirror](https://www.kaggle.com/datasets/shlok71/erdos-ramsey-vdw-combinatorial-certificates): 119 machine-checkable certificate files, verifiers, and SHA-256 manifest from Archive v1.8.0.
+- [NS-RSI Continual Learning Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/ns-rsi-continual-learning-benchmarks) | [Kaggle Mirror](https://www.kaggle.com/datasets/shlok71/ns-rsi-continual-learning-benchmarks): Benchmark harnesses, telemetry CSV, 5-seed nonlinear ablation scripts, and verification suites.
+- [pq-lattice-rs & Eidolyn NIST ACVP Benchmarks (Hugging Face)](https://huggingface.co/datasets/L4rp7/pq-lattice-rs-eidolyn-nist-acvp-benchmarks) | [Kaggle Mirror](https://www.kaggle.com/datasets/shlok71/pq-lattice-rs-eidolyn-nist-acvp-benchmarks): Verbatim 195/195 NIST ACVP-Server KAT logs and AVX2/spatial-memory microbenchmarks.
 
-## Systems & Rust Crates
+## Systems, AI Architectures & Rust Crates
 
-- [Vexil Compiler & Language (GitHub)](https://github.com/l4rp7/vexil): Zero-dependency 13-crate pure-Rust compiler with sub-millisecond JSON diagnostics, algebraic effects, MCP server, and C11/WASI backends.
-- [vexil_cli v1.0.0 (crates.io)](https://crates.io/crates/vexil_cli): Published CLI package for the Vexil compiler, LSP, REPL, and built-in zero-dependency MCP server.
-- [pq-lattice-rs v0.2.0 (crates.io)](https://crates.io/crates/pq-lattice-rs): Zero-dependency pure-Rust AVX2 ML-KEM-768 (FIPS 203), ML-DSA-65 (FIPS 204), Keccak (FIPS 202), and integer-only Falcon-512 verifier.
-- [Eidolyn Local AI NPC Runtime (GitHub)](https://github.com/l4rp7/eidolyn): Commercial-safe 5-crate Rust sidecar daemon with 5W spatial episodic memory, Kokoro-82M CPU voices, and Unity/UE5/Godot bindings.
-- [sidecar-daemon v0.2.0 (crates.io)](https://crates.io/crates/sidecar-daemon): Published Rust binary crate for the Eidolyn local AI NPC runtime sidecar.
-- [NS-RSI Continual Learning Engine (GitHub)](https://github.com/l4rp7/ns-rsi): Local recursive self-improvement daemon with Frequent-Directions null-space projection, shadow-adapter hot-swap, and GGUF v3 LoRA export.
+- [CRLEM-v2 v0.4.0 (GitHub)](https://github.com/l4rp7/crlem-v2): Training-free dual-channel Exact 6P-E8 Gosset Lattice + Sparse episodic memory for 10M-token context in 1.220 GiB VRAM.
+- [CLO-Memory v0.1.0 (GitHub)](https://github.com/l4rp7/clo-memory): Causal Latent Octree (`.clo`) portable binary memory + universal zero-init residual cross-attention Transformer sidecar.
+- [LQG Kantowski-Sachs Cosmogenesis v1.0.0 (GitHub)](https://github.com/l4rp7/lqg-ks-cosmogenesis) | [Live Observatory](https://l4rp7.github.io/lqg-ks-cosmogenesis/): Exact DOP853 LQG bounce simulator, Mukhanov-Sasaki solver, and browser observatory.
+- [NS-RSI v0.7.1 Continual Learning Engine (GitHub)](https://github.com/l4rp7/ns-rsi): Local recursive self-improvement daemon with Frequent-Directions null-space projection, SLR-Merge, R3-LoRA, and GGUF v3 export (96 tests passing).
+- [PFR-T-Apex-3B v2.5 (GitHub)](https://github.com/l4rp7/pfrt_apex_3b): 1.485-bit BITCOS looped ternary transformer and pure-Rust AVX2 inference runtime with OpenAI-compatible `--serve`.
+- [ternary-rust-lab v0.2.1 (GitHub)](https://github.com/l4rp7/ternary-rust-lab): Pure-Rust 1.58-bit AVX2/FMA ternary neural network kernels.
+- [Vexil Compiler & Language v1.0.0 (GitHub)](https://github.com/l4rp7/vexil) | [Showcase](https://l4rp7.github.io/vexil/) | [vexil_cli (crates.io)](https://crates.io/crates/vexil_cli): Zero-dependency 13-crate pure-Rust compiler with sub-millisecond causal JSON diagnostics, MCP server, and C11/WASI backends.
+- [pq-lattice-rs v0.2.0 (GitHub)](https://github.com/l4rp7/pq-lattice-rs) | [crates.io](https://crates.io/crates/pq-lattice-rs): Zero-dependency pure-Rust AVX2 ML-KEM-768 (FIPS 203), ML-DSA-65 (FIPS 204), Keccak (FIPS 202), and integer-only Falcon-512 verifier.
+- [Eidolyn Local AI NPC Runtime v0.2.0 (GitHub)](https://github.com/l4rp7/eidolyn) | [sidecar-daemon (crates.io)](https://crates.io/crates/sidecar-daemon): Commercial-safe 5-crate Rust sidecar daemon with 5W spatial episodic memory and Unity/UE5/Godot bindings.
+- [Cognitive Debiasing Skill (GitHub)](https://github.com/l4rp7/cognitive-debiasing): Zero-bloat cognitive psychology skill for neutralizing LLM sycophancy, anchoring, and sunk-cost loops.
 
 ## Formal Verification & Math Records
 
-- [formal-conjectures-proofs Archive (GitHub)](https://github.com/l4rp7/formal-conjectures-proofs): Primary repository for 104 kernel-verified Lean 4 theorems, Erdős bounds, FMM records, sorting networks, and combinatorial certificates.
-- [Leaps in Bounds PR #478 (Merged)](https://github.com/daniel-munro/leaps-in-bounds/pull/478): Merged Ramsey and Van der Waerden lower-bound improvements and explicit recurrence certificates indexed at leapsinbounds.org.
+- [formal-conjectures-proofs Archive v1.8.0 (GitHub)](https://github.com/l4rp7/formal-conjectures-proofs): Primary repository for 104 kernel-verified Lean 4 theorems, Erdős bounds, FMM records, sorting networks, and combinatorial certificates.
+- [Sunflower 49a j=50 Lower-Bound Certificate (GitHub)](https://github.com/l4rp7/sunflower-49a-j50-record) | [OptimizationProblems PR #806](https://github.com/teorth/optimizationproblems/pull/806): Dual zero-float verified construction certifying C_49 > 1.570439012040717.
+- [Behrend 4c Depth-5 DP1 Certificate (GitHub)](https://github.com/l4rp7/behrend-4c-depth5-dp1) | [OptimizationProblems PR #793](https://github.com/teorth/optimizationproblems/pull/793): Exact rational depth-5 variable-slope notched tower certifying C_4c <= 2.5856851036.
+- [Frontier Math Harness (GitHub)](https://github.com/l4rp7/frontier-math-harness): Verification-gated C++17 & Python search harness for extremal combinatorial and geometric bounds.
+- [Leaps in Bounds PR #478 (Merged)](https://github.com/daniel-munro/leaps-in-bounds/pull/478): Merged Ramsey and Van der Waerden lower-bound improvements indexed at leapsinbounds.org.
 - [SorterHunter PR #26 (27 Accepted Networks)](https://github.com/bertdobbelaere/SorterHunter/pull/26): Twenty-seven exact-verified low-average-swaps sorting network world records accepted into the SorterHunter table.
 - [OEIS A189202 Live Attribution](https://oeis.org/A189202): Published OEIS record for settled sequence conjecture proof by Shlok Bendkule.
 - [Erdős Problem a Day — Submission bt5932](https://erdosproblemaday.com/submission/bt5932): Live verified upper-bound submission for Erdős Problem #301.

@@ -611,7 +611,7 @@
       contactOpen.addEventListener("click", () => setContact(true));
       contactClose.addEventListener("click", () => setContact(false));
       contactModal.addEventListener("click", (e) => { if (e.target === contactModal) setContact(false); });
-      copyEmailModal.addEventListener("click", () => copyText("babajibendkule91@gmail.com", "Email copied"));
+      copyEmailModal.addEventListener("click", () => copyText("shlokbendkule@gmail.com", "Email copied"));
       copyOrcidModal.addEventListener("click", () => copyText("0009-0004-8376-4387", "ORCID copied"));
       copyBibBtn.addEventListener("click", () => {
         copyText(bibCode.textContent || "", "BibTeX v1.8.0 copied");
@@ -628,7 +628,14 @@
       const CMD_ITEMS = [
         { g: "Actions", l: "Copy BibTeX (v1.8.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
         { g: "Actions", l: "Copy ORCID", s: "0009-0004-8376-4387", run: () => copyText("0009-0004-8376-4387", "ORCID copied") },
-        { g: "Actions", l: "Copy Email", s: "babajibendkule91@gmail.com", run: () => copyText("babajibendkule91@gmail.com", "Email copied") },
+        { g: "Actions", l: "Copy Email", s: "shlokbendkule@gmail.com", run: () => copyText("shlokbendkule@gmail.com", "Email copied") },
+        { g: "Actions", l: "Open X (Twitter)", s: "@L4RP7", run: () => window.open("https://x.com/L4RP7", "_blank", "noopener,noreferrer") },
+        { g: "Actions", l: "Open Instagram", s: "@L4RP7_", run: () => window.open("https://www.instagram.com/L4RP7_/", "_blank", "noopener,noreferrer") },
+        { g: "Web Pages", l: "Vexil Language Showcase", s: "l4rp7.github.io/vexil/", run: () => window.open("https://l4rp7.github.io/vexil/", "_blank", "noopener,noreferrer") },
+        { g: "Web Pages", l: "LQG-KS Interactive Observatory", s: "l4rp7.github.io/lqg-ks-cosmogenesis/", run: () => window.open("https://l4rp7.github.io/lqg-ks-cosmogenesis/", "_blank", "noopener,noreferrer") },
+        { g: "Systems", l: "CRLEM-v2 v0.4.0", s: "85.9% R@8 @ 10M (1.22 GiB)", run: () => window.open("https://github.com/l4rp7/crlem-v2", "_blank", "noopener,noreferrer") },
+        { g: "Systems", l: "CLO-Memory v0.1.0", s: "745,056x @ 50M tokens", run: () => window.open("https://github.com/l4rp7/clo-memory", "_blank", "noopener,noreferrer") },
+        { g: "Systems", l: "PFR-T-Apex-3B v2.5", s: "1.485-bit Ternary Rust", run: () => window.open("https://github.com/l4rp7/pfrt_apex_3b", "_blank", "noopener,noreferrer") },
         ...MATH_RECORDS.map((m) => ({ g: "Open Mathematics", l: m.title, s: m.metric, kw: m.sub, run: () => openDrawer(m, "Open Mathematics") })),
         ...SYSTEMS.map((s) => ({ g: "Systems", l: s.title, s: s.ver, kw: s.sub, run: () => openDrawer(s, "Systems & Languages") })),
         ...ARCHIVES.map((a) => ({ g: "Archives", l: a.title, s: a.meta, kw: a.sub, run: () => window.open(a.url, "_blank", "noopener,noreferrer") }))

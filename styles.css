@@ -1177,7 +1177,7 @@
       .mono-row { grid-template-columns: 34px 1fr 20px; gap: 6px 12px; }
       .row-desc, .row-stat { grid-column: 2 / 3; }
       .pr-row { grid-template-columns: 1fr; gap: 6px; }
-      .pill-btn-quiet { display: none; }
+      .topbar .pill-btn-quiet { display: none; }
       .facade-caption { display: none; }
     }
 
@@ -1247,4 +1247,116 @@
   font-size: 12px;
   color: var(--taupe);
   margin-top: 2px;
+}
+
+
+/* ==========================================================================
+   Cross-Device Responsiveness, Contact Strip & Canonical Identity Note
+   ========================================================================== */
+html { max-width: 100%; overflow-x: clip; }
+.table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.discovery-card-wide { grid-column: 1 / -1; }
+
+.hero-contact-strip {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 12px;
+  pointer-events: auto;
+}
+.hero-contact-strip a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 999px;
+  background: rgba(10, 9, 8, 0.56);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--cream-soft);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+.hero-contact-strip a:hover,
+.hero-contact-strip a:focus-visible {
+  border-color: var(--gold);
+  color: var(--cream);
+  background: rgba(201, 169, 120, 0.14);
+}
+.drawer-facts .fv a {
+  color: var(--cream);
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 169, 120, 0.45);
+  text-underline-offset: 3px;
+}
+.drawer-facts .fv a:hover { color: var(--gold); text-decoration-color: var(--gold); }
+
+.discovery-list, .discovery-list li, .discovery-list a,
+.drawer-facts .fv, .pr-decl, .mono-title, .row-desc,
+.sys-desc, .arch-sub, .canonical-note {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.bib-pre, .drawer-code { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+  padding-inline: clamp(16px, 4vw, 40px);
+}
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+}
+.footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.footer-links a { display: inline-flex; align-items: center; min-height: 32px; overflow-wrap: anywhere; }
+.canonical-note {
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--hairline);
+  font-family: var(--sans);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--taupe);
+  max-width: 82ch;
+}
+.modal-box { max-height: 90dvh; overflow-y: auto; }
+
+@media (max-width: 768px) {
+  .topbar { padding: 12px clamp(16px, 4vw, 28px); gap: 8px; }
+  .wordmark-sub { display: none; }
+  .chapter { padding-inline: clamp(16px, 4vw, 40px); }
+  .hero-title { font-size: clamp(2.15rem, 9.5vw, 4.4rem); line-height: 1.04; padding-inline: 12px; }
+  .hero-subline { font-size: clamp(0.85rem, 3.2vw, 1.05rem); padding-inline: 16px; }
+  .chapter-title { font-size: clamp(1.9rem, 7.5vw, 3.2rem); }
+  .discovery-card, .sys-cell, .arch-card { padding: clamp(16px, 4vw, 24px); }
+  .pill-btn, .menu-btn { min-height: 40px; padding: 8px 14px; }
+  .drawer { width: 100%; max-width: 100vw; }
+  .drawer-body { padding: 20px 18px 28px; }
+  .drawer-links { gap: 8px 12px; }
+  .footer-row { flex-direction: column; align-items: flex-start; }
+  .footer-links { gap: 8px 12px; }
+  .footer-links a { min-height: 38px; padding: 4px 2px; }
+}
+@media (max-width: 520px) {
+  .telemetry-strip { grid-template-columns: 1fr; }
+  .tel-cell { border-right: 0; }
+  .drawer-facts li { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .drawer-facts .fv { text-align: left; }
+  .sys-cell-foot, .lean-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .hero-contact-strip { padding-inline: 14px; gap: 8px; }
+  .hero-contact-strip a { min-height: 40px; font-size: 11px; }
+  .modal-backdrop { padding: 12px; }
 }
