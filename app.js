@@ -161,7 +161,7 @@
         {
           idx: "S·01",
           title: "Vexil",
-          ver: "v1.0.0",
+          ver: "v2.0.0",
           sub: "AI-native programming language with all 13/13 zero-dependency Rust crates live on crates.io, RFC 8259 MCP server, LSP 3.17, C99/WASM/WASI backends, and sub-millisecond oracle repair.",
           foot: "13/13 Crates Live · 0 Leaks",
           status: "ok",
@@ -173,7 +173,7 @@
             ["Speed & Fuzz", "0.968 ms p50 (33.7× vs rustc) · 17,000 fuzz inputs (0 bugs)"],
             ["Permanent DOIs", "Zenodo 10.5281/zenodo.25121139 · Figshare 10.6084/m9.figshare.35306329"]
           ],
-          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  13/13 crates live · 159/159 rust · 0 leaks · 0.968 ms p50`,
+          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v2.0.0 live · 170/170 rust · 0 external deps · 25k fuzz 0 panics · C11+WASI`,
           links: [
             { label: "Crates.io", url: "https://crates.io/crates/vexil_cli" },
             { label: "Language Showcase", url: "https://l4rp7.github.io/vexil/" },
@@ -270,15 +270,15 @@
         {
           idx: "S·06",
           title: "crlem-v2",
-          ver: "v0.3.1-alpha",
+          ver: "v0.4.0",
           sub: "Continual episodic memory architecture designed for long-horizon recall without catastrophic forgetting.",
           foot: "Prerelease · Colab T4 harness ready",
           status: "pending",
-          statusLabel: "Benchmarking toward v0.4.0",
+          statusLabel: "v0.4.0 Live · 10M-Token T4 Verified",
           summary: "Continual episodic memory prototype with a reproducible Colab T4 continual-learning evaluation pipeline.",
           facts: [
-            ["Version", "v0.3.1-alpha"],
-            ["Next Gate", "Colab T4 continual-learning benchmark → v0.4.0"]
+            ["Version", "v0.4.0"],
+            ["T4 Receipt", "85.9% R@8 / 56.6% EM @ 10M tokens in 1.220 GiB VRAM"]
           ],
           links: [{ label: "Repository", url: "https://github.com/l4rp7/crlem-v2" }]
         }
@@ -614,7 +614,7 @@
       copyEmailModal.addEventListener("click", () => copyText("shlokbendkule@gmail.com", "Email copied"));
       copyOrcidModal.addEventListener("click", () => copyText("0009-0004-8376-4387", "ORCID copied"));
       copyBibBtn.addEventListener("click", () => {
-        copyText(bibCode.textContent || "", "BibTeX v1.8.0 copied");
+        copyText(bibCode.textContent || "", "BibTeX v1.11.0 copied");
         copyBibBtn.textContent = "Copied";
         window.setTimeout(() => { copyBibBtn.textContent = "Copy"; }, 1800);
       });
@@ -626,7 +626,7 @@
       const openCmdkBtn = document.getElementById("open-cmdk");
 
       const CMD_ITEMS = [
-        { g: "Actions", l: "Copy BibTeX (v1.8.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
+        { g: "Actions", l: "Copy BibTeX (v1.11.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
         { g: "Actions", l: "Copy ORCID", s: "0009-0004-8376-4387", run: () => copyText("0009-0004-8376-4387", "ORCID copied") },
         { g: "Actions", l: "Copy Email", s: "shlokbendkule@gmail.com", run: () => copyText("shlokbendkule@gmail.com", "Email copied") },
         { g: "Actions", l: "Open X (Twitter)", s: "@L4RP7", run: () => window.open("https://x.com/L4RP7", "_blank", "noopener,noreferrer") },
@@ -634,7 +634,11 @@
         { g: "Web Pages", l: "Vexil Language Showcase", s: "l4rp7.github.io/vexil/", run: () => window.open("https://l4rp7.github.io/vexil/", "_blank", "noopener,noreferrer") },
         { g: "Web Pages", l: "LQG-KS Interactive Observatory", s: "l4rp7.github.io/lqg-ks-cosmogenesis/", run: () => window.open("https://l4rp7.github.io/lqg-ks-cosmogenesis/", "_blank", "noopener,noreferrer") },
         { g: "Systems", l: "CRLEM-v2 v0.4.0", s: "85.9% R@8 @ 10M (1.22 GiB)", run: () => window.open("https://github.com/l4rp7/crlem-v2", "_blank", "noopener,noreferrer") },
-        { g: "Systems", l: "CLO-Memory v0.1.0", s: "745,056x @ 50M tokens", run: () => window.open("https://github.com/l4rp7/clo-memory", "_blank", "noopener,noreferrer") },
+        { g: "Systems", l: "CLO-Memory v0.3.0", s: "745,056x @ 50M tokens", run: () => window.open("https://github.com/l4rp7/clo-memory", "_blank", "noopener,noreferrer") },
+        { g: "Systems", l: "libliving v1.1.1 (PyPI)", s: "Living-GGUF C11/Python", run: () => window.open("https://github.com/l4rp7/libliving", "_blank", "noopener,noreferrer") },
+        { g: "Systems", l: "Muse-Glimmer WSP v1.2.0", s: "52/52 WSP · +11.11pp", run: () => window.open("https://github.com/l4rp7/muse-glimmer-wsp", "_blank", "noopener,noreferrer") },
+        { g: "Systems", l: "gui-owl-local v0.1.0", s: "Local GUI Agent Runtime", run: () => window.open("https://github.com/l4rp7/gui-owl-local", "_blank", "noopener,noreferrer") },
+        { g: "Math", l: "WOW-II #343 Lean 4.36", s: "Palomar Standalone Repo", run: () => window.open("https://github.com/l4rp7/wowii-343-total-domination-lean4", "_blank", "noopener,noreferrer") },
         { g: "Systems", l: "PFR-T-Apex-3B v2.5", s: "1.485-bit Ternary Rust", run: () => window.open("https://github.com/l4rp7/pfrt_apex_3b", "_blank", "noopener,noreferrer") },
         ...MATH_RECORDS.map((m) => ({ g: "Open Mathematics", l: m.title, s: m.metric, kw: m.sub, run: () => openDrawer(m, "Open Mathematics") })),
         ...SYSTEMS.map((s) => ({ g: "Systems", l: s.title, s: s.ver, kw: s.sub, run: () => openDrawer(s, "Systems & Languages") })),
