@@ -438,7 +438,13 @@
       const drawerCode = document.getElementById("drawer-code");
       const drawerLinks = document.getElementById("drawer-links");
 
+      let lastDrawerFocus = null, lastMenuFocus = null, lastContactFocus = null, lastCmdkFocus = null;
+      function syncScrollLock() {
+        document.body.style.overflow = document.querySelector(".drawer.is-open, .nav-overlay.is-open, .modal-backdrop.is-open") ? "hidden" : "";
+      }
+
       function openDrawer(item, group) {
+        lastDrawerFocus = document.activeElement;
         drawerKicker.textContent = `${group} · ${item.statusLabel}`;
         drawerTitle.textContent = item.title;
         drawerMetric.textContent = item.metric || item.ver || "";
@@ -474,13 +480,20 @@
         drawerBackdrop.classList.add("is-open");
         drawer.classList.add("is-open");
         drawer.setAttribute("aria-hidden", "false");
+        syncScrollLock();
         drawerClose.focus();
       }
 
       function closeDrawer() {
+        const wasOpen = drawer.classList.contains("is-open");
         drawerBackdrop.classList.remove("is-open");
         drawer.classList.remove("is-open");
         drawer.setAttribute("aria-hidden", "true");
+        syncScrollLock();
+        if (wasOpen && lastDrawerFocus && lastDrawerFocus.focus) {
+          lastDrawerFocus.focus({ preventScroll: true });
+          lastDrawerFocus = null;
+        }
       }
 
       drawerClose.addEventListener("click", closeDrawer);
@@ -584,8 +597,15 @@
       const menuClose = document.getElementById("menu-close");
 
       function setMenu(open) {
+        const wasOpen = navOverlay.classList.contains("is-open");
+        if (open && !wasOpen) lastMenuFocus = document.activeElement;
         navOverlay.classList.toggle("is-open", open);
         navOverlay.setAttribute("aria-hidden", open ? "false" : "true");
+        syncScrollLock();
+        if (!open && wasOpen && lastMenuFocus && lastMenuFocus.focus) {
+          lastMenuFocus.focus({ preventScroll: true });
+          lastMenuFocus = null;
+        }
       }
 
       menuOpen.addEventListener("click", () => setMenu(true));
@@ -604,8 +624,15 @@
       const bibCode = document.getElementById("bibtex-code");
 
       function setContact(open) {
+        const wasOpen = contactModal.classList.contains("is-open");
+        if (open && !wasOpen) lastContactFocus = document.activeElement;
         contactModal.classList.toggle("is-open", open);
         contactModal.setAttribute("aria-hidden", open ? "false" : "true");
+        syncScrollLock();
+        if (!open && wasOpen && lastContactFocus && lastContactFocus.focus) {
+          lastContactFocus.focus({ preventScroll: true });
+          lastContactFocus = null;
+        }
       }
 
       contactOpen.addEventListener("click", () => setContact(true));
@@ -656,6 +683,7 @@
           b.classList.toggle("is-selected", sel);
           b.setAttribute("aria-selected", sel ? "true" : "false");
         });
+        cmdkInput.setAttribute("aria-activedescendant", items[cmdkSel] ? items[cmdkSel].id : "");
         if (scroll && items[cmdkSel]) {
           items[cmdkSel].scrollIntoView({ block: "nearest" });
         }
@@ -669,6 +697,7 @@
         if (cmdkSel >= cmdkFiltered.length) cmdkSel = 0;
         if (!cmdkFiltered.length) {
           cmdkList.innerHTML = `<div style="padding:18px 10px;color:var(--taupe);font-size:13px;">No matching entries.</div>`;
+          cmdkInput.removeAttribute("aria-activedescendant");
           return;
         }
         let html = "";
@@ -678,9 +707,10 @@
             lastG = it.g;
             html += `<div class="cmdk-grp">${esc(it.g)}</div>`;
           }
-          html += `<button type="button" role="option" aria-selected="${idx === cmdkSel ? "true" : "false"}" class="cmdk-item${idx === cmdkSel ? " is-selected" : ""}" data-idx="${idx}"><span>${esc(it.l)}</span><span class="mono" style="font-size:11px;color:var(--taupe);">${esc(it.s)}</span></button>`;
+          html += `<button type="button" id="cmdk-opt-${idx}" role="option" aria-selected="${idx === cmdkSel ? "true" : "false"}" class="cmdk-item${idx === cmdkSel ? " is-selected" : ""}" data-idx="${idx}"><span>${esc(it.l)}</span><span class="mono" style="font-size:11px;color:var(--taupe);">${esc(it.s)}</span></button>`;
         });
         cmdkList.innerHTML = html;
+        updateCmdkSelection(false);
         Array.from(cmdkList.querySelectorAll(".cmdk-item")).forEach((el) => {
           el.addEventListener("pointerenter", () => {
             cmdkSel = Number(el.dataset.idx);
@@ -695,6 +725,7 @@
       }
 
       function openCmdk() {
+        lastCmdkFocus = document.activeElement;
         closeDrawer();
         setMenu(false);
         setContact(false);
@@ -704,13 +735,20 @@
         renderCmdk();
         cmdkModal.classList.add("is-open");
         cmdkModal.setAttribute("aria-hidden", "false");
+        syncScrollLock();
         window.setTimeout(() => cmdkInput.focus(), 20);
       }
 
       function closeCmdk() {
+        const wasOpen = cmdkOpen;
         cmdkOpen = false;
         cmdkModal.classList.remove("is-open");
         cmdkModal.setAttribute("aria-hidden", "true");
+        syncScrollLock();
+        if (wasOpen && lastCmdkFocus && lastCmdkFocus.focus) {
+          lastCmdkFocus.focus({ preventScroll: true });
+          lastCmdkFocus = null;
+        }
       }
 
       openCmdkBtn.addEventListener("click", openCmdk);
