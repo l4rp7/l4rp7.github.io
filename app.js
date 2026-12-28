@@ -649,6 +649,18 @@
       let cmdkSel = 0;
       let cmdkFiltered = CMD_ITEMS.slice();
 
+      function updateCmdkSelection(scroll) {
+        const items = cmdkList.querySelectorAll(".cmdk-item");
+        items.forEach((b, i) => {
+          const sel = i === cmdkSel;
+          b.classList.toggle("is-selected", sel);
+          b.setAttribute("aria-selected", sel ? "true" : "false");
+        });
+        if (scroll && items[cmdkSel]) {
+          items[cmdkSel].scrollIntoView({ block: "nearest" });
+        }
+      }
+
       function renderCmdk() {
         const q = (cmdkInput.value || "").trim().toLowerCase();
         cmdkFiltered = !q
@@ -666,13 +678,13 @@
             lastG = it.g;
             html += `<div class="cmdk-grp">${esc(it.g)}</div>`;
           }
-          html += `<button type="button" class="cmdk-item${idx === cmdkSel ? " is-selected" : ""}" data-idx="${idx}"><span>${esc(it.l)}</span><span class="mono" style="font-size:11px;color:var(--taupe);">${esc(it.s)}</span></button>`;
+          html += `<button type="button" role="option" aria-selected="${idx === cmdkSel ? "true" : "false"}" class="cmdk-item${idx === cmdkSel ? " is-selected" : ""}" data-idx="${idx}"><span>${esc(it.l)}</span><span class="mono" style="font-size:11px;color:var(--taupe);">${esc(it.s)}</span></button>`;
         });
         cmdkList.innerHTML = html;
         Array.from(cmdkList.querySelectorAll(".cmdk-item")).forEach((el) => {
           el.addEventListener("pointerenter", () => {
             cmdkSel = Number(el.dataset.idx);
-            Array.from(cmdkList.querySelectorAll(".cmdk-item")).forEach((b, i) => b.classList.toggle("is-selected", i === cmdkSel));
+            updateCmdkSelection(false);
           });
           el.addEventListener("click", () => {
             const pick = cmdkFiltered[Number(el.dataset.idx)];
@@ -719,11 +731,11 @@
           else if (e.key === "ArrowDown" && cmdkFiltered.length) {
             e.preventDefault();
             cmdkSel = (cmdkSel + 1) % cmdkFiltered.length;
-            renderCmdk();
+            updateCmdkSelection(true);
           } else if (e.key === "ArrowUp" && cmdkFiltered.length) {
             e.preventDefault();
             cmdkSel = (cmdkSel - 1 + cmdkFiltered.length) % cmdkFiltered.length;
-            renderCmdk();
+            updateCmdkSelection(true);
           } else if (e.key === "Enter" && cmdkFiltered[cmdkSel]) {
             e.preventDefault();
             const pick = cmdkFiltered[cmdkSel];
@@ -747,6 +759,7 @@
          Volumetric warm golden light beams, scroll-reactive bloom & grain
          ============================================================ */
       const canvas = document.getElementById("atmos-canvas");
+      const reduceMotion = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
       let scrollRatioHero = 0;
       let pointerX = 0, pointerY = 0;
       let smoothPX = 0, smoothPY = 0;
@@ -866,9 +879,10 @@
             gl.clear(gl.COLOR_BUFFER_BIT);
             gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
           }
-          window.requestAnimationFrame(frame);
+          if (!reduceMotion) window.requestAnimationFrame(frame);
         }
-        window.requestAnimationFrame(frame);
+        if (reduceMotion) frame(start);
+        else window.requestAnimationFrame(frame);
         return true;
       }
 
@@ -896,17 +910,20 @@
             ctx.fillStyle = grad;
             ctx.fillRect(0, 0, cw, ch);
             motes.forEach((m) => {
-              m.x = (m.x + m.vx + 1) % 1;
-              m.y = (m.y + m.vy + 1) % 1;
+              if (!reduceMotion) {
+                m.x = (m.x + m.vx + 1) % 1;
+                m.y = (m.y + m.vy + 1) % 1;
+              }
               ctx.beginPath();
               ctx.arc(m.x * cw, m.y * ch, m.r, 0, Math.PI * 2);
               ctx.fillStyle = `rgba(248, 224, 182, ${m.a})`;
               ctx.fill();
             });
           }
-          window.requestAnimationFrame(draw2d);
+          if (!reduceMotion) window.requestAnimationFrame(draw2d);
         }
-        window.requestAnimationFrame(draw2d);
+        if (reduceMotion) draw2d();
+        else window.requestAnimationFrame(draw2d);
       }
 
       /* ============================================================
@@ -926,7 +943,6 @@
       const wProofs = document.getElementById("w-proofs");
       const wAmp = document.getElementById("w-amp");
       const wSystems = document.getElementById("w-systems");
-      const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
       window.addEventListener("pointermove", (e) => {
         if (e.pointerType === "touch") return;
@@ -1017,29 +1033,39 @@
           });
         });
 
-        if (hasGsap && typeof window.ScrollTrigger !== "undefined" && !reduceMotion) {
-          window.gsap.registerPlugin(window.ScrollTrigger);
-          document.querySelectorAll(".reveal-item").forEach((el) => {
-            window.gsap.from(el, {
-              y: 26,
-              opacity: 0,
-              duration: 0.78,
-              ease: "power3.out",
-              clearProps: "transform,opacity",
-              scrollTrigger: { trigger: el, start: "top 88%", once: true }
+        const revealTargets = Array.from(document.querySelectorAll(
+          ".telemetry-strip, .chapter-head, .chapter-intro, .mono-row, .sys-cell, .discovery-card"
+        ));
+        if (!reduceMotion && "IntersectionObserver" in window && revealTargets.length) {
+          document.documentElement.classList.add("has-reveal");
+          const show = (el) => {
+            if (el.classList.contains("is-revealed")) return;
+            el.classList.add("is-revealed");
+            window.setTimeout(() => { el.style.transitionDelay = ""; }, 640);
+          };
+          const io = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              show(entry.target);
+              io.unobserve(entry.target);
             });
+          }, { threshold: 0.06, rootMargin: "0px 0px -5% 0px" });
+
+          const fold = window.innerHeight * 0.94;
+          revealTargets.forEach((el, i) => {
+            if (el.getBoundingClientRect().top <= fold) { show(el); return; }
+            if (el.matches(".mono-row, .sys-cell, .discovery-card")) {
+              el.style.transitionDelay = `${(i % 4) * 40}ms`;
+            }
+            io.observe(el);
           });
-          document.querySelectorAll(".reveal-row").forEach((el, i) => {
-            window.gsap.from(el, {
-              y: 18,
-              opacity: 0,
-              duration: 0.62,
-              delay: (i % 4) * 0.04,
-              ease: "power2.out",
-              clearProps: "transform,opacity",
-              scrollTrigger: { trigger: el, start: "top 92%", once: true }
-            });
-          });
+
+          window.setTimeout(() => {
+            revealTargets.forEach(show);
+            io.disconnect();
+          }, 2200);
+        } else {
+          revealTargets.forEach((el) => el.classList.add("is-revealed"));
         }
       });
     })();
