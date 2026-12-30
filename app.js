@@ -23,6 +23,26 @@
           ]
         },
         {
+          idx: "00b",
+          title: "Verified Science Proofs (Vexil + Lean 4)",
+          sub: "Albouy–Cabral–Santos Problem 14 (1+6, 1+7, 1+8) & Lossy K₅ Power-Flow",
+          metric: "11 Coorbital Classes · 10 Grid Equilibria · 28 Lean 4 Theorems",
+          status: "ok",
+          statusLabel: "Triple-Oracle Certified · Dec 30, 2026",
+          summary: "Machine-verified scientific discoveries combining Vexil v3.2.1 (vexil-kernel-1.2) interval-AD witnesses, 60-digit mpmath.iv interval LDLᵀ spectral inertia, and 0-axiom Lean 4.33.1 proofs: closes the open reflection-symmetric N=6,7,8 coorbital central-configuration gap in Albouy–Cabral–Santos Problem 14 (arXiv:1305.3191 / 2610.31036 / 1404.5377) and certifies 10 disjoint equilibria for 5-bus lossy K₅ PV power-flow.",
+          facts: [
+            ["Problem 14 (N=6,7,8)", "11 O(2)-distinct classes (3/5/3) · full (N−1)×(N−1) interval LDLᵀ inertia · 23 Lean 4 theorems (0 axioms)"],
+            ["Lossy K₅ Power-Flow", "10 disjoint equilibria (gap ≥ 1.6245 rad) · uniform PSD margin ≥ 1.238e−4 · 5 Lean 4 theorems (0 axioms)"],
+            ["Triple-Oracle Stack", "vexil-kernel-1.2 (31 rules) · 60-digit mpmath.iv (0 float64 proof leaks) · Pure Lean 4.33.1"],
+            ["Repository", "l4rp7/verified-science-proofs (self-contained witnesses, verifiers & SHA-256 receipts)"]
+          ],
+          links: [
+            { label: "verified-science-proofs", url: "https://github.com/l4rp7/verified-science-proofs" },
+            { label: "Problem 14 Bundle", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/celestial_mechanics/coorbital_1plusN_problem14" },
+            { label: "Lossy K₅ Bundle", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/power_grids/lossy_5bus_pv_powerflow" }
+          ]
+        },
+        {
           idx: "01",
           title: "Erdős #169 & #153",
           sub: "k-AP-free harmonic sums & Sidon gaps",
