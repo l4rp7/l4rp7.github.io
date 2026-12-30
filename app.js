@@ -3,6 +3,26 @@
 
       const MATH_RECORDS = [
         {
+          idx: "00",
+          title: "MathOverflow #512655 (Keccak χ)",
+          sub: "Cyclic trace hyperplane & χ⁻¹ linear structures",
+          metric: "All odd n ≥ 1 · Pure Lean 4.33.1",
+          status: "ok",
+          statusLabel: "Proved · Release v1.14.0",
+          summary: "Proved affirmatively that for every odd n ≥ 1 and nonzero b ∈ Z₂ⁿ, the support Supp(b) of the cyclic trace W_b(a) = Tr(A₀(a)⋯Aₙ₋₁(a)) is nonempty and never contained in an affine subspace of codimension ≥ 2, via the exact Trace–Walsh identity, bijectivity of Keccak χ, and an explicit 4-rule single-zero-run spanning proof of U_c.",
+          facts: [
+            ["Theorem", "KeccakCyclicTrace.mathoverflow_512655 (odd n ≥ 1, b ≠ 0)"],
+            ["Kernel Receipt", "1,997 lines Pure Lean 4 v4.33.1 · 0 external imports · 0 sorry"],
+            ["Axioms", "[propext, Classical.choice, Quot.sound] only"],
+            ["Recent v1.12–v1.14", "MO #512655 · MO #516405 · MO #488758 · Graffiti.pc #174"]
+          ],
+          links: [
+            { label: "Release v1.14.0", url: "https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.14.0" },
+            { label: "Lean 4 Proof", url: "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/keccak_cyclic_trace_hyperplane_mo512655/keccak_cyclic_trace_hyperplane_mo512655.lean" },
+            { label: "MathOverflow #512655", url: "https://mathoverflow.net/questions/512655/does-the-support-of-a-cyclic-trace-of-2-times2-sign-matrices-always-span-a-hyp" }
+          ]
+        },
+        {
           idx: "01",
           title: "Erdős #169 & #153",
           sub: "k-AP-free harmonic sums & Sidon gaps",
@@ -641,7 +661,7 @@
       copyEmailModal.addEventListener("click", () => copyText("shlokbendkule@gmail.com", "Email copied"));
       copyOrcidModal.addEventListener("click", () => copyText("0009-0004-8376-4387", "ORCID copied"));
       copyBibBtn.addEventListener("click", () => {
-        copyText(bibCode.textContent || "", "BibTeX v1.11.0 copied");
+        copyText(bibCode.textContent || "", "BibTeX v1.14.0 copied");
         copyBibBtn.textContent = "Copied";
         window.setTimeout(() => { copyBibBtn.textContent = "Copy"; }, 1800);
       });
@@ -653,7 +673,7 @@
       const openCmdkBtn = document.getElementById("open-cmdk");
 
       const CMD_ITEMS = [
-        { g: "Actions", l: "Copy BibTeX (v1.11.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
+        { g: "Actions", l: "Copy BibTeX (v1.14.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
         { g: "Actions", l: "Copy ORCID", s: "0009-0004-8376-4387", run: () => copyText("0009-0004-8376-4387", "ORCID copied") },
         { g: "Actions", l: "Copy Email", s: "shlokbendkule@gmail.com", run: () => copyText("shlokbendkule@gmail.com", "Email copied") },
         { g: "Actions", l: "Open X (Twitter)", s: "@L4RP7", run: () => window.open("https://x.com/L4RP7", "_blank", "noopener,noreferrer") },

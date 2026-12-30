@@ -55,7 +55,7 @@
 
 ## Formal Verification & Math Records
 
-- [formal-conjectures-proofs Archive v1.11.0 (GitHub)](https://github.com/l4rp7/formal-conjectures-proofs): Primary repository for kernel-verified Lean 4 proofs (including v1.9.0–v1.11.0 Erdős #635 t=2, WOW-II #343, OEIS A394815, A014865, A068991, A088827/A191432, and A367467/A367832/A328987), Erdős bounds, FMM records, sorting networks, and combinatorial certificates.
+- [formal-conjectures-proofs Archive v1.14.0 (GitHub)](https://github.com/l4rp7/formal-conjectures-proofs): Primary repository for kernel-verified Lean 4 proofs (including v1.14.0 MathOverflow #512655 Keccak chi cyclic trace hyperplane theorem, v1.13.0 MathOverflow #516405 Apollonian second eigenvalue, MathOverflow #488758 / Math.SE #5127941 finite pointed magmas, Graffiti.pc #174 / WOW-II #174 disproof, and v1.9.0–v1.12.0 resolutions), Erdős bounds, FMM records, sorting networks, and combinatorial certificates.
 - [WOW-II Conjecture 343 Standalone Proof v1.0.0 (GitHub)](https://github.com/l4rp7/wowii-343-total-domination-lean4): Standalone Lean 4.36.0 Palomar Registry proof of Written on the Wall II (Graffiti.pc) Conjecture 343.
 - [Sunflower 49a j=50 Lower-Bound Certificate (GitHub)](https://github.com/l4rp7/sunflower-49a-j50-record) | [OptimizationProblems PR #806](https://github.com/teorth/optimizationproblems/pull/806): Dual zero-float verified construction certifying C_49 > 1.570439012040717.
 - [Behrend 4c Depth-5 DP1 Certificate (GitHub)](https://github.com/l4rp7/behrend-4c-depth5-dp1) | [OptimizationProblems PR #793](https://github.com/teorth/optimizationproblems/pull/793): Exact rational depth-5 variable-slope notched tower certifying C_4c <= 2.5856851036.
