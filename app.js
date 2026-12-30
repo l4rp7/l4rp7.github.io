@@ -182,69 +182,208 @@
           idx: "S·01",
           title: "Vexil",
           ver: "v2.0.0",
-          sub: "AI-native programming language with all 13/13 zero-dependency Rust crates live on crates.io, RFC 8259 MCP server, LSP 3.17, C99/WASM/WASI backends, and sub-millisecond oracle repair.",
-          foot: "13/13 Crates Live · 0 Leaks",
+          sub: "AI-native systems language with all 13/13 zero-dependency Rust crates live on crates.io, interval prover certs, C11 ASan+UBSan & WASI Preview 1 parity, RFC 8259 MCP server, and 5 dogfood apps.",
+          foot: "13/13 Crates Live · 170/170 Tests",
           status: "ok",
           statusLabel: "ALL 13/13 Crates LIVE on crates.io · Zenodo & Figshare",
-          summary: "Engineered from scratch for deterministic AI synthesis, effect-checked concurrency, and machine-verifiable codegen—fully published across crates.io (cargo install vexil_cli), Zenodo, and Figshare with zero sanitizer leaks.",
+          summary: "Engineered from scratch for deterministic AI synthesis, effect-checked concurrency, and machine-verifiable codegen—fully published across crates.io (cargo install vexil_cli), Zenodo, and Figshare with 25,000-input fuzzing (0 panics) and zero sanitizer leaks.",
           facts: [
-            ["Crates.io", "All 13/13 workspace crates v1.0.0 live (cargo install vexil_cli)"],
-            ["Rust & E2E", "159/159 Rust (-D warnings) · 36/36 E2E · 0 ASan/UBSan/LSan leaks"],
-            ["Speed & Fuzz", "0.968 ms p50 (33.7× vs rustc) · 17,000 fuzz inputs (0 bugs)"],
+            ["Crates.io", "All 13/13 workspace crates live (cargo install vexil_cli)"],
+            ["Tests & Parity", "170/170 tests (0 warnings) · C11 ASan+UBSan & WASI Preview 1 parity"],
+            ["Fuzz & Certs", "25,000 fuzz inputs (0 panics) · interval prover certs (vexil.proof_cert.v1)"],
             ["Permanent DOIs", "Zenodo 10.5281/zenodo.25121139 · Figshare 10.6084/m9.figshare.35306329"]
           ],
-          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v2.0.0 live · 170/170 rust · 0 external deps · 25k fuzz 0 panics · C11+WASI`,
+          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v2.0.0 live · 170/170 tests · 0 external deps · 25k fuzz 0 panics · C11+WASI`,
           links: [
             { label: "Crates.io", url: "https://crates.io/crates/vexil_cli" },
             { label: "Language Showcase", url: "https://l4rp7.github.io/vexil/" },
-            { label: "Repository", url: "https://github.com/l4rp7/vexil" },
+            { label: "Release v2.0.0", url: "https://github.com/l4rp7/vexil/releases/tag/v2.0.0" },
             { label: "Figshare Paper", url: "https://doi.org/10.6084/m9.figshare.35306329" }
           ]
         },
         {
           idx: "S·02",
-          title: "ternary-rust-lab",
-          ver: "v0.2.1",
-          sub: "CPU-scale 1.58-bit ternary neural inference and continual learning testbed with 4-trit-per-byte (.t158) packing and zero-multiply AVX2/FMA kernels.",
-          foot: "11,098 tok/s peak · 6.05× STE",
+          title: "libliving",
+          ver: "v1.1.1",
+          sub: "Universal read-write Living-GGUF AI model weights standard in C11/Python (LIVE on PyPI) with atomic LoRA/delta WAL, BF16/INT8/FP32, DAG branches, and PEFT + llama.cpp bridges.",
+          foot: "LIVE on PyPI · 140/140 ASan+UBSan",
           status: "ok",
-          statusLabel: "Bit-exact .fp32 / .t158 parity",
-          summary: "Zero-multiply AVX2/FMA BitLinear inference kernels achieving 0.00e0 numeric parity against FP32 reference weights and 6.05× straight-through estimator training speedup.",
+          statusLabel: "LIVE on PyPI & GitHub · Bundled manylinux native .so",
+          summary: "Crash-safe, read-write AI model weight format extending GGUF with atomic write-ahead delta logs, DAG branching, anti-collapse guards, fused SIMD GEMV kernels, and seamless PEFT & llama.cpp LoRA bridges.",
           facts: [
-            ["Throughput", "11,098 tok/s peak AVX2/FMA"],
-            ["Training", "6.05× STE speedup"],
-            ["Numeric Parity", "0.00e0 .fp32/.t158 max delta"]
+            ["Distribution", "pip install libliving (v1.1.1 bundled manylinux native .so + sdist)"],
+            ["Verification", "140/140 ASan+UBSan PASS · 28 golden conformance vectors"],
+            ["Features", "BF16/INT8/FP32 encodings · DAG branches · compact WAL · fused SIMD GEMV"],
+            ["Bridges", "Native Hugging Face PEFT & llama.cpp LoRA bidirectional converters"]
           ],
-          code: `1 byte (.t158) = 4 trits × 2 bits\n[01:+1 add] [00:0 skip] [11:-1 sub] [01:+1 add]\nw ∈ {-1, 0, +1} -> zero FP32 weight multiplies`,
+          code: `$ pip install libliving\nPASS  v1.1.1 live on PyPI · 140/140 ASan+UBSan · 28 golden vectors`,
           links: [
-            { label: "Repository", url: "https://github.com/l4rp7/ternary-rust-lab" },
-            { label: "experiments.tsv", url: "https://github.com/l4rp7/ternary-rust-lab/blob/main/experiments.tsv" }
+            { label: "PyPI Package", url: "https://pypi.org/project/libliving/" },
+            { label: "Repository", url: "https://github.com/l4rp7/libliving" }
           ]
         },
         {
           idx: "S·03",
-          title: "ns-rsi",
-          ver: "v0.5.2",
-          sub: "Null-Space Recursive Self-Improvement for continual weight-rewriting in dense & sparse MoE LLMs with post-AdamW projection, <5 ms shadow hot-swap, and GGUF v3 LoRA export.",
-          foot: "Figshare Preprint · Live on rsi.watch",
+          title: "muse-glimmer-wsp",
+          ver: "v1.2.0",
+          sub: "Zero-training Weight-Space Programming Phases 1–7 on Meta Muse-Glimmer-1.5-30B with Perm-G256-WSP, PQ-BA-WSC quantization, and 599 KB behavioral deltas.",
+          foot: "52/52 WSP · +11.11 pp avg@3",
           status: "ok",
-          statusLabel: "Figshare Preprint DOI 10.6084/m9.figshare.35308015 · Zenodo Concept DOI",
-          summary: "Unified zero-human-label continual weight-rewriting framework combining post-AdamW Frequent-Directions null-space projection, Gen-0 Forward-KL trust regions, unfrozen sparse MoE QLoRA, and atomic GGUF v3 LoRA export for llama.cpp and ollama.",
+          statusLabel: "Listed in Boom5426/Awesome-Weight-Space-Programming (#30)",
+          summary: "Reproducible zero-training Weight-Space Programming suite on Muse-Glimmer-1.5-30B with SHA-256 Kaggle TPU v5e-8 receipts, achieving +5.910% mean / +15.221% max INT4 MSE improvement and +11.11 pp 3-seed behavioral gain with 0/252 echo traps.",
           facts: [
-            ["5-Seed Ablation", "100.00% retention (ΔNLL +0.0001) · 4.1M× leakage cut · 82.05–85.75% skill (p ≤ 0.0011)"],
-            ["T4 GPU & MoE", "12.50% Qwen2.5-1.5B Pass@4 (2× baselines) · +37.50 pp unfrozen MoE gain"],
-            ["Local Runtime", "<5 ms shadow hot-swap · SHA-256 immutable kernel · GGUF v3 LoRA export"],
-            ["Permanent DOIs", "Figshare 10.6084/m9.figshare.35308015 · Zenodo 10.5281/zenodo.25083205"]
+            ["WSP & Quant", "52/52 Perm-G256-WSP + PQ-BA-WSC (+5.910% mean / +15.221% max INT4 MSE)"],
+            ["Behavioral Delta", "599 KB delta · +11.11 pp 3-seed avg@3 · 0/252 echo traps"],
+            ["Mechanisms", "SELFWRITE · Decoding-Reach · 256-aligned structural carving"],
+            ["Recognition", "Listed in Boom5426/Awesome-Weight-Space-Programming"]
           ],
-          code: `$ ns-rsi-serve --model qwen2.5-1.5b --gguf-out ./live.gguf\nPASS  100.00% retention · 9.58e-14 max orth residual · <5 ms hot-swap`,
           links: [
-            { label: "Figshare Preprint", url: "https://doi.org/10.6084/m9.figshare.35308015" },
-            { label: "Repository", url: "https://github.com/l4rp7/ns-rsi" },
-            { label: "Zenodo DOI", url: "https://doi.org/10.5281/zenodo.25083205" }
+            { label: "Repository", url: "https://github.com/l4rp7/muse-glimmer-wsp" }
           ]
         },
         {
           idx: "S·04",
+          title: "crlem-v2",
+          ver: "v0.4.0",
+          sub: "Training-free dual-channel Exact 6-Probe E₈ Gosset Lattice + Sparse episodic memory hitting 85.9% R@8 / 56.6% EM at 10M tokens in 1.220 GiB VRAM on a single Tesla T4.",
+          foot: "85.9% R@8 @ 10M · 1.22 GiB",
+          status: "ok",
+          statusLabel: "Zenodo & Figshare Preprint · HF & Kaggle Datasets Live",
+          summary: "Training-free dual-channel Exact 6P-E₈ Gosset Lattice + Sparse episodic memory verified on FineWeb-Edu at 10M tokens in 1.220 GiB VRAM on a single consumer Tesla T4 GPU.",
+          facts: [
+            ["10M-Token T4", "85.9% R@8 / 56.6% EM in 1.220 GiB VRAM (receipt e41e98ae)"],
+            ["Architecture", "Dual-channel Exact 6-Probe E₈ Gosset Lattice + CSR Sparse"],
+            ["Permanent DOIs", "Zenodo 10.5281/zenodo.25227643 · Figshare 10.6084/m9.figshare.35324677"],
+            ["Open Data", "Hugging Face L4rp7/crlem-v2-t4-benchmark & Kaggle mirror"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/crlem-v2" },
+            { label: "Figshare Preprint", url: "https://figshare.com/articles/preprint/CRLEM-v2_Training-Free_Dual-Channel_E8_Lattice_Episodic_Memory_for_10M-Token_Context_in_Under_2_GiB_VRAM/35324677" },
+            { label: "Zenodo DOI", url: "https://zenodo.org/records/25227643" },
+            { label: "HF Dataset", url: "https://huggingface.co/datasets/L4rp7/crlem-v2-t4-benchmark" }
+          ]
+        },
+        {
+          idx: "S·05",
+          title: "clo-memory",
+          ver: "v0.3.0",
+          sub: "Causal Latent Octree (.clo) portable binary memory + training-free prefill-labeled sparse-KV sidecar achieving 745,056× compression at 50M tokens (1.311 MB) and 100.0% 3-step accuracy.",
+          foot: "745,056× @ 50M · 1.311 MB",
+          status: "ok",
+          statusLabel: "Zenodo & Figshare Report · HF & Kaggle Datasets Live",
+          summary: "Universal zero-init residual cross-attention Transformer sidecar and .clo binary octree memory format delivering 745,056× compression vs FP16 KV cache at 50M tokens with 100.0% exact 3-step recall and zero base-model drift.",
+          facts: [
+            ["50M Compression", "1.311 MB .clo file at 50M tokens (745,056× vs FP16 KV)"],
+            ["Autoregressive", "100.0% exact 3-step accuracy · 0.0 Step-0 diff · 0.0 base drift"],
+            ["Permanent DOIs", "Zenodo 10.5281/zenodo.25244750 · Figshare 10.6084/m9.figshare.35326216"],
+            ["Open Data", "Hugging Face L4rp7/clo-memory-benchmarks & Kaggle mirror"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/clo-memory" },
+            { label: "Zenodo v0.3.0", url: "https://doi.org/10.5281/zenodo.25244750" },
+            { label: "Figshare Report", url: "https://doi.org/10.6084/m9.figshare.35326216" },
+            { label: "HF Dataset", url: "https://huggingface.co/datasets/L4rp7/clo-memory-benchmarks" }
+          ]
+        },
+        {
+          idx: "S·06",
+          title: "hybrid-blend",
+          ver: "v1.0.0",
+          sub: "Non-Prefix Cache Composition & Query-Guided Sparse Refresh for Hybrid Gated DeltaNet + Attention LLMs (Qwen3.5), archived across all 5 research platforms.",
+          foot: "5-Platform Live · Zenodo & Figshare",
+          status: "ok",
+          statusLabel: "Published on GitHub, Zenodo, Figshare, Hugging Face & SWH",
+          summary: "Non-prefix cache composition and query-guided sparse refresh architecture for hybrid linear-recurrent (Gated DeltaNet) and attention LLMs, published with full reproducibility across GitHub, Zenodo, Figshare, Hugging Face, and Software Heritage.",
+          facts: [
+            ["Architecture", "Non-Prefix Cache Composition + Query-Guided Sparse Refresh (Qwen3.5)"],
+            ["Permanent DOIs", "Zenodo 10.5281/zenodo.25432029 · Figshare 10.6084/m9.figshare.35443105.v1"],
+            ["Hugging Face", "L4rp7/hybrid-blend + Software Heritage snapshot"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/hybrid-blend" },
+            { label: "Zenodo DOI", url: "https://doi.org/10.5281/zenodo.25432029" },
+            { label: "Figshare DOI", url: "https://doi.org/10.6084/m9.figshare.35443105.v1" },
+            { label: "Hugging Face", url: "https://huggingface.co/L4rp7/hybrid-blend" }
+          ]
+        },
+        {
+          idx: "S·07",
+          title: "gui-owl-local",
+          ver: "v0.2.0-trained",
+          sub: "Local desktop computer-use agent forked from DeskDive v0.5.2 with GUI-Owl-1.5-4B Rank-128 Bilinear Pointer Head (86.56% ScreenSpot-v2), 2-stage ZoomClick, PQ-BA-WSC GGUF, and libliving manifest.",
+          foot: "86.56% ScreenSpot-v2 · 3.19 GB GGUF",
+          status: "ok",
+          statusLabel: "Release v0.2.0-trained · Live HF PQ-BA-WSC GGUF",
+          summary: "Fast local desktop computer-use runtime combining a Rank-128 Bilinear Pointer Head, 2-stage ZoomClick (86.56% full ScreenSpot-v2 / 93.0% desktop subset), PQ-BA-WSC quantization, libliving v1.1.1 atomic manifest, Win32 VirtualDesk/UIPI, and CoAct-1 CaMeL AppContainer sandboxing.",
+          facts: [
+            ["ScreenSpot-v2", "86.56% full benchmark (2-Stage ZoomClick) · 93.0% desktop subset"],
+            ["GGUF Release", "3.19 GB SHA-256 verified PQ-BA-WSC Q4_K_M + mmproj Q8_0 on HF"],
+            ["Security & Runtime", "libliving v1.1.1 manifest · Win32 VirtualDesk/UIPI · CoAct-1 sandbox"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/gui-owl-local" },
+            { label: "HF GGUF Model", url: "https://huggingface.co/L4rp7/gui-owl-1.5-4b-local-gguf" }
+          ]
+        },
+        {
+          idx: "S·08",
+          title: "continual-wsp-lora",
+          ver: "v1.0.0",
+          sub: "Continual Multi-LoRA Bank + Post-Hoc Closed-Form WSP (ALTER-R) + Atomic 1-Step Preemptible GPU Training + RoVeRSI Rolling Gate.",
+          foot: "ALTER-R · RoVeRSI Gate",
+          status: "ok",
+          statusLabel: "Release v1.0.0 Live on GitHub",
+          summary: "Continual learning architecture pairing a Multi-LoRA bank with post-hoc closed-form Weight-Space Programming (ALTER-R), crash-safe atomic 1-step preemptible GPU checkpoints, and a RoVeRSI rolling verification gate.",
+          facts: [
+            ["Core Stack", "Multi-LoRA Bank + Post-Hoc Closed-Form WSP (ALTER-R)"],
+            ["Resilience", "Atomic 1-step preemptible GPU training + RoVeRSI rolling gate"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/continual-wsp-lora" }
+          ]
+        },
+        {
+          idx: "S·09",
+          title: "athanor",
+          ver: "v1.0.0",
+          sub: "Zero-config, single-instance Continual Recursive Self-Improvement (RSI) runtime and GGUF v3 LoRA framework for local consumer-GPU models with zero external teacher LLM.",
+          foot: "Local Consumer-GPU RSI · GGUF v3",
+          status: "ok",
+          statusLabel: "Live on GitHub · Zero External Teacher",
+          summary: "Self-contained continual recursive self-improvement runtime engineered for single consumer GPUs, exporting verified GGUF v3 LoRA updates without external API or teacher-model dependencies.",
+          facts: [
+            ["Design", "Zero-config single-instance Continual RSI runtime"],
+            ["Deployment", "Pure-local consumer GPU + GGUF v3 LoRA export (zero teacher LLM)"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/athanor" }
+          ]
+        },
+        {
+          idx: "S·10",
+          title: "ns-rsi",
+          ver: "v0.7.1",
+          sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs with Frequent-Directions null-space projection, SLR-Merge, R3-LoRA, <5 ms shadow hot-swap, and GGUF v3 export.",
+          foot: "96 Tests · Live on rsi.watch",
+          status: "ok",
+          statusLabel: "v0.7.1 · Figshare DOI 10.6084/m9.figshare.35308015 · Zenodo",
+          summary: "Unified zero-human-label continual weight-rewriting framework combining post-AdamW Frequent-Directions null-space projection, SLR-Merge, R3-LoRA, Gen-0 Forward-KL trust regions, unfrozen sparse MoE QLoRA, and atomic GGUF v3 LoRA export (96 tests passing, indexed on rsi.watch).",
+          facts: [
+            ["5-Seed Ablation", "100.00% retention (ΔNLL +0.0001) · 4.1M× leakage cut · 82.05–85.75% skill (p ≤ 0.0011)"],
+            ["v0.7.1 Suite", "SLR-Merge · R3-LoRA · pure-Python GGUF v3 export · 96 tests passing"],
+            ["Local Runtime", "<5 ms shadow hot-swap · SHA-256 immutable kernel · indexed on rsi.watch"],
+            ["Permanent DOIs", "Figshare 10.6084/m9.figshare.35308015 · Zenodo 10.5281/zenodo.25083205"]
+          ],
+          code: `$ ns-rsi-serve --model qwen2.5-1.5b --gguf-out ./live.gguf\nPASS  v0.7.1 · 96 tests · 100.00% retention · 9.58e-14 max orth residual`,
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/ns-rsi" },
+            { label: "Figshare Preprint", url: "https://doi.org/10.6084/m9.figshare.35308015" },
+            { label: "Zenodo DOI", url: "https://doi.org/10.5281/zenodo.25083205" },
+            { label: "RSI Watch", url: "https://rsi.watch/" }
+          ]
+        },
+        {
+          idx: "S·11",
           title: "pq-lattice-rs",
           ver: "v0.2.0",
           sub: "Zero-dependency AVX2 Rust crate live on crates.io implementing NIST FIPS 202/203/204 post-quantum cryptography (ML-KEM-768, ML-DSA-65, Falcon-512), verified on 195/195 official NIST ACVP KATs.",
@@ -266,17 +405,17 @@
           ]
         },
         {
-          idx: "S·05",
+          idx: "S·12",
           title: "eidolyn",
           ver: "v0.2.0",
-          sub: "Commercial-safe local Rust game NPC AI sidecar with all 5/5 crates live on crates.io, spatial 5W episodic memory, Kokoro-82M CPU TTS, and offline inference.",
-          foot: "5/5 Crates Live · 15/15 Tests",
+          sub: "Commercial-safe local Rust game NPC AI sidecar with all 5/5 crates live on crates.io, ~1.9 GB VRAM footprint, spatial 5W episodic memory, Kokoro-82M CPU TTS, and Unity/UE5/Godot bindings.",
+          foot: "5/5 Crates Live · 2.97 µs Tick",
           status: "ok",
           statusLabel: "ALL 5/5 Crates LIVE on crates.io · Figshare DOI",
           summary: "Local Rust sidecar engine for interactive game NPCs combining 5W spatial episodic memory, Kokoro-82M CPU TTS, and offline inference—all 5 workspace crates published live on crates.io.",
           facts: [
             ["Crates.io", "sidecar-proto, sidecar-world, sidecar-voice, sidecar-memory, sidecar-daemon"],
-            ["Benchmarks", "64-NPC tick 2.97 µs · 5W RRF retrieval 39.2 µs (50 eps)"],
+            ["Benchmarks", "64-NPC tick 2.97 µs · 5W RRF retrieval 39.2 µs (50 eps) · ~1.9 GB VRAM"],
             ["Verification", "15/15 workspace tests PASS · Ironhaven self-test PASS"],
             ["Published", "Zenodo 10.5281/zenodo.25083226 · Figshare 10.6084/m9.figshare.35306332"]
           ],
@@ -288,19 +427,113 @@
           ]
         },
         {
-          idx: "S·06",
-          title: "crlem-v2",
-          ver: "v0.4.0",
-          sub: "Continual episodic memory architecture designed for long-horizon recall without catastrophic forgetting.",
-          foot: "Prerelease · Colab T4 harness ready",
-          status: "pending",
-          statusLabel: "v0.4.0 Live · 10M-Token T4 Verified",
-          summary: "Continual episodic memory prototype with a reproducible Colab T4 continual-learning evaluation pipeline.",
+          idx: "S·13",
+          title: "lqg-ks-cosmogenesis",
+          ver: "v1.0.0",
+          sub: "Exact DOP853 Loop Quantum Gravity Kantowski-Sachs + Starobinsky inflation bounce simulator, 37-mode Mukhanov–Sasaki Planck 2018 solver, and zero-backend interactive browser observatory.",
+          foot: "Live Observatory · 37 MS Modes",
+          status: "ok",
+          statusLabel: "Live Browser Observatory · Zenodo & Figshare Preprint",
+          summary: "Exact DOP853 Hamiltonian solver comparing μ̄ vs constant-δ polymerization across 49 phase-space runs with a 37-mode Mukhanov–Sasaki perturbation spectrum matching Planck 2018 + BK18.",
           facts: [
-            ["Version", "v0.4.0"],
-            ["T4 Receipt", "85.9% R@8 / 56.6% EM @ 10M tokens in 1.220 GiB VRAM"]
+            ["Accuracy", "N_inf = 72.94 · |C_H|/H_φ ≤ 5.68e-14 · 37 Mukhanov–Sasaki modes"],
+            ["Observatory", "Zero-backend interactive browser app at l4rp7.github.io/lqg-ks-cosmogenesis/"],
+            ["Permanent DOIs", "Zenodo 10.5281/zenodo.25229543 · Figshare 10.6084/m9.figshare.35325388"]
           ],
-          links: [{ label: "Repository", url: "https://github.com/l4rp7/crlem-v2" }]
+          links: [
+            { label: "Live Observatory", url: "https://l4rp7.github.io/lqg-ks-cosmogenesis/" },
+            { label: "Repository", url: "https://github.com/l4rp7/lqg-ks-cosmogenesis" },
+            { label: "Figshare Preprint", url: "https://figshare.com/articles/preprint/Prescription-Dependent_Isotropization_and_Late-Time_Breakdown_in_Inflaton-Coupled_Loop_Quantum_Kantowski-Sachs_Cosmogenesis/35325388" },
+            { label: "Zenodo DOI", url: "https://zenodo.org/records/25229543" }
+          ]
+        },
+        {
+          idx: "S·14",
+          title: "epistemic-evo-mesh",
+          ver: "v0.1.0",
+          sub: "Disagreement-aware evolutionary discovery loop with K=5 Randomized Prior Networks, cosine-annealed exploration, OpenEvolve/ShinkaEvolve hook, and Federated Scientific Delta Mesh MCP server.",
+          foot: "+25.7% Relative · MCP + OpenEvolve",
+          status: "ok",
+          statusLabel: "Release v0.1.0 Live on GitHub · 6/6 Unit Tests",
+          summary: "Evolutionary discovery framework combining a K=5 Randomized Prior Network oracle committee, MAP-Elites archive, live arXiv/bioRxiv/OpenAlex CDC Delta Mesh MCP server, and biophysical peptide benchmark (+25.7% relative gain over naive single-oracle).",
+          facts: [
+            ["Benchmark", "0.4377 ± 0.3586 vs 0.3482 ± 0.3054 naive single-oracle (+25.7% relative, 5 seeds)"],
+            ["Components", "EpistemicOracleCommittee · MAPElitesArchive · epistemic-mcp JSON-RPC 2.0"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/epistemic-evo-mesh" }
+          ]
+        },
+        {
+          idx: "S·15",
+          title: "chimera-forge",
+          ver: "v1.0.0",
+          sub: "Autonomous Paper-to-Model Weight-Space Compiler & Tournament Engine for Kaggle TPU v5e-8 combining Della/SLERP/TIES/DARE, Woodbury alignment, JEPA LoRA polish, and zero-gradient WSP/MSP boosting.",
+          foot: "TPU v5e-8 · Weight-Space Compiler",
+          status: "ok",
+          statusLabel: "Live on GitHub · Kaggle TPU v5e-8 Pipeline",
+          summary: "End-to-end automated model-merging and weight-space compilation engine on Kaggle TPU v5e-8 pairing multi-recipe merging with Woodbury alignment, JEPA-assisted polish, and zero-gradient parameter editing.",
+          facts: [
+            ["Merging", "Della / SLERP / TIES / DARE + Woodbury alignment tournament"],
+            ["Post-Merge", "JEPA LoRA polish + zero-gradient WSP/MSP parameter boosting"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/chimera-forge" }
+          ]
+        },
+        {
+          idx: "S·16",
+          title: "pfrt_apex_3b",
+          ver: "v2.5",
+          sub: "1.485-bit BITCOS looped ternary transformer (1.17 GB) with DTR-1%, xHC-Flash, InfiLoop, 43.5B–103B .tfat-v2 Fact Atlas, and pure-Rust AVX2 inference runtime with OpenAI-compatible --serve.",
+          foot: "1.485-Bit BITCOS · Rust AVX2",
+          status: "ok",
+          statusLabel: "v2.5 Live on GitHub · Pure-Rust AVX2 Engine",
+          summary: "Compact 1.17 GB looped ternary transformer architecture coupled with a pure-Rust AVX2 inference engine and OpenAI-compatible local serving mode.",
+          facts: [
+            ["Architecture", "1.485-bit BITCOS looped ternary transformer (1.17 GB) + .tfat-v2 Fact Atlas"],
+            ["Runtime", "Pure-Rust AVX2 inference engine with OpenAI-compatible --serve"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/pfrt_apex_3b" }
+          ]
+        },
+        {
+          idx: "S·17",
+          title: "ternary-rust-lab",
+          ver: "v0.2.1",
+          sub: "CPU-scale 1.58-bit ternary neural inference and continual learning testbed with 4-trit-per-byte (.t158) packing and zero-multiply AVX2/FMA kernels.",
+          foot: "11,098 tok/s peak · 6.05× STE",
+          status: "ok",
+          statusLabel: "Bit-exact .fp32 / .t158 parity",
+          summary: "Zero-multiply AVX2/FMA BitLinear inference kernels achieving 0.00e0 numeric parity against FP32 reference weights and 6.05× straight-through estimator training speedup.",
+          facts: [
+            ["Throughput", "11,098 tok/s peak AVX2/FMA"],
+            ["Training", "6.05× STE speedup"],
+            ["Numeric Parity", "0.00e0 .fp32/.t158 max delta"]
+          ],
+          code: `1 byte (.t158) = 4 trits × 2 bits\n[01:+1 add] [00:0 skip] [11:-1 sub] [01:+1 add]\nw ∈ {-1, 0, +1} -> zero FP32 weight multiplies`,
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/ternary-rust-lab" },
+            { label: "experiments.tsv", url: "https://github.com/l4rp7/ternary-rust-lab/blob/main/experiments.tsv" }
+          ]
+        },
+        {
+          idx: "S·18",
+          title: "cognitive-debiasing",
+          ver: "SKILL.md",
+          sub: "Zero-bloat (~180-token) cognitive psychology skill for LLMs that silently neutralizes sycophancy, anchoring, sunk-cost loops, and framing bias without output bloat.",
+          foot: "~180 Tokens · Zero-Bloat Skill",
+          status: "ok",
+          statusLabel: "Live on GitHub · Open Skill",
+          summary: "Lightweight prompt/skill protocol grounded in cognitive debiasing research to prevent LLM sycophancy, anchoring, sunk-cost debugging loops, and overconfidence.",
+          facts: [
+            ["Footprint", "~180 tokens · silent execution without psychology jargon"],
+            ["Targets", "Sycophancy · anchoring · sunk-cost loop fixation · framing bias"]
+          ],
+          links: [
+            { label: "Repository", url: "https://github.com/l4rp7/cognitive-debiasing" }
+          ]
         }
       ];
 
@@ -309,14 +542,17 @@
         { idx: "A·02", title: "42 Extremal Records + 2 Recurrence Certs", sub: "VdW, Sorting Networks, F₄ codes, coverings, Packomania (Listed v2)", meta: "aiXiv:2612.03872", url: "https://aixiv.online/abs/2612.03872" },
         { idx: "A·03", title: "Erdős #7, #796 & Lean 4 Preprint", sub: "Four-prime odd moduli, A401834, 6 Lean 4 modules (Listed v4)", meta: "aiXiv:2612.03873", url: "https://aixiv.online/abs/2612.03873" },
         { idx: "A·04", title: "VeriBound Preprint", sub: "Autonomous discovery via exact verification gates (Listed v5)", meta: "aiXiv:2612.02722", url: "https://aixiv.online/abs/2612.02722" },
-        { idx: "A·05", title: "formal-conjectures-proofs v1.8.0", sub: "Permanent Zenodo release archive (56 Wave 1 artifacts)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
-        { idx: "A·06", title: "Math Proofs v1.8.0 Preprint & Bundle", sub: "Consolidated preprint PDF + 119-file certificates archive on Figshare", meta: "10.6084/m9.figshare.35306311", url: "https://doi.org/10.6084/m9.figshare.35306311" },
-        { idx: "A·07", title: "Vexil v1.0.0 Systems Paper", sub: "Compiler paper PDF + LaTeX bundle on Figshare (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
-        { idx: "A·08", title: "PQ-Lattice-RS & Eidolyn v0.2.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
-        { idx: "A·09", title: "NS-RSI v0.5.2 Standalone Preprint", sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs on Figshare", meta: "10.6084/m9.figshare.35308015", url: "https://doi.org/10.6084/m9.figshare.35308015" },
-        { idx: "A·10", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
-        { idx: "A·11", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" },
-        { idx: "A·12", title: "frontier-math-harness", sub: "Autonomous proof & verification harness", meta: "v1.0.1", url: "https://github.com/l4rp7/frontier-math-harness" }
+        { idx: "A·05", title: "Hybrid-Blend v1.0.0 Preprint & Archive", sub: "Non-Prefix Cache Composition for Hybrid DeltaNet+Attention LLMs (Zenodo 25432029 · HF)", meta: "10.6084/m9.figshare.35443105.v1", url: "https://doi.org/10.6084/m9.figshare.35443105.v1" },
+        { idx: "A·06", title: "CRLEM-v2 v0.4.0 Preprint", sub: "Exact 6P-E₈ Lattice + Sparse 10M-token memory in 1.220 GiB VRAM (Zenodo 25227643)", meta: "10.6084/m9.figshare.35324677", url: "https://figshare.com/articles/preprint/CRLEM-v2_Training-Free_Dual-Channel_E8_Lattice_Episodic_Memory_for_10M-Token_Context_in_Under_2_GiB_VRAM/35324677" },
+        { idx: "A·07", title: "CLO-Memory v0.3.0 Report & Archive", sub: "Causal Latent Octree (.clo) 745,056× compression @ 50M tokens (Figshare 35326216)", meta: "10.5281/zenodo.25244750", url: "https://doi.org/10.5281/zenodo.25244750" },
+        { idx: "A·08", title: "LQG Kantowski-Sachs Cosmogenesis v1.0.0", sub: "DOP853 bounce & 37-mode Mukhanov–Sasaki preprint (Zenodo 25229543)", meta: "10.6084/m9.figshare.35325388", url: "https://figshare.com/articles/preprint/Prescription-Dependent_Isotropization_and_Late-Time_Breakdown_in_Inflaton-Coupled_Loop_Quantum_Kantowski-Sachs_Cosmogenesis/35325388" },
+        { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v2.0.0)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
+        { idx: "A·10", title: "PQ-Lattice-RS & Eidolyn v0.2.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
+        { idx: "A·11", title: "NS-RSI Standalone Preprint (v0.5.2 → v0.7.1)", sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs (Zenodo 25083205)", meta: "10.6084/m9.figshare.35308015", url: "https://doi.org/10.6084/m9.figshare.35308015" },
+        { idx: "A·12", title: "formal-conjectures-proofs Archive", sub: "Permanent Zenodo release archive (v1.8.0–v1.14.0 · Figshare 35306311)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
+        { idx: "A·13", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
+        { idx: "A·14", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" },
+        { idx: "A·15", title: "frontier-math-harness", sub: "Autonomous proof & verification harness", meta: "v1.0.1", url: "https://github.com/l4rp7/frontier-math-harness" }
       ];
 
       const ARCHIVE_BASE = "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/";
@@ -680,13 +916,9 @@
         { g: "Actions", l: "Open Instagram", s: "@L4RP7_", run: () => window.open("https://www.instagram.com/L4RP7_/", "_blank", "noopener,noreferrer") },
         { g: "Web Pages", l: "Vexil Language Showcase", s: "l4rp7.github.io/vexil/", run: () => window.open("https://l4rp7.github.io/vexil/", "_blank", "noopener,noreferrer") },
         { g: "Web Pages", l: "LQG-KS Interactive Observatory", s: "l4rp7.github.io/lqg-ks-cosmogenesis/", run: () => window.open("https://l4rp7.github.io/lqg-ks-cosmogenesis/", "_blank", "noopener,noreferrer") },
-        { g: "Systems", l: "CRLEM-v2 v0.4.0", s: "85.9% R@8 @ 10M (1.22 GiB)", run: () => window.open("https://github.com/l4rp7/crlem-v2", "_blank", "noopener,noreferrer") },
-        { g: "Systems", l: "CLO-Memory v0.3.0", s: "745,056x @ 50M tokens", run: () => window.open("https://github.com/l4rp7/clo-memory", "_blank", "noopener,noreferrer") },
-        { g: "Systems", l: "libliving v1.1.1 (PyPI)", s: "Living-GGUF C11/Python", run: () => window.open("https://github.com/l4rp7/libliving", "_blank", "noopener,noreferrer") },
-        { g: "Systems", l: "Muse-Glimmer WSP v1.2.0", s: "52/52 WSP · +11.11pp", run: () => window.open("https://github.com/l4rp7/muse-glimmer-wsp", "_blank", "noopener,noreferrer") },
-        { g: "Systems", l: "gui-owl-local v0.1.0", s: "Local GUI Agent Runtime", run: () => window.open("https://github.com/l4rp7/gui-owl-local", "_blank", "noopener,noreferrer") },
+        { g: "Packages", l: "libliving v1.1.1 (PyPI)", s: "pip install libliving", run: () => window.open("https://pypi.org/project/libliving/", "_blank", "noopener,noreferrer") },
+        { g: "Packages", l: "GUI-Owl-1.5-4B Local GGUF", s: "HF PQ-BA-WSC 3.19 GB", run: () => window.open("https://huggingface.co/L4rp7/gui-owl-1.5-4b-local-gguf", "_blank", "noopener,noreferrer") },
         { g: "Math", l: "WOW-II #343 Lean 4.36", s: "Palomar Standalone Repo", run: () => window.open("https://github.com/l4rp7/wowii-343-total-domination-lean4", "_blank", "noopener,noreferrer") },
-        { g: "Systems", l: "PFR-T-Apex-3B v2.5", s: "1.485-bit Ternary Rust", run: () => window.open("https://github.com/l4rp7/pfrt_apex_3b", "_blank", "noopener,noreferrer") },
         ...MATH_RECORDS.map((m) => ({ g: "Open Mathematics", l: m.title, s: m.metric, kw: m.sub, run: () => openDrawer(m, "Open Mathematics") })),
         ...SYSTEMS.map((s) => ({ g: "Systems", l: s.title, s: s.ver, kw: s.sub, run: () => openDrawer(s, "Systems & Languages") })),
         ...ARCHIVES.map((a) => ({ g: "Archives", l: a.title, s: a.meta, kw: a.sub, run: () => window.open(a.url, "_blank", "noopener,noreferrer") }))
