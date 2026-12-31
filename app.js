@@ -108,7 +108,7 @@
           metric: "PR #478 MERGED · W(5,10)",
           status: "ok",
           statusLabel: "leaps-in-bounds PR #478 MERGED (Dec 12, 2026)",
-          summary: "Seven Wave 1 Van der Waerden certificates merged in leaps-in-bounds PR #478 (W(3,9), W(4,8), W(5,8), W(3,11), W(6,8), W(4,10), W(5,9)), alongside W(4,11), W(5,10) ≥ 13,086,046,371 (+1 over BCT/Kim/Xu–Monroe closure), explicit W(6,10) recurrence certificate, and prior R(7,15), W(3,8) records.",
+          summary: "Seven Van der Waerden certificates merged in leaps-in-bounds PR #478 (W(3,9), W(4,8), W(5,8), W(3,11), W(6,8), W(4,10), W(5,9)), alongside W(4,11), W(5,10) ≥ 13,086,046,371 (+1 over BCT/Kim/Xu–Monroe closure), explicit W(6,10) recurrence certificate, and prior R(7,15), W(3,8) records.",
           facts: [
             ["PR #478 Merged", "7 VdW bounds live on leaps-in-bounds (Dec 12, 2026)"],
             ["W(5, 10)", "≥ 13,086,046,371 (+1 over BCT/Kim/Xu–Monroe closure)"],
@@ -128,10 +128,10 @@
           metric: "27 Accepted · SorterHunter",
           status: "ok",
           statusLabel: "ACCEPTED · Published by Bert Dobbelaere (Dec 12, 2026)",
-          summary: "Bert Dobbelaere independently verified and published all 27 improved low-average-swap sorting networks across N = 13..61 (14 Wave 1 networks in PR #26 + 13 in Issue #25) on the official SorterHunter page, certified via exact ternary {0,1,2} cluster-merging DP and CaDiCaL Tseitin UNSAT proofs.",
+          summary: "Bert Dobbelaere independently verified and published all 27 improved low-average-swap sorting networks across N = 13..61 (14 networks in PR #26 + 13 in Issue #25) on the official SorterHunter page, certified via exact ternary {0,1,2} cluster-merging DP and CaDiCaL Tseitin UNSAT proofs.",
           facts: [
             ["Official Status", "All 27/27 independently verified & published on SorterHunter"],
-            ["Wave 1 (PR #26)", "14 networks (N = 17..51; N=31 Δ=−0.95374462)"],
+            ["PR #26", "14 networks (N = 17..51; N=31 Δ=−0.95374462)"],
             ["Prior (Issue #25)", "13 networks (N = 13..61)"],
             ["Exact Verifier", "Ternary {0,1,2} DP + CaDiCaL UNSAT sorting proof"]
           ],
@@ -203,23 +203,23 @@
         {
           idx: "S·01",
           title: "Vexil",
-          ver: "v2.0.0",
-          sub: "AI-native systems language with all 13/13 zero-dependency Rust crates live on crates.io, interval prover certs, C11 ASan+UBSan & WASI Preview 1 parity, RFC 8259 MCP server, and 5 dogfood apps.",
-          foot: "13/13 Crates Live · 170/170 Tests",
+          ver: "v4.3.0",
+          sub: "Zero-dependency scientific & systems programming language with all 13/13 Rust crates live on crates.io, 63/63 executable scientific catalog, SHA-256 lockfiles, compact receipts, and C11/WASI parity.",
+          foot: "13/13 Crates Live · 63/63 Catalog",
           status: "ok",
-          statusLabel: "ALL 13/13 Crates LIVE on crates.io · Zenodo & Figshare",
-          summary: "Engineered from scratch for deterministic AI synthesis, effect-checked concurrency, and machine-verifiable codegen—fully published across crates.io (cargo install vexil_cli), Zenodo, and Figshare with 25,000-input fuzzing (0 panics) and zero sanitizer leaks.",
+          statusLabel: "v4.3.0 LIVE on crates.io & GitHub · Zenodo & Figshare",
+          summary: "Engineered from scratch in pure Rust for deterministic synthesis, verified scientific computing, and machine-checkable codegen—fully published across crates.io (cargo install vexil_cli), Zenodo, and Figshare with interval proof certificates, SHA-256 lockfiles, and C11/WASI parity.",
           facts: [
-            ["Crates.io", "All 13/13 workspace crates live (cargo install vexil_cli)"],
-            ["Tests & Parity", "170/170 tests (0 warnings) · C11 ASan+UBSan & WASI Preview 1 parity"],
-            ["Fuzz & Certs", "25,000 fuzz inputs (0 panics) · interval prover certs (vexil.proof_cert.v1)"],
+            ["Crates.io", "All 13/13 workspace crates live at v4.3.0 (cargo install vexil_cli)"],
+            ["Verification", "63/63 executable scientific catalog · SHA-256 lockfiles · compact receipts"],
+            ["Backends & Fuzz", "C11 ASan+UBSan & WASI Preview 1 parity · 25,000 fuzz inputs (0 panics)"],
             ["Permanent DOIs", "Zenodo 10.5281/zenodo.25121139 · Figshare 10.6084/m9.figshare.35306329"]
           ],
-          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v2.0.0 live · 170/170 tests · 0 external deps · 25k fuzz 0 panics · C11+WASI`,
+          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v4.3.0 live · 13/13 crates · 63/63 catalog · 0 external deps · C11+WASI`,
           links: [
             { label: "Crates.io", url: "https://crates.io/crates/vexil_cli" },
             { label: "Language Showcase", url: "https://l4rp7.github.io/vexil/" },
-            { label: "Release v2.0.0", url: "https://github.com/l4rp7/vexil/releases/tag/v2.0.0" },
+            { label: "Release v4.3.0", url: "https://github.com/l4rp7/vexil/releases/tag/v4.3.0" },
             { label: "Figshare Paper", url: "https://doi.org/10.6084/m9.figshare.35306329" }
           ]
         },
@@ -248,7 +248,7 @@
           idx: "S·03",
           title: "muse-glimmer-wsp",
           ver: "v1.2.0",
-          sub: "Zero-training Weight-Space Programming Phases 1–7 on Meta Muse-Glimmer-1.5-30B with Perm-G256-WSP, PQ-BA-WSC quantization, and 599 KB behavioral deltas.",
+          sub: "Zero-training Weight-Space Programming on Meta Muse-Glimmer-1.5-30B with Perm-G256-WSP, PQ-BA-WSC quantization, and 599 KB behavioral deltas.",
           foot: "52/52 WSP · +11.11 pp avg@3",
           status: "ok",
           statusLabel: "Listed in Boom5426/Awesome-Weight-Space-Programming (#30)",
@@ -349,40 +349,6 @@
         },
         {
           idx: "S·08",
-          title: "continual-wsp-lora",
-          ver: "v1.0.0",
-          sub: "Continual Multi-LoRA Bank + Post-Hoc Closed-Form WSP (ALTER-R) + Atomic 1-Step Preemptible GPU Training + RoVeRSI Rolling Gate.",
-          foot: "ALTER-R · RoVeRSI Gate",
-          status: "ok",
-          statusLabel: "Release v1.0.0 Live on GitHub",
-          summary: "Continual learning architecture pairing a Multi-LoRA bank with post-hoc closed-form Weight-Space Programming (ALTER-R), crash-safe atomic 1-step preemptible GPU checkpoints, and a RoVeRSI rolling verification gate.",
-          facts: [
-            ["Core Stack", "Multi-LoRA Bank + Post-Hoc Closed-Form WSP (ALTER-R)"],
-            ["Resilience", "Atomic 1-step preemptible GPU training + RoVeRSI rolling gate"]
-          ],
-          links: [
-            { label: "Repository", url: "https://github.com/l4rp7/continual-wsp-lora" }
-          ]
-        },
-        {
-          idx: "S·09",
-          title: "athanor",
-          ver: "v1.0.0",
-          sub: "Zero-config, single-instance Continual Recursive Self-Improvement (RSI) runtime and GGUF v3 LoRA framework for local consumer-GPU models with zero external teacher LLM.",
-          foot: "Local Consumer-GPU RSI · GGUF v3",
-          status: "ok",
-          statusLabel: "Live on GitHub · Zero External Teacher",
-          summary: "Self-contained continual recursive self-improvement runtime engineered for single consumer GPUs, exporting verified GGUF v3 LoRA updates without external API or teacher-model dependencies.",
-          facts: [
-            ["Design", "Zero-config single-instance Continual RSI runtime"],
-            ["Deployment", "Pure-local consumer GPU + GGUF v3 LoRA export (zero teacher LLM)"]
-          ],
-          links: [
-            { label: "Repository", url: "https://github.com/l4rp7/athanor" }
-          ]
-        },
-        {
-          idx: "S·10",
           title: "ns-rsi",
           ver: "v0.7.1",
           sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs with Frequent-Directions null-space projection, SLR-Merge, R3-LoRA, <5 ms shadow hot-swap, and GGUF v3 export.",
@@ -405,7 +371,7 @@
           ]
         },
         {
-          idx: "S·11",
+          idx: "S·09",
           title: "pq-lattice-rs",
           ver: "v0.2.0",
           sub: "Zero-dependency AVX2 Rust crate live on crates.io implementing NIST FIPS 202/203/204 post-quantum cryptography (ML-KEM-768, ML-DSA-65, Falcon-512), verified on 195/195 official NIST ACVP KATs.",
@@ -427,7 +393,7 @@
           ]
         },
         {
-          idx: "S·12",
+          idx: "S·10",
           title: "eidolyn",
           ver: "v0.2.0",
           sub: "Commercial-safe local Rust game NPC AI sidecar with all 5/5 crates live on crates.io, ~1.9 GB VRAM footprint, spatial 5W episodic memory, Kokoro-82M CPU TTS, and Unity/UE5/Godot bindings.",
@@ -449,7 +415,7 @@
           ]
         },
         {
-          idx: "S·13",
+          idx: "S·11",
           title: "lqg-ks-cosmogenesis",
           ver: "v1.0.0",
           sub: "Exact DOP853 Loop Quantum Gravity Kantowski-Sachs + Starobinsky inflation bounce simulator, 37-mode Mukhanov–Sasaki Planck 2018 solver, and zero-backend interactive browser observatory.",
@@ -470,58 +436,7 @@
           ]
         },
         {
-          idx: "S·14",
-          title: "epistemic-evo-mesh",
-          ver: "v0.1.0",
-          sub: "Disagreement-aware evolutionary discovery loop with K=5 Randomized Prior Networks, cosine-annealed exploration, OpenEvolve/ShinkaEvolve hook, and Federated Scientific Delta Mesh MCP server.",
-          foot: "+25.7% Relative · MCP + OpenEvolve",
-          status: "ok",
-          statusLabel: "Release v0.1.0 Live on GitHub · 6/6 Unit Tests",
-          summary: "Evolutionary discovery framework combining a K=5 Randomized Prior Network oracle committee, MAP-Elites archive, live arXiv/bioRxiv/OpenAlex CDC Delta Mesh MCP server, and biophysical peptide benchmark (+25.7% relative gain over naive single-oracle).",
-          facts: [
-            ["Benchmark", "0.4377 ± 0.3586 vs 0.3482 ± 0.3054 naive single-oracle (+25.7% relative, 5 seeds)"],
-            ["Components", "EpistemicOracleCommittee · MAPElitesArchive · epistemic-mcp JSON-RPC 2.0"]
-          ],
-          links: [
-            { label: "Repository", url: "https://github.com/l4rp7/epistemic-evo-mesh" }
-          ]
-        },
-        {
-          idx: "S·15",
-          title: "chimera-forge",
-          ver: "v1.0.0",
-          sub: "Autonomous Paper-to-Model Weight-Space Compiler & Tournament Engine for Kaggle TPU v5e-8 combining Della/SLERP/TIES/DARE, Woodbury alignment, JEPA LoRA polish, and zero-gradient WSP/MSP boosting.",
-          foot: "TPU v5e-8 · Weight-Space Compiler",
-          status: "ok",
-          statusLabel: "Live on GitHub · Kaggle TPU v5e-8 Pipeline",
-          summary: "End-to-end automated model-merging and weight-space compilation engine on Kaggle TPU v5e-8 pairing multi-recipe merging with Woodbury alignment, JEPA-assisted polish, and zero-gradient parameter editing.",
-          facts: [
-            ["Merging", "Della / SLERP / TIES / DARE + Woodbury alignment tournament"],
-            ["Post-Merge", "JEPA LoRA polish + zero-gradient WSP/MSP parameter boosting"]
-          ],
-          links: [
-            { label: "Repository", url: "https://github.com/l4rp7/chimera-forge" }
-          ]
-        },
-        {
-          idx: "S·16",
-          title: "pfrt_apex_3b",
-          ver: "v2.5",
-          sub: "1.485-bit BITCOS looped ternary transformer (1.17 GB) with DTR-1%, xHC-Flash, InfiLoop, 43.5B–103B .tfat-v2 Fact Atlas, and pure-Rust AVX2 inference runtime with OpenAI-compatible --serve.",
-          foot: "1.485-Bit BITCOS · Rust AVX2",
-          status: "ok",
-          statusLabel: "v2.5 Live on GitHub · Pure-Rust AVX2 Engine",
-          summary: "Compact 1.17 GB looped ternary transformer architecture coupled with a pure-Rust AVX2 inference engine and OpenAI-compatible local serving mode.",
-          facts: [
-            ["Architecture", "1.485-bit BITCOS looped ternary transformer (1.17 GB) + .tfat-v2 Fact Atlas"],
-            ["Runtime", "Pure-Rust AVX2 inference engine with OpenAI-compatible --serve"]
-          ],
-          links: [
-            { label: "Repository", url: "https://github.com/l4rp7/pfrt_apex_3b" }
-          ]
-        },
-        {
-          idx: "S·17",
+          idx: "S·12",
           title: "ternary-rust-lab",
           ver: "v0.2.1",
           sub: "CPU-scale 1.58-bit ternary neural inference and continual learning testbed with 4-trit-per-byte (.t158) packing and zero-multiply AVX2/FMA kernels.",
@@ -539,23 +454,6 @@
             { label: "Repository", url: "https://github.com/l4rp7/ternary-rust-lab" },
             { label: "experiments.tsv", url: "https://github.com/l4rp7/ternary-rust-lab/blob/main/experiments.tsv" }
           ]
-        },
-        {
-          idx: "S·18",
-          title: "cognitive-debiasing",
-          ver: "SKILL.md",
-          sub: "Zero-bloat (~180-token) cognitive psychology skill for LLMs that silently neutralizes sycophancy, anchoring, sunk-cost loops, and framing bias without output bloat.",
-          foot: "~180 Tokens · Zero-Bloat Skill",
-          status: "ok",
-          statusLabel: "Live on GitHub · Open Skill",
-          summary: "Lightweight prompt/skill protocol grounded in cognitive debiasing research to prevent LLM sycophancy, anchoring, sunk-cost debugging loops, and overconfidence.",
-          facts: [
-            ["Footprint", "~180 tokens · silent execution without psychology jargon"],
-            ["Targets", "Sycophancy · anchoring · sunk-cost loop fixation · framing bias"]
-          ],
-          links: [
-            { label: "Repository", url: "https://github.com/l4rp7/cognitive-debiasing" }
-          ]
         }
       ];
 
@@ -568,13 +466,12 @@
         { idx: "A·06", title: "CRLEM-v2 v0.4.0 Preprint", sub: "Exact 6P-E₈ Lattice + Sparse 10M-token memory in 1.220 GiB VRAM (Zenodo 25227643)", meta: "10.6084/m9.figshare.35324677", url: "https://figshare.com/articles/preprint/CRLEM-v2_Training-Free_Dual-Channel_E8_Lattice_Episodic_Memory_for_10M-Token_Context_in_Under_2_GiB_VRAM/35324677" },
         { idx: "A·07", title: "CLO-Memory v0.3.0 Report & Archive", sub: "Causal Latent Octree (.clo) 745,056× compression @ 50M tokens (Figshare 35326216)", meta: "10.5281/zenodo.25244750", url: "https://doi.org/10.5281/zenodo.25244750" },
         { idx: "A·08", title: "LQG Kantowski-Sachs Cosmogenesis v1.0.0", sub: "DOP853 bounce & 37-mode Mukhanov–Sasaki preprint (Zenodo 25229543)", meta: "10.6084/m9.figshare.35325388", url: "https://figshare.com/articles/preprint/Prescription-Dependent_Isotropization_and_Late-Time_Breakdown_in_Inflaton-Coupled_Loop_Quantum_Kantowski-Sachs_Cosmogenesis/35325388" },
-        { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v2.0.0)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
+        { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v4.3.0)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
         { idx: "A·10", title: "PQ-Lattice-RS & Eidolyn v0.2.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
         { idx: "A·11", title: "NS-RSI Standalone Preprint (v0.5.2 → v0.7.1)", sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs (Zenodo 25083205)", meta: "10.6084/m9.figshare.35308015", url: "https://doi.org/10.6084/m9.figshare.35308015" },
         { idx: "A·12", title: "formal-conjectures-proofs Archive", sub: "Permanent Zenodo release archive (v1.8.0–v1.14.0 · Figshare 35306311)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
         { idx: "A·13", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
-        { idx: "A·14", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" },
-        { idx: "A·15", title: "frontier-math-harness", sub: "Autonomous proof & verification harness", meta: "v1.0.1", url: "https://github.com/l4rp7/frontier-math-harness" }
+        { idx: "A·14", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" }
       ];
 
       const ARCHIVE_BASE = "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/";
