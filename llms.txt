@@ -8,7 +8,7 @@
 ## Live Project Web Pages & Interactive Showcases
 
 - [Research Monograph & Portfolio](https://l4rp7.github.io/): Primary portfolio and unified discovery hub for Shlok Bendkule (l4rp7).
-- [Vexil Language Showcase](https://l4rp7.github.io/vexil/): Interactive web showcase and documentation for the Vexil (.vxl) v2.0.0 systems language.
+- [Vexil Language Showcase](https://l4rp7.github.io/vexil/): Interactive web showcase and documentation for the Vexil (.vxl) v4.3.0 scientific & systems language.
 - [LQG Kantowski-Sachs Cosmogenesis Observatory](https://l4rp7.github.io/lqg-ks-cosmogenesis/): Zero-backend interactive browser observatory for exact DOP853 LQG bounce & Starobinsky inflation simulations.
 - [Machine-Readable Research Index (llms.txt)](https://l4rp7.github.io/llms.txt): Canonical machine-readable summary of all preprints, datasets, crates, and records.
 
@@ -44,20 +44,14 @@
 - [CLO-Memory v0.3.0 (GitHub)](https://github.com/l4rp7/clo-memory) | [Zenodo DOI 10.5281/zenodo.25244750](https://doi.org/10.5281/zenodo.25244750): Causal Latent Octree (`.clo`) portable binary memory + universal zero-init residual cross-attention Transformer sidecar.
 - [LQG Kantowski-Sachs Cosmogenesis v1.0.0 (GitHub)](https://github.com/l4rp7/lqg-ks-cosmogenesis) | [Live Observatory](https://l4rp7.github.io/lqg-ks-cosmogenesis/): Exact DOP853 LQG bounce simulator, Mukhanov-Sasaki solver, and browser observatory.
 - [NS-RSI v0.7.1 Continual Learning Engine (GitHub)](https://github.com/l4rp7/ns-rsi): Local recursive self-improvement daemon with Frequent-Directions null-space projection, SLR-Merge, R3-LoRA, and GGUF v3 export (96 tests passing).
-- [PFR-T-Apex-3B v2.5 (GitHub)](https://github.com/l4rp7/pfrt_apex_3b): 1.485-bit BITCOS looped ternary transformer and pure-Rust AVX2 inference runtime with OpenAI-compatible `--serve`.
 - [ternary-rust-lab v0.2.1 (GitHub)](https://github.com/l4rp7/ternary-rust-lab): Pure-Rust 1.58-bit AVX2/FMA ternary neural network kernels.
-- [Vexil Compiler & Language v2.0.0 (GitHub)](https://github.com/l4rp7/vexil) | [Showcase](https://l4rp7.github.io/vexil/) | [vexil_cli (crates.io)](https://crates.io/crates/vexil_cli): Zero-dependency 13-crate pure-Rust compiler (`170/170` tests, `25k` fuzz 0 panics, C11 ASan+UBSan & WASI Preview 1 parity, 5 dogfood apps).
+- [Vexil Compiler & Language v4.3.0 (GitHub)](https://github.com/l4rp7/vexil) | [Showcase](https://l4rp7.github.io/vexil/) | [vexil_cli (crates.io)](https://crates.io/crates/vexil_cli): Zero-dependency 13-crate pure-Rust compiler & scientific verification toolchain (`63/63` executable scientific catalog, SHA-256 lockfiles, compact receipts, C11 ASan+UBSan & WASI Preview 1 parity).
 - [libliving v1.1.1 (GitHub)](https://github.com/l4rp7/libliving) | [PyPI](https://pypi.org/project/libliving/): Universal read-write Living-GGUF C11/Python model weights standard (`140/140` ASan+UBSan, PEFT & llama.cpp LoRA bridges).
 - [Muse-Glimmer WSP v1.2.0 (GitHub)](https://github.com/l4rp7/muse-glimmer-wsp): Zero-training Weight-Space Programming (`52/52` Perm-G256-WSP + PQ-BA-WSC, `+11.11 pp` 3-seed avg@3; listed in Awesome-Weight-Space-Programming).
 - [Hybrid-Blend v1.0.0 (GitHub)](https://github.com/l4rp7/hybrid-blend) | [Zenodo DOI 10.5281/zenodo.25432029](https://doi.org/10.5281/zenodo.25432029) | [Figshare](https://doi.org/10.6084/m9.figshare.35443105.v1) | [Hugging Face](https://huggingface.co/L4rp7/hybrid-blend): Non-Prefix Cache Composition & Query-Guided Sparse Refresh for Hybrid Gated DeltaNet + Attention LLMs (Qwen3.5).
-- [Continual WSP-LoRA v1.0.0 (GitHub)](https://github.com/l4rp7/continual-wsp-lora): Continual Multi-LoRA bank with post-hoc closed-form WSP (`ALTER-R`) and RoVeRSI rolling gate.
 - [gui-owl-local v0.2.0-trained (GitHub)](https://github.com/l4rp7/gui-owl-local) | [HF GGUF](https://huggingface.co/L4rp7/gui-owl-1.5-4b-local-gguf): Local desktop computer-use agent forked from DeskDive v0.5.2 (86.56% ScreenSpot-v2 2-Stage ZoomClick, Rank-128 Bilinear Pointer Head, PQ-BA-WSC GGUF, libliving v1.1.1 manifest).
-- [Athanor (GitHub)](https://github.com/l4rp7/athanor): Zero-config, single-instance Continual Recursive Self-Improvement (RSI) runtime and GGUF v3 LoRA framework for local consumer-GPU models (zero external teacher LLM).
-- [Epistemic Evo Mesh v0.1.0 (GitHub)](https://github.com/l4rp7/epistemic-evo-mesh): Disagreement-aware evolutionary discovery loop with K=5 Randomized Prior Networks (+25.7% relative), OpenEvolve hook, and Federated Scientific Delta Mesh MCP server.
-- [Chimera-Forge (GitHub)](https://github.com/l4rp7/chimera-forge): Autonomous Paper-to-Model Weight-Space Compiler & Tournament Engine for Kaggle TPU v5e-8.
 - [pq-lattice-rs v0.2.0 (GitHub)](https://github.com/l4rp7/pq-lattice-rs) | [crates.io](https://crates.io/crates/pq-lattice-rs): Zero-dependency pure-Rust AVX2 ML-KEM-768 (FIPS 203), ML-DSA-65 (FIPS 204), Keccak (FIPS 202), and integer-only Falcon-512 verifier.
 - [Eidolyn Local AI NPC Runtime v0.2.0 (GitHub)](https://github.com/l4rp7/eidolyn) | [sidecar-daemon (crates.io)](https://crates.io/crates/sidecar-daemon): Commercial-safe 5-crate Rust sidecar daemon with 5W spatial episodic memory and Unity/UE5/Godot bindings.
-- [Cognitive Debiasing Skill (GitHub)](https://github.com/l4rp7/cognitive-debiasing): Zero-bloat cognitive psychology skill for neutralizing LLM sycophancy, anchoring, and sunk-cost loops.
 
 ## Formal Verification & Math Records
 
@@ -66,7 +60,6 @@
 - [WOW-II Conjecture 343 Standalone Proof v1.0.0 (GitHub)](https://github.com/l4rp7/wowii-343-total-domination-lean4): Standalone Lean 4.36.0 Palomar Registry proof of Written on the Wall II (Graffiti.pc) Conjecture 343.
 - [Sunflower 49a j=50 Lower-Bound Certificate (GitHub)](https://github.com/l4rp7/sunflower-49a-j50-record) | [OptimizationProblems PR #806](https://github.com/teorth/optimizationproblems/pull/806): Dual zero-float verified construction certifying C_49 > 1.570439012040717.
 - [Behrend 4c Depth-5 DP1 Certificate (GitHub)](https://github.com/l4rp7/behrend-4c-depth5-dp1) | [OptimizationProblems PR #793](https://github.com/teorth/optimizationproblems/pull/793): Exact rational depth-5 variable-slope notched tower certifying C_4c <= 2.5856851036.
-- [Frontier Math Harness (GitHub)](https://github.com/l4rp7/frontier-math-harness): Verification-gated C++17 & Python search harness for extremal combinatorial and geometric bounds.
 - [Leaps in Bounds PR #478 (Merged)](https://github.com/daniel-munro/leaps-in-bounds/pull/478): Merged Ramsey and Van der Waerden lower-bound improvements indexed at leapsinbounds.org.
 - [SorterHunter PR #26 (27 Accepted Networks)](https://github.com/bertdobbelaere/SorterHunter/pull/26): Twenty-seven exact-verified low-average-swaps sorting network world records accepted into the SorterHunter table.
 - [OEIS A189202 Live Attribution](https://oeis.org/A189202): Published OEIS record for settled sequence conjecture proof by Shlok Bendkule.
