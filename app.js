@@ -49,7 +49,7 @@
           metric: "7 Certified Bundles · 87 Vexil Kernel Rules · 60–65-Digit mpmath.iv + Lean 4",
           status: "ok",
           statusLabel: "Triple-Oracle Certified · v0.3.0 · Dec 31, 2026",
-          summary: "Machine-verified scientific discoveries combining Vexil v4.3.1 (vexil-kernel-1.2) interval-AD witnesses, 60–65-digit mpmath.iv interval arithmetic (zero float64 proof leaks), and standalone Lean 4.33.1 proofs across 7 domains: cubic SIRS codim-3 Hopf bifurcation (arXiv:2508.03206v2), Saltzman–Maasch 3D paleoclimate Bautin surface (arXiv:2508.15206v2), low-noise depolarizing quantum channel thresholds & 5-qubit superadditivity (arXiv:2612.27233v1), non-Hermitian photonic EP restoration (arXiv:2612.12342v1), Class 3 minimal CRN Bautin bifurcation (arXiv:2612.45461), Albouy–Cabral–Santos Problem 14 (arXiv:1305.3191 / 2610.31036), and 5-bus lossy K₅ PV power-flow.",
+          summary: "Machine-verified scientific discoveries combining Vexil v4.4.0 (vexil-kernel-1.2) interval-AD witnesses, 60–65-digit mpmath.iv interval arithmetic (zero float64 proof leaks), and standalone Lean 4.33.1 proofs across 7 domains: cubic SIRS codim-3 Hopf bifurcation (arXiv:2508.03206v2), Saltzman–Maasch 3D paleoclimate Bautin surface (arXiv:2508.15206v2), low-noise depolarizing quantum channel thresholds & 5-qubit superadditivity (arXiv:2612.27233v1), non-Hermitian photonic EP restoration (arXiv:2612.12342v1), Class 3 minimal CRN Bautin bifurcation (arXiv:2612.45461), Albouy–Cabral–Santos Problem 14 (arXiv:1305.3191 / 2610.31036), and 5-bus lossy K₅ PV power-flow.",
           facts: [
             ["Epidemiology, Climate & Quantum", "Cubic SIRS codim-3 Hopf CAP (arXiv:2508.03206v2) · Saltzman–Maasch 3D Bautin l₂<0 + 3×3 Lyapunov P,Q≻0 (17 Lean 4 thms) · Depolarizing 0<q_s<q_c<q_b<q_hash<1/4 + 5-qubit superadditivity"],
             ["Photonics & CRNT", "Non-Hermitian EP restoration (6 Krawczyk boxes, Petermann blowup 50.88→4805.15, 13 Lean 4 thms) · Class 3 CRN Bautin l₂<0 (11 Lean 4 thms)"],
@@ -223,23 +223,23 @@
         {
           idx: "S·01",
           title: "Vexil",
-          ver: "v4.3.0",
-          sub: "Zero-dependency scientific & systems programming language with all 13/13 Rust crates live on crates.io, 63/63 executable scientific catalog, SHA-256 lockfiles, compact receipts, and C11/WASI parity.",
-          foot: "13/13 Crates Live · 63/63 Catalog",
+          ver: "v4.4.0",
+          sub: "Zero-dependency scientific & systems programming language with all 13/13 Rust crates live on crates.io, 64/64 executable scientific catalog, SHA-256 lockfiles, compact receipts, and C11/WASI parity.",
+          foot: "13/13 Crates Live · 64/64 Catalog",
           status: "ok",
-          statusLabel: "v4.3.0 LIVE on crates.io & GitHub · Zenodo & Figshare",
+          statusLabel: "v4.4.0 LIVE on crates.io & GitHub · Zenodo & Figshare",
           summary: "Engineered from scratch in pure Rust for deterministic synthesis, verified scientific computing, and machine-checkable codegen—fully published across crates.io (cargo install vexil_cli), Zenodo, and Figshare with interval proof certificates, SHA-256 lockfiles, and C11/WASI parity.",
           facts: [
-            ["Crates.io", "All 13/13 workspace crates live at v4.3.0 (cargo install vexil_cli)"],
-            ["Verification", "63/63 executable scientific catalog · SHA-256 lockfiles · compact receipts"],
+            ["Crates.io", "All 13/13 workspace crates live at v4.4.0 (cargo install vexil_cli)"],
+            ["Verification", "64/64 executable scientific catalog · SHA-256 lockfiles · compact receipts"],
             ["Backends & Fuzz", "C11 ASan+UBSan & WASI Preview 1 parity · 25,000 fuzz inputs (0 panics)"],
             ["Permanent DOIs", "Zenodo 10.5281/zenodo.25121139 · Figshare 10.6084/m9.figshare.35306329"]
           ],
-          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v4.3.0 live · 13/13 crates · 63/63 catalog · 0 external deps · C11+WASI`,
+          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v4.4.0 live · 13/13 crates · 64/64 catalog · 0 external deps · C11+WASI`,
           links: [
             { label: "Crates.io", url: "https://crates.io/crates/vexil_cli" },
             { label: "Language Showcase", url: "https://l4rp7.github.io/vexil/" },
-            { label: "Release v4.3.0", url: "https://github.com/l4rp7/vexil/releases/tag/v4.3.0" },
+            { label: "Release v4.4.0", url: "https://github.com/l4rp7/vexil/releases/tag/v4.4.0" },
             { label: "Figshare Paper", url: "https://doi.org/10.6084/m9.figshare.35306329" }
           ]
         },
@@ -351,11 +351,11 @@
         {
           idx: "S·07",
           title: "gui-owl-local",
-          ver: "v0.2.0-trained",
+          ver: "v0.3.0-trained",
           sub: "Local desktop computer-use agent forked from DeskDive v0.5.2 with GUI-Owl-1.5-4B Rank-128 Bilinear Pointer Head (86.56% ScreenSpot-v2), 2-stage ZoomClick, PQ-BA-WSC GGUF, and libliving manifest.",
           foot: "86.56% ScreenSpot-v2 · 3.19 GB GGUF",
           status: "ok",
-          statusLabel: "Release v0.2.0-trained · Live HF PQ-BA-WSC GGUF",
+          statusLabel: "Release v0.3.0-trained · Live HF PQ-BA-WSC GGUF",
           summary: "Fast local desktop computer-use runtime combining a Rank-128 Bilinear Pointer Head, 2-stage ZoomClick (86.56% full ScreenSpot-v2 / 93.0% desktop subset), PQ-BA-WSC quantization, libliving v1.1.1 atomic manifest, Win32 VirtualDesk/UIPI, and CoAct-1 CaMeL AppContainer sandboxing.",
           facts: [
             ["ScreenSpot-v2", "86.56% full benchmark (2-Stage ZoomClick) · 93.0% desktop subset"],
@@ -393,7 +393,7 @@
         {
           idx: "S·09",
           title: "pq-lattice-rs",
-          ver: "v0.2.0",
+          ver: "v0.3.0",
           sub: "Zero-dependency AVX2 Rust crate live on crates.io implementing NIST FIPS 202/203/204 post-quantum cryptography (ML-KEM-768, ML-DSA-65, Falcon-512), verified on 195/195 official NIST ACVP KATs.",
           foot: "LIVE on crates.io · 195/195 ACVP",
           status: "ok",
@@ -403,7 +403,7 @@
             ["Algorithms", "FIPS 202 SHA3/SHAKE · ML-KEM-768 · ML-DSA-65 · Falcon-512"],
             ["NIST ACVP KATs", "195/195 official vectors PASS bit-for-bit offline"],
             ["AVX2 Throughput", "ML-KEM KeyGen 27.6k/s · ML-DSA Verify 67.7k/s · Falcon 94.5k/s"],
-            ["Published", "crates.io v0.2.0 · Zenodo 25083212 · Figshare 35306332"]
+            ["Published", "crates.io v0.3.0 · Zenodo 25083212 · Figshare 35306332"]
           ],
           code: `$ cargo add pq-lattice-rs@0.2.0\nPASS  80/80 ML-KEM-768 + 115/115 ML-DSA-65 NIST ACVP KATs\nAVX2  Falcon-512 verify 94,486 sigs/s · 0 third-party deps`,
           links: [
@@ -415,7 +415,7 @@
         {
           idx: "S·10",
           title: "eidolyn",
-          ver: "v0.2.0",
+          ver: "v0.3.0",
           sub: "Commercial-safe local Rust game NPC AI sidecar with all 5/5 crates live on crates.io, ~1.9 GB VRAM footprint, spatial 5W episodic memory, Kokoro-82M CPU TTS, and Unity/UE5/Godot bindings.",
           foot: "5/5 Crates Live · 2.97 µs Tick",
           status: "ok",
@@ -427,7 +427,7 @@
             ["Verification", "15/15 workspace tests PASS · Ironhaven self-test PASS"],
             ["Published", "Zenodo 10.5281/zenodo.25083226 · Figshare 10.6084/m9.figshare.35306332"]
           ],
-          code: `$ cargo install sidecar-daemon\nLIVE  5/5 workspace crates v0.2.0 on crates.io\nBENCH 64-NPC spatial tick 2.97 µs · 1.92M ops/s KV prefix`,
+          code: `$ cargo install sidecar-daemon\nLIVE  5/5 workspace crates v0.3.0 on crates.io\nBENCH 64-NPC spatial tick 2.97 µs · 1.92M ops/s KV prefix`,
           links: [
             { label: "Crates.io", url: "https://crates.io/crates/sidecar-daemon" },
             { label: "Repository", url: "https://github.com/l4rp7/eidolyn" },
@@ -486,8 +486,8 @@
         { idx: "A·06", title: "CRLEM-v2 v0.4.0 Preprint", sub: "Exact 6P-E₈ Lattice + Sparse 10M-token memory in 1.220 GiB VRAM (Zenodo 25227643)", meta: "10.6084/m9.figshare.35324677", url: "https://figshare.com/articles/preprint/CRLEM-v2_Training-Free_Dual-Channel_E8_Lattice_Episodic_Memory_for_10M-Token_Context_in_Under_2_GiB_VRAM/35324677" },
         { idx: "A·07", title: "CLO-Memory v0.3.0 Report & Archive", sub: "Causal Latent Octree (.clo) 745,056× compression @ 50M tokens (Figshare 35326216)", meta: "10.5281/zenodo.25244750", url: "https://doi.org/10.5281/zenodo.25244750" },
         { idx: "A·08", title: "LQG Kantowski-Sachs Cosmogenesis v1.0.0", sub: "DOP853 bounce & 37-mode Mukhanov–Sasaki preprint (Zenodo 25229543)", meta: "10.6084/m9.figshare.35325388", url: "https://figshare.com/articles/preprint/Prescription-Dependent_Isotropization_and_Late-Time_Breakdown_in_Inflaton-Coupled_Loop_Quantum_Kantowski-Sachs_Cosmogenesis/35325388" },
-        { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v4.3.0)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
-        { idx: "A·10", title: "PQ-Lattice-RS & Eidolyn v0.2.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
+        { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v4.4.0)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
+        { idx: "A·10", title: "PQ-Lattice-RS & Eidolyn v0.3.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
         { idx: "A·11", title: "NS-RSI Standalone Preprint (v0.5.2 → v0.7.1)", sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs (Zenodo 25083205)", meta: "10.6084/m9.figshare.35308015", url: "https://doi.org/10.6084/m9.figshare.35308015" },
         { idx: "A·12", title: "formal-conjectures-proofs Archive", sub: "Permanent Zenodo release archive (v1.8.0–v1.15.0 · Figshare 35306311)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
         { idx: "A·13", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
