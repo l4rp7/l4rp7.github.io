@@ -4,6 +4,26 @@
       const MATH_RECORDS = [
         {
           idx: "00",
+          title: "Kourovka #21.2, Ouyang 1.13 & 4 More Resolutions",
+          sub: "PSL(2, 2ᶠ) · Pollard Sumsets · MO #93972 · Kourovka #21.1(b) · MO #487821 · Conj. 10.3(i)",
+          metric: "6 Standalone Bundles · Pure Lean 4.33.1",
+          status: "ok",
+          statusLabel: "Verified · Release v1.15.0",
+          summary: "Six standalone zero-Mathlib Pure Lean 4 v4.33.1 bundles: complete zero-CFSG/zero-Sylow resolution of Kourovka Notebook 21.2 for the entire infinite family PSL(2, 2ᶠ) (f ≥ 2) and all Cₚ (4,744 lines); Pollard's Theorem and all-prime bounds for Ouyang Conjecture 1.13; disproofs of MathOverflow #93972 (stronger sub-question) and MathOverflow #487821 (via Segre oval over F₃₂); Full-Hughes reduction for Kourovka 21.1(b); and a pure combinatorial proof of parity-separated partition Conjecture 10.3(i).",
+          facts: [
+            ["Flagship", "Kourovka 21.2 for all PSL(2, 2ᶠ) (f ≥ 2) & Cₚ (4,744 lines Pure Lean 4)"],
+            ["Disproofs", "MO #93972 (K₇,₉ ∪ 3K₃, 16-vtx) & MO #487821 (Segre oval over F₃₂, r=3)"],
+            ["Breakthroughs", "Ouyang Conj. 1.13 (Pollard all-prime) · Kourovka 21.1(b) · Conj. 10.3(i)"],
+            ["Kernel Receipt", "0 external imports · 0 sorry · standard axioms only"]
+          ],
+          links: [
+            { label: "Release v1.15.0", url: "https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.15.0" },
+            { label: "Kourovka 21.2 (Lean 4)", url: "https://github.com/l4rp7/formal-conjectures-proofs/blob/main/kourovka_21_2_psl2_even/kourovka_21_2_psl2_even.lean" },
+            { label: "All 6 Bundles", url: "https://github.com/l4rp7/formal-conjectures-proofs" }
+          ]
+        },
+        {
+          idx: "00a",
           title: "MathOverflow #512655 (Keccak χ)",
           sub: "Cyclic trace hyperplane & χ⁻¹ linear structures",
           metric: "All odd n ≥ 1 · Pure Lean 4.33.1",
@@ -469,7 +489,7 @@
         { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v4.3.0)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
         { idx: "A·10", title: "PQ-Lattice-RS & Eidolyn v0.2.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
         { idx: "A·11", title: "NS-RSI Standalone Preprint (v0.5.2 → v0.7.1)", sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs (Zenodo 25083205)", meta: "10.6084/m9.figshare.35308015", url: "https://doi.org/10.6084/m9.figshare.35308015" },
-        { idx: "A·12", title: "formal-conjectures-proofs Archive", sub: "Permanent Zenodo release archive (v1.8.0–v1.14.0 · Figshare 35306311)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
+        { idx: "A·12", title: "formal-conjectures-proofs Archive", sub: "Permanent Zenodo release archive (v1.8.0–v1.15.0 · Figshare 35306311)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
         { idx: "A·13", title: "Van der Waerden W(3,8) & W(3,7)", sub: "Lower-bound construction preprint", meta: "10.5281/zenodo.25018754", url: "https://doi.org/10.5281/zenodo.25018754" },
         { idx: "A·14", title: "Cubes in Cubes Q(√2) Packings", sub: "Quadratic-field cube packing preprint", meta: "10.5281/zenodo.25019136", url: "https://doi.org/10.5281/zenodo.25019136" }
       ];
@@ -816,7 +836,7 @@
       copyEmailModal.addEventListener("click", () => copyText("shlokbendkule@gmail.com", "Email copied"));
       copyOrcidModal.addEventListener("click", () => copyText("0009-0004-8376-4387", "ORCID copied"));
       copyBibBtn.addEventListener("click", () => {
-        copyText(bibCode.textContent || "", "BibTeX v1.14.0 copied");
+        copyText(bibCode.textContent || "", "BibTeX v1.15.0 copied");
         copyBibBtn.textContent = "Copied";
         window.setTimeout(() => { copyBibBtn.textContent = "Copy"; }, 1800);
       });
@@ -828,7 +848,7 @@
       const openCmdkBtn = document.getElementById("open-cmdk");
 
       const CMD_ITEMS = [
-        { g: "Actions", l: "Copy BibTeX (v1.14.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
+        { g: "Actions", l: "Copy BibTeX (v1.15.0)", s: "Zenodo DOI", run: () => copyText(bibCode.textContent || "", "BibTeX copied") },
         { g: "Actions", l: "Copy ORCID", s: "0009-0004-8376-4387", run: () => copyText("0009-0004-8376-4387", "ORCID copied") },
         { g: "Actions", l: "Copy Email", s: "shlokbendkule@gmail.com", run: () => copyText("shlokbendkule@gmail.com", "Email copied") },
         { g: "Actions", l: "Open X (Twitter)", s: "@L4RP7", run: () => window.open("https://x.com/L4RP7", "_blank", "noopener,noreferrer") },
