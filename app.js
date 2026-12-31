@@ -25,23 +25,23 @@
         {
           idx: "00b",
           title: "Verified Science Proofs (Vexil + Lean 4)",
-          sub: "6 Domains: Paleoclimate · Quantum Info · Photonics · CRNT · Celestial Mechanics · Power Grids",
-          metric: "6 Certified Bundles · 76 Vexil Kernel Rules · 60–65-Digit mpmath.iv + Lean 4",
+          sub: "7 Domains: Epidemiology · Paleoclimate · Quantum Info · Photonics · CRNT · Celestial Mechanics · Power Grids",
+          metric: "7 Certified Bundles · 87 Vexil Kernel Rules · 60–65-Digit mpmath.iv + Lean 4",
           status: "ok",
-          statusLabel: "Triple-Oracle Certified · v0.2.0 · Dec 31, 2026",
-          summary: "Machine-verified scientific discoveries combining Vexil v4.3.0 (vexil-kernel-1.2) interval-AD witnesses, 60–65-digit mpmath.iv interval arithmetic (zero float64 proof leaks), and standalone Lean 4.33.1 proofs across 6 domains: Saltzman–Maasch 3D paleoclimate Bautin surface (arXiv:2508.15206v2), low-noise depolarizing quantum channel thresholds & 5-qubit superadditivity (arXiv:2612.27233v1), non-Hermitian photonic EP restoration (arXiv:2612.12342v1), Class 3 minimal CRN Bautin bifurcation (arXiv:2612.45461), Albouy–Cabral–Santos Problem 14 (arXiv:1305.3191 / 2610.31036), and 5-bus lossy K₅ PV power-flow.",
+          statusLabel: "Triple-Oracle Certified · v0.3.0 · Dec 31, 2026",
+          summary: "Machine-verified scientific discoveries combining Vexil v4.3.1 (vexil-kernel-1.2) interval-AD witnesses, 60–65-digit mpmath.iv interval arithmetic (zero float64 proof leaks), and standalone Lean 4.33.1 proofs across 7 domains: cubic SIRS codim-3 Hopf bifurcation (arXiv:2508.03206v2), Saltzman–Maasch 3D paleoclimate Bautin surface (arXiv:2508.15206v2), low-noise depolarizing quantum channel thresholds & 5-qubit superadditivity (arXiv:2612.27233v1), non-Hermitian photonic EP restoration (arXiv:2612.12342v1), Class 3 minimal CRN Bautin bifurcation (arXiv:2612.45461), Albouy–Cabral–Santos Problem 14 (arXiv:1305.3191 / 2610.31036), and 5-bus lossy K₅ PV power-flow.",
           facts: [
-            ["Climate & Quantum (Runs #5–6)", "Saltzman–Maasch 3D Hopf–Bautin l₂<0 + 3×3 Lyapunov P,Q≻0 (17 Lean 4 thms) · Depolarizing 0<q_s<q_c<q_b<q_hash<1/4 + 5-qubit superadditivity"],
-            ["Photonics & CRNT (Runs #3–4)", "Non-Hermitian EP restoration (6 Krawczyk boxes, Petermann blowup 50.88→4805.15, 13 Lean 4 thms) · Class 3 CRN Bautin l₂<0 (11 Lean 4 thms)"],
-            ["Celestial & Grids (Runs #1–2)", "Problem 14 N=6,7,8 (11 O(2) classes, interval LDLᵀ inertia, 23 Lean 4 thms) · Lossy K₅ Power-Flow (10 equilibria, 5 Lean 4 thms)"],
-            ["Triple-Oracle Stack", "vexil-kernel-1.2 (76 rules) · 60–65-digit mpmath.iv (0 float64 proof leaks) · Pure Lean 4.33.1 (0 custom axioms)"]
+            ["Epidemiology, Climate & Quantum", "Cubic SIRS codim-3 Hopf CAP (arXiv:2508.03206v2) · Saltzman–Maasch 3D Bautin l₂<0 + 3×3 Lyapunov P,Q≻0 (17 Lean 4 thms) · Depolarizing 0<q_s<q_c<q_b<q_hash<1/4 + 5-qubit superadditivity"],
+            ["Photonics & CRNT", "Non-Hermitian EP restoration (6 Krawczyk boxes, Petermann blowup 50.88→4805.15, 13 Lean 4 thms) · Class 3 CRN Bautin l₂<0 (11 Lean 4 thms)"],
+            ["Celestial & Power Grids", "Problem 14 N=6,7,8 (11 O(2) classes, interval LDLᵀ inertia, 23 Lean 4 thms) · Lossy K₅ Power-Flow (10 equilibria, 5 Lean 4 thms)"],
+            ["Triple-Oracle Stack", "vexil-kernel-1.2 (87 rules) · 60–65-digit mpmath.iv (0 float64 proof leaks) · Pure Lean 4.33.1 (0 custom axioms)"]
           ],
           links: [
-            { label: "verified-science-proofs (v0.2.0)", url: "https://github.com/l4rp7/verified-science-proofs" },
+            { label: "verified-science-proofs (v0.3.0)", url: "https://github.com/l4rp7/verified-science-proofs" },
+            { label: "SIRS Codim-3 Hopf", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/epidemiology/sirs_cubic_codim3_hopf" },
             { label: "Saltzman–Maasch 3D", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/climate_dynamics/saltzman_maasch_3d_bautin" },
             { label: "Depolarizing QInfo", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/quantum_info/depolarizing_low_noise_thresholds" },
-            { label: "EP Photonics", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/photonics/nonhermitian_ep_restoration" },
-            { label: "CRNT Bautin", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/crnt/crnt_class3_bautin" }
+            { label: "EP Photonics", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/photonics/nonhermitian_ep_restoration" }
           ]
         },
         {
