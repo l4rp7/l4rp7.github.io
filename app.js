@@ -25,21 +25,23 @@
         {
           idx: "00b",
           title: "Verified Science Proofs (Vexil + Lean 4)",
-          sub: "Albouy–Cabral–Santos Problem 14 (1+6, 1+7, 1+8) & Lossy K₅ Power-Flow",
-          metric: "11 Coorbital Classes · 10 Grid Equilibria · 28 Lean 4 Theorems",
+          sub: "6 Domains: Paleoclimate · Quantum Info · Photonics · CRNT · Celestial Mechanics · Power Grids",
+          metric: "6 Certified Bundles · 76 Vexil Kernel Rules · 60–65-Digit mpmath.iv + Lean 4",
           status: "ok",
-          statusLabel: "Triple-Oracle Certified · Dec 30, 2026",
-          summary: "Machine-verified scientific discoveries combining Vexil v3.2.1 (vexil-kernel-1.2) interval-AD witnesses, 60-digit mpmath.iv interval LDLᵀ spectral inertia, and 0-axiom Lean 4.33.1 proofs: closes the open reflection-symmetric N=6,7,8 coorbital central-configuration gap in Albouy–Cabral–Santos Problem 14 (arXiv:1305.3191 / 2610.31036 / 1404.5377) and certifies 10 disjoint equilibria for 5-bus lossy K₅ PV power-flow.",
+          statusLabel: "Triple-Oracle Certified · v0.2.0 · Dec 31, 2026",
+          summary: "Machine-verified scientific discoveries combining Vexil v4.3.0 (vexil-kernel-1.2) interval-AD witnesses, 60–65-digit mpmath.iv interval arithmetic (zero float64 proof leaks), and standalone Lean 4.33.1 proofs across 6 domains: Saltzman–Maasch 3D paleoclimate Bautin surface (arXiv:2508.15206v2), low-noise depolarizing quantum channel thresholds & 5-qubit superadditivity (arXiv:2612.27233v1), non-Hermitian photonic EP restoration (arXiv:2612.12342v1), Class 3 minimal CRN Bautin bifurcation (arXiv:2612.45461), Albouy–Cabral–Santos Problem 14 (arXiv:1305.3191 / 2610.31036), and 5-bus lossy K₅ PV power-flow.",
           facts: [
-            ["Problem 14 (N=6,7,8)", "11 O(2)-distinct classes (3/5/3) · full (N−1)×(N−1) interval LDLᵀ inertia · 23 Lean 4 theorems (0 axioms)"],
-            ["Lossy K₅ Power-Flow", "10 disjoint equilibria (gap ≥ 1.6245 rad) · uniform PSD margin ≥ 1.238e−4 · 5 Lean 4 theorems (0 axioms)"],
-            ["Triple-Oracle Stack", "vexil-kernel-1.2 (31 rules) · 60-digit mpmath.iv (0 float64 proof leaks) · Pure Lean 4.33.1"],
-            ["Repository", "l4rp7/verified-science-proofs (self-contained witnesses, verifiers & SHA-256 receipts)"]
+            ["Climate & Quantum (Runs #5–6)", "Saltzman–Maasch 3D Hopf–Bautin l₂<0 + 3×3 Lyapunov P,Q≻0 (17 Lean 4 thms) · Depolarizing 0<q_s<q_c<q_b<q_hash<1/4 + 5-qubit superadditivity"],
+            ["Photonics & CRNT (Runs #3–4)", "Non-Hermitian EP restoration (6 Krawczyk boxes, Petermann blowup 50.88→4805.15, 13 Lean 4 thms) · Class 3 CRN Bautin l₂<0 (11 Lean 4 thms)"],
+            ["Celestial & Grids (Runs #1–2)", "Problem 14 N=6,7,8 (11 O(2) classes, interval LDLᵀ inertia, 23 Lean 4 thms) · Lossy K₅ Power-Flow (10 equilibria, 5 Lean 4 thms)"],
+            ["Triple-Oracle Stack", "vexil-kernel-1.2 (76 rules) · 60–65-digit mpmath.iv (0 float64 proof leaks) · Pure Lean 4.33.1 (0 custom axioms)"]
           ],
           links: [
-            { label: "verified-science-proofs", url: "https://github.com/l4rp7/verified-science-proofs" },
-            { label: "Problem 14 Bundle", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/celestial_mechanics/coorbital_1plusN_problem14" },
-            { label: "Lossy K₅ Bundle", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/power_grids/lossy_5bus_pv_powerflow" }
+            { label: "verified-science-proofs (v0.2.0)", url: "https://github.com/l4rp7/verified-science-proofs" },
+            { label: "Saltzman–Maasch 3D", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/climate_dynamics/saltzman_maasch_3d_bautin" },
+            { label: "Depolarizing QInfo", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/quantum_info/depolarizing_low_noise_thresholds" },
+            { label: "EP Photonics", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/photonics/nonhermitian_ep_restoration" },
+            { label: "CRNT Bautin", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/crnt/crnt_class3_bautin" }
           ]
         },
         {
