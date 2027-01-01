@@ -45,19 +45,19 @@
         {
           idx: "00b",
           title: "Verified Science Proofs (Vexil + Lean 4)",
-          sub: "12 Domains: Metamaterials · Neuroscience · Active Matter · Quantum Optics · Control · Epidemiology · Climate · Quantum Info · Photonics · CRNT · Orbits · Power Grids",
+          sub: "16 Domains: GFD · Ecology · Condensed Matter · Black Holes · Metamaterials · Neuroscience · Active Matter · Quantum Optics · Control · Epidemiology · Climate · Quantum Info · Photonics · CRNT · Orbits · Power Grids",
           metric: "7 Certified Bundles · 87 Vexil Kernel Rules · 60–65-Digit mpmath.iv + Lean 4",
           status: "ok",
-          statusLabel: "Triple-Oracle Certified · v0.6.0 · Jan 1, 2027",
-          summary: "Machine-verified scientific discoveries combining Vexil v4.4.2 (vexil-kernel-1.2) interval-AD witnesses, 60–65-digit mpmath.iv interval arithmetic (zero float64 proof leaks), and standalone Lean 4.33.1 proofs across 12 domains (151 kernel rules, 174 Lean theorems, 12 full preprints with 36 vector figures): odd-elastic von Mises CEP metamaterials, FitzHugh–Nagumo codim-3 Hopf–Bautin neuroscience, non-reciprocal Swift–Hohenberg O(2) active matter, anisotropic QRM A² tricriticality, Carrasco conjecture Lur'e control, cubic SIRS codim-3 Hopf, Saltzman–Maasch 3D paleoclimate, depolarizing quantum capacity, non-Hermitian photonics, Class 3 CRN Bautin, Albouy–Cabral–Santos Problem 14, and 5-bus lossy K₅ PV power-flow.",
+          statusLabel: "Triple-Oracle Certified · v0.7.0 · Jan 2, 2027",
+          summary: "Machine-verified scientific discoveries combining Vexil v4.4.4 (vexil-kernel-1.2) interval-AD witnesses, 60–65-digit mpmath.iv interval arithmetic (zero float64 proof leaks), and standalone Lean 4.33.1 proofs across 16 domains (201 kernel rules, 231 Lean theorems, 12 full preprints with 36 vector figures + 4 verified scaffolds): 8D Pedlosky–Samelson baroclinic wave instability, Leslie–Gower additive Allee codim-4 ecology, 2D BEC LHY Josephson dimer, 6D Gauss–Bonnet–AdS black hole multicritical annihilation, odd-elastic von Mises CEP metamaterials, FitzHugh–Nagumo codim-3 Hopf–Bautin neuroscience, non-reciprocal Swift–Hohenberg O(2) active matter, anisotropic QRM A² tricriticality, Carrasco conjecture Lur'e control, cubic SIRS codim-3 Hopf, Saltzman–Maasch 3D paleoclimate, depolarizing quantum capacity, non-Hermitian photonics, Class 3 CRN Bautin, Albouy–Cabral–Santos Problem 14, and 5-bus lossy K₅ PV power-flow.",
           facts: [
             ["Epidemiology, Climate & Quantum", "Cubic SIRS codim-3 Hopf CAP (arXiv:2508.03206v2) · Saltzman–Maasch 3D Bautin l₂<0 + 3×3 Lyapunov P,Q≻0 (17 Lean 4 thms) · Depolarizing 0<q_s<q_c<q_b<q_hash<1/4 + 5-qubit superadditivity"],
             ["Photonics & CRNT", "Non-Hermitian EP restoration (6 Krawczyk boxes, Petermann blowup 50.88→4805.15, 13 Lean 4 thms) · Class 3 CRN Bautin l₂<0 (11 Lean 4 thms)"],
             ["Celestial & Power Grids", "Problem 14 N=6,7,8 (11 O(2) classes, interval LDLᵀ inertia, 23 Lean 4 thms) · Lossy K₅ Power-Flow (10 equilibria, 5 Lean 4 thms)"],
-            ["Triple-Oracle Stack", "vexil-kernel-1.2 (151 rules) · 60–65-digit mpmath.iv (0 float64 proof leaks) · Pure Lean 4.33.1 (174 theorems, 0 custom axioms)"]
+            ["Triple-Oracle Stack", "vexil-kernel-1.2 (201 rules) · 60–65-digit mpmath.iv (0 float64 proof leaks) · Pure Lean 4.33.1 (231 theorems, 0 custom axioms)"]
           ],
           links: [
-            { label: "verified-science-proofs (v0.6.0)", url: "https://github.com/l4rp7/verified-science-proofs/releases/tag/v0.6.0" },
+            { label: "verified-science-proofs (v0.7.0)", url: "https://github.com/l4rp7/verified-science-proofs/releases/tag/v0.7.0" },
             { label: "SIRS Codim-3 Hopf", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/epidemiology/sirs_cubic_codim3_hopf" },
             { label: "Saltzman–Maasch 3D", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/climate_dynamics/saltzman_maasch_3d_bautin" },
             { label: "Depolarizing QInfo", url: "https://github.com/l4rp7/verified-science-proofs/tree/main/proofs/quantum_info/depolarizing_low_noise_thresholds" },
@@ -223,11 +223,11 @@
         {
           idx: "S·01",
           title: "Vexil",
-          ver: "v4.4.2",
+          ver: "v4.4.4",
           sub: "Zero-dependency scientific & systems programming language with all 13/13 Rust crates live on crates.io, 64/64 executable scientific catalog, SHA-256 lockfiles, compact receipts, and C11/WASI parity.",
           foot: "13/13 Crates Live · 64/64 Catalog",
           status: "ok",
-          statusLabel: "v4.4.2 LIVE on GitHub & crates.io · Zenodo & Figshare",
+          statusLabel: "v4.4.4 LIVE on GitHub & crates.io · Zenodo & Figshare",
           summary: "Engineered from scratch in pure Rust for deterministic synthesis, verified scientific computing, and machine-checkable codegen—fully published across crates.io (cargo install vexil_cli), Zenodo, and Figshare with interval proof certificates, SHA-256 lockfiles, and C11/WASI parity.",
           facts: [
             ["Crates.io", "All 13/13 workspace crates live on crates.io (cargo install vexil_cli)"],
@@ -235,11 +235,11 @@
             ["Backends & Fuzz", "C11 ASan+UBSan & WASI Preview 1 parity · 25,000 fuzz inputs (0 panics)"],
             ["Permanent DOIs", "Zenodo 10.5281/zenodo.25121139 · Figshare 10.6084/m9.figshare.35306329"]
           ],
-          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v4.4.2 live · 13/13 crates · 64/64 catalog · 0 external deps · C11+WASI`,
+          code: `$ cargo install vexil_cli\n$ vexil check --oracle examples/selfhost.vxl\nOK  v4.4.4 live · 13/13 crates · 64/64 catalog · 0 external deps · C11+WASI`,
           links: [
             { label: "Crates.io", url: "https://crates.io/crates/vexil_cli" },
             { label: "Language Showcase", url: "https://l4rp7.github.io/vexil/" },
-            { label: "Release v4.4.2", url: "https://github.com/l4rp7/vexil/releases/tag/v4.4.2" },
+            { label: "Release v4.4.4", url: "https://github.com/l4rp7/vexil/releases/tag/v4.4.4" },
             { label: "Figshare Paper", url: "https://doi.org/10.6084/m9.figshare.35306329" }
           ]
         },
@@ -486,7 +486,7 @@
         { idx: "A·06", title: "CRLEM-v2 v0.4.0 Preprint", sub: "Exact 6P-E₈ Lattice + Sparse 10M-token memory in 1.220 GiB VRAM (Zenodo 25227643)", meta: "10.6084/m9.figshare.35324677", url: "https://figshare.com/articles/preprint/CRLEM-v2_Training-Free_Dual-Channel_E8_Lattice_Episodic_Memory_for_10M-Token_Context_in_Under_2_GiB_VRAM/35324677" },
         { idx: "A·07", title: "CLO-Memory v0.3.0 Report & Archive", sub: "Causal Latent Octree (.clo) 745,056× compression @ 50M tokens (Figshare 35326216)", meta: "10.5281/zenodo.25244750", url: "https://doi.org/10.5281/zenodo.25244750" },
         { idx: "A·08", title: "LQG Kantowski-Sachs Cosmogenesis v1.0.0", sub: "DOP853 bounce & 37-mode Mukhanov–Sasaki preprint (Zenodo 25229543)", meta: "10.6084/m9.figshare.35325388", url: "https://figshare.com/articles/preprint/Prescription-Dependent_Isotropization_and_Late-Time_Breakdown_in_Inflaton-Coupled_Loop_Quantum_Kantowski-Sachs_Cosmogenesis/35325388" },
-        { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v4.4.2)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
+        { idx: "A·09", title: "Vexil Systems Paper (v1.0.0 → v4.4.4)", sub: "Zero-dependency Rust compiler paper PDF + LaTeX bundle (13/13 crates.io · Zenodo 25121139)", meta: "10.6084/m9.figshare.35306329", url: "https://doi.org/10.6084/m9.figshare.35306329" },
         { idx: "A·10", title: "PQ-Lattice-RS & Eidolyn v0.3.0 Paper", sub: "NIST ACVP & spatial-memory benchmark paper on Figshare (6/6 crates.io)", meta: "10.6084/m9.figshare.35306332", url: "https://doi.org/10.6084/m9.figshare.35306332" },
         { idx: "A·11", title: "NS-RSI Standalone Preprint (v0.5.2 → v0.7.1)", sub: "Null-Space Recursive Self-Improvement for dense & sparse MoE LLMs (Zenodo 25083205)", meta: "10.6084/m9.figshare.35308015", url: "https://doi.org/10.6084/m9.figshare.35308015" },
         { idx: "A·12", title: "formal-conjectures-proofs Archive", sub: "Permanent Zenodo release archive (v1.8.0–v1.16.0 · Figshare 35306311)", meta: "10.5281/zenodo.25102078", url: "https://zenodo.org/records/25102078" },
